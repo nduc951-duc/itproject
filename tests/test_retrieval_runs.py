@@ -69,7 +69,33 @@ class RetrievalRunTests(unittest.TestCase):
         self.save()
         summary = self.run_at()
         self.assertEqual(summary["mode"], "reviewed_evaluation")
-        self.assertTrue(summary["benchmark_ready"])
+        self.assertTrue(summary["gates"]["review_gate_passed"])
+        self.assertTrue(summary["gates"]["data_integrity_passed"])
+        self.assertFalse(summary["benchmark_ready"])
+        self.assertFalse(summary["gates"]["protocol_passed"])
+
+    def test_reviewed_unanswerable_only_run_cannot_certify_retrieval_benchmark(self):
+        self.row.update(answerable=False, reference_answer=None, evidence_sets=[])
+        self.row["review"] = dict(status="approved", reviewer="synthetic-only",
+                                  reviewed_at="2026-11-15")
+        self.save()
+        summary = self.run_at()
+        self.assertFalse(summary["benchmark_ready"])
+        self.assertFalse(summary["gates"]["retrieval_samples_present"])
+
+    def test_run_has_versioned_code_snapshot_and_environment(self):
+        self.run_at(allow_draft=True)
+        run = self.root / "run"
+        manifest = json.loads((run / "manifest.json").read_text(encoding="utf-8"))
+        self.assertRegex(manifest["code_sha256"], r"^[0-9a-f]{64}$")
+        self.assertIn("git_commit", manifest)
+        self.assertIn("git_dirty", manifest)
+        self.assertIn("installed_versions", manifest)
+        files = manifest["code_file_sha256"]
+        self.assertIn("rag_study/retrieval.py", files)
+        for name, checksum in files.items():
+            snapshot = run / "code" / name
+            self.assertEqual(hashlib.sha256(snapshot.read_bytes()).hexdigest(), checksum)
 
     def test_existing_run_is_not_overwritten(self):
         self.run_at(allow_draft=True)

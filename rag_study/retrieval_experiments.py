@@ -12,6 +12,7 @@ from time import perf_counter
 from .evaluation import validate_evaluation_file
 from .retrieval import BM25Index, paragraph_passages
 from .retrieval_metrics import METRIC_NAMES, evidence_metrics
+from .provenance import capture_provenance
 
 
 def load_txt_corpus(corpus_dir: str | Path):
@@ -95,8 +96,19 @@ def run_bm25(
         if answerable else None for name in METRIC_NAMES
     }
     mode = "draft_dev_preview" if allow_draft else "reviewed_evaluation"
+    gates = dict(
+        data_integrity_passed=True,
+        review_gate_passed=all(row["review"]["status"] == "approved" for row in selected),
+        retrieval_samples_present=bool(answerable),
+        protocol_passed=False,
+    )
     summary = dict(
-        mode=mode, benchmark_ready=not allow_draft, split=split, k=k,
+        mode=mode, benchmark_ready=False, split=split, k=k,
+        gates=gates,
+        acceptance_status="draft_preview" if allow_draft else "not_assessed",
+        acceptance_note="The runner validates data and declared review metadata only. "
+                        "Research-protocol acceptance must be assessed separately; "
+                        "neither CLI mode nor a non-empty sample certifies a benchmark.",
         questions_evaluated=len(predictions), answerable_count=len(answerable),
         unanswerable_count=len(predictions)-len(answerable), metrics=means,
         aggregation="Macro mean over answerable questions only; null for no answerable questions",
@@ -106,7 +118,7 @@ def run_bm25(
                 "Reviewed status is declared metadata, not external identity verification.",
     )
     manifest = dict(
-        experiment="bm25_original_paragraphs_v1",
+        experiment="bm25_original_paragraphs_v2",
         created_at_utc=datetime.now(timezone.utc).isoformat(),
         mode=mode, split=split, k=k, k1=k1, b=b,
         segmentation="non-empty original TXT paragraphs, including standalone title",
@@ -130,7 +142,16 @@ def run_bm25(
                                   "a source-match proxy, not answer-bearing passage MRR",
         },
     )
+    provenance = capture_provenance()
+    code_snapshot = provenance.pop("code_snapshot")
+    manifest.update(provenance)
+    manifest["metric_version"] = "source_range_coverage_v1"
+    manifest["code_snapshot_directory"] = "code"
     output.mkdir(parents=True, exist_ok=True)
+    for name, source in code_snapshot.items():
+        destination = output / "code" / name
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        destination.write_bytes(source.encode("utf-8"))
     for name, value in (("manifest.json", manifest), ("summary.json", summary)):
         (output / name).write_bytes((json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
     (output / "predictions.jsonl").write_bytes(

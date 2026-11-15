@@ -78,6 +78,18 @@ class SourceEvidenceTests(unittest.TestCase):
         self.row["review"]["status"] = "approved"
         self.assertTrue(self.check())
 
+    def test_approved_review_rejects_non_contract_date_formats(self):
+        self.row["review"] = dict(status="approved", reviewer="synthetic-only",
+                                  reviewed_at="20261115")
+        self.assertTrue(self.check(require_reviewed=True))
+        self.row["review"]["reviewed_at"] = "2026-W46-7"
+        self.assertTrue(self.check(require_reviewed=True))
+
+    def test_approved_review_rejects_impossible_calendar_date(self):
+        self.row["review"] = dict(status="approved", reviewer="synthetic-only",
+                                  reviewed_at="2026-02-30")
+        self.assertTrue(self.check(require_reviewed=True))
+
     def test_approved_record_passes_review_gate(self):
         self.row["review"] = dict(status="approved", reviewer="human-checker",
                                   reviewed_at="2026-11-15")

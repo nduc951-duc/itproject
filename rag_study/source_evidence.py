@@ -29,10 +29,14 @@ def validate_source_question(
     elif review["status"] == "approved":
         if not isinstance(review.get("reviewer"), str) or not review["reviewer"].strip():
             errors.append("approved review requires reviewer")
-        try:
-            date.fromisoformat(review.get("reviewed_at", ""))
-        except (ValueError, TypeError):
+        value = review.get("reviewed_at")
+        if not isinstance(value, str) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", value):
             errors.append("approved review requires reviewed_at as YYYY-MM-DD")
+        else:
+            try:
+                date.fromisoformat(value)
+            except ValueError:
+                errors.append("approved review requires a valid calendar date")
     elif require_reviewed:
         errors.append("human review required: question is still draft")
 
