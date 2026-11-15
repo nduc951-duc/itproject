@@ -73,3 +73,18 @@ Thêm docs/TIEU_CHI_NGHIEM_THU.md: cổng software/data/protocol/research/delive
 Ruling: không tự đặt threshold Recall để coi thuật toán thắng là điều kiện nghiệm thu. Ưu tiên độ đúng phép so sánh, nhãn, tái lập và khả năng giải thích; ngưỡng chất lượng ứng dụng phải được thống nhất trước test nếu có yêu cầu.
 
 Ruling: mốc này là review và tài liệu tiêu chí, không sửa âm thầm thuật toán sau khi đã lưu điểm. Các fix tiếp theo phải có test tái hiện và phiên bản/biên bản rõ ràng.
+## 15/11/2026 — Mốc 06
+
+Người dùng yêu cầu ghi nhớ và báo lại các rủi ro tương lai còn mở. Đã tạo docs/RUI_RO.md và AGENTS.md, cập nhật TIEN_DO.md.
+
+Checkpoint nền local: 10cd570. Raw snapshots giữ nguyên byte, -text -diff để không in HTML khổng lồ; kiểm tra whitespace source không coi blank EOF của file sinh tự động là lỗi. Không sửa snapshot để làm đẹp check.
+
+TDD cho readiness/date/provenance: tái hiện fail trước sửa; sau sửa 83/83 tests đạt. Checkpoint implementation e4bb513.
+
+Run v2 tách integrity/review/sample/protocol gates, không tự chứng nhận benchmark. Ngày compact/week và impossible calendar bị chặn.
+
+Code snapshot dùng explicit Python sources + pyproject, canonical LF, không đọc .env. Manifest lưu code hashes, Git/dirty, installed versions, CPU, seed/cache và metric version.
+
+Đã chạy dev preview 02 từ e4bb513 sạch, không test. Hash mã 8b8f90ce3ee656e6aa7cc8a69cfe2aca37bb7a1cf3fc16b73705bc091bf75f64; 17 file mã. Replay isolated từ snapshot cho metric/hash giống nhau. Full run lưu vào report/experiments/bm25-dev-preview-02.
+
+RV-04 lỗi cờ và RV-06 định dạng được sửa. RV-02 giảm nhưng chưa đóng hết. RV-01/03/05/07 còn mở và đã báo lại. Mọi nhãn pilot giữ draft.

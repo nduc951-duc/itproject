@@ -1,0 +1,23 @@
+{
+  "code/pyproject.toml": "51df20a2e7c388dddccb73175ab7540c4438217966faf62fb3b76ea630d6743b",
+  "code/rag_study/__init__.py": "42ed01923d2d68b92fd682439d394d373e10dd876c1b0fba7749e27e60990053",
+  "code/rag_study/__main__.py": "765525a5b0d1101bd9dc465b1ad44d9692c9af2334453183df350fada4f99b73",
+  "code/rag_study/chunking.py": "9326626f383397c9a064b24c5acf66cc3c6a32fa5279a5f83b5c40ef33573c03",
+  "code/rag_study/cli.py": "39445c30e9adc0603c3e680da22e4b732c78de4dbeee96f0264b8f4547370e19",
+  "code/rag_study/evaluation.py": "6bcbc2071a868d1a4bfdb92eab1616430cb0839064c9ef42cdb6c901a2682e31",
+  "code/rag_study/ingest.py": "f658d18b946ed573d34c0e1e00b7e3de31ea420f144df6e06612a665b43e2c3e",
+  "code/rag_study/models.py": "134af8214d2df90b4d4e2d6da6a78c5417e2f989747ef70ec1e02548eb9ae6ad",
+  "code/rag_study/pilot_artifacts.py": "092685675ca4f72fbf7eaf4adeaea57818d43bccd8fc2eab2b6106247bfaad4d",
+  "code/rag_study/provenance.py": "b4971959e219b106de4ae8fab0366ef56ea40e2ea8ae44909e535957744a7438",
+  "code/rag_study/retrieval.py": "147c2fee8a969660cc6b82f8bbc4bc221da329c8d5e47e8c123dea1cf332545d",
+  "code/rag_study/retrieval_experiments.py": "2b76bba40a847f04f45f5110ade91ff064c6befe95214447e3f4f60eeeeb3e08",
+  "code/rag_study/retrieval_metrics.py": "9569d44d70237f0d6ca18943dc0c8f4c76bda7374c4634a95a6aee7a9c4a5b0d",
+  "code/rag_study/source_evidence.py": "78d2fc59df67fdc839cd34fbeaa3ef45530242dcbb525ea0f406973152b61d18",
+  "code/scripts/audit_pilot.py": "c6996f63461ac299c2942b3c67afb53d02f68195d94c09dd03d658eb34471b1b",
+  "code/scripts/build_pilot_corpus.py": "41ccc0cbe72ab077a1025781e5e3b4e88bbdb72703937461762c92f0d787a5c6",
+  "code/scripts/build_pilot_questions.py": "ec436a186387071aa72a3e2d377fcee088027c1534abd73d51dbc3e8adc15b62",
+  "manifest.json": "0e68e123c710d2b3105618510d01a02e0040cce6a291a146d1c45db24aa512ac",
+  "predictions.jsonl": "e12b435241d61c9733c15e51aa1a8f4af874dbc14dc43774e3a8cde0e7ec84db",
+  "questions.jsonl": "cb9830409206f6731485e47fd774f12c2e7c18edb141a9c0eccf7c99869f663e",
+  "summary.json": "71aec94a799cbf3313034f5a3ec6d8fae83ed9e933a2be96476a89d383951af2"
+}

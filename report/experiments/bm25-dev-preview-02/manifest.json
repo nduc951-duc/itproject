@@ -1,0 +1,144 @@
+{
+  "experiment": "bm25_original_paragraphs_v2",
+  "created_at_utc": "2026-11-15T06:10:35.708523+00:00",
+  "mode": "draft_dev_preview",
+  "split": "dev",
+  "k": 5,
+  "k1": 1.2,
+  "b": 0.75,
+  "segmentation": "non-empty original TXT paragraphs, including standalone title",
+  "normalization": "NFC + casefold + Unicode word runs; syllables, no stopwords, accents retained",
+  "idf": "log(1+(N-df+0.5)/(df+0.5))",
+  "query_term_weight": "binary",
+  "score": "sum(idf * tf*(k1+1)/(tf+k1*(1-b+b*dl/avgdl)))",
+  "tie_break": "score descending then passage_id ascending; zero-score hits omitted",
+  "questions_source_sha256": "706dcbe0b1b37b4e896c3b90346c3dc5878fcf9bd418f2bd39286d646ddfa0b0",
+  "evaluated_question_ids": [
+    "pilot-001",
+    "pilot-002",
+    "pilot-003",
+    "pilot-004",
+    "pilot-005",
+    "pilot-006",
+    "pilot-007",
+    "pilot-008",
+    "pilot-009",
+    "pilot-010",
+    "pilot-011",
+    "pilot-012",
+    "pilot-013",
+    "pilot-014",
+    "pilot-015",
+    "pilot-016",
+    "pilot-017",
+    "pilot-018",
+    "pilot-031",
+    "pilot-032",
+    "pilot-033",
+    "pilot-034",
+    "pilot-037",
+    "pilot-038"
+  ],
+  "corpus": [
+    {
+      "path": "01-hoc-may.txt",
+      "source_sha256": "9c2978b24b2fc4e5734b32f4fab802c762ae47ad6a30c2a2c4b907ff5e0ff139",
+      "utf8_bytes": 1292
+    },
+    {
+      "path": "02-tri-tue-nhan-tao.txt",
+      "source_sha256": "cdf6385eed8a80a20bbf7aae80e5238cdc255c5b23b94419dc80a6edd8fb38b7",
+      "utf8_bytes": 4199
+    },
+    {
+      "path": "03-hoc-sau.txt",
+      "source_sha256": "d5ce1e53c31ca42ad66161765c7139cbbc9b2fbdd59ca82acbf5dc87ba68abc3",
+      "utf8_bytes": 2728
+    },
+    {
+      "path": "04-xu-ly-ngon-ngu.txt",
+      "source_sha256": "329426055edc66ab57d5eb4ed45277d6ccf3efca8731c6545cdc30e0af7d5858",
+      "utf8_bytes": 462
+    },
+    {
+      "path": "05-khai-pha-du-lieu.txt",
+      "source_sha256": "2b03b8bb9c18d97107cc436a944edb1db56a1ac12fd27792f5d2300d1f9a6ca2",
+      "utf8_bytes": 1060
+    },
+    {
+      "path": "06-thi-giac-may-tinh.txt",
+      "source_sha256": "39034d6ee976593d7621f3b87d0584442c4a906cd0d2a8739d0803b7663006fe",
+      "utf8_bytes": 1898
+    },
+    {
+      "path": "07-hoc-co-giam-sat.txt",
+      "source_sha256": "2516439673f1f1cb1e72fb6fa049592bc149443b20aa07ea39e1f9e1f943ed25",
+      "utf8_bytes": 1749
+    },
+    {
+      "path": "08-hoc-khong-giam-sat.txt",
+      "source_sha256": "16502e112feabe4e76c772de6296496bb38c6fa18b8db41cf0cc83a1dc487867",
+      "utf8_bytes": 1319
+    },
+    {
+      "path": "09-hoc-tang-cuong.txt",
+      "source_sha256": "0f746612dff3814ccef75177dd02ff3304dd727df7a2cfdbec29e329ffff2b5f",
+      "utf8_bytes": 2856
+    },
+    {
+      "path": "10-mang-no-ron.txt",
+      "source_sha256": "5f451475a1c0e00450f64ae67c7437837dbcb37087fe40e3fa37bf29655348be",
+      "utf8_bytes": 1802
+    }
+  ],
+  "passage_count": 43,
+  "source_count": 10,
+  "python": "3.14.5 (main, May 10 2026, 20:29:46) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "index_seconds": 0.001876599999377504,
+  "timing_note": "Single local diagnostic run; no warm-up/repetition; not a latency benchmark",
+  "metric_definitions": {
+    "evidence_recall": "Best alternative fraction of unique anchors fully covered by the union of top-k ranges in matching source checksums",
+    "all_evidence_success": "1 if any alternative evidence set is fully covered by top-k",
+    "source_document_recall": "Best alternative fraction of source documents present in top-k",
+    "source_document_rr": "Inverse first passage rank from any relevant source document; a source-match proxy, not answer-bearing passage MRR"
+  },
+  "provenance_version": "source_snapshot_v1",
+  "code_sha256": "8b8f90ce3ee656e6aa7cc8a69cfe2aca37bb7a1cf3fc16b73705bc091bf75f64",
+  "code_file_sha256": {
+    "pyproject.toml": "51df20a2e7c388dddccb73175ab7540c4438217966faf62fb3b76ea630d6743b",
+    "rag_study/__init__.py": "42ed01923d2d68b92fd682439d394d373e10dd876c1b0fba7749e27e60990053",
+    "rag_study/__main__.py": "765525a5b0d1101bd9dc465b1ad44d9692c9af2334453183df350fada4f99b73",
+    "rag_study/chunking.py": "9326626f383397c9a064b24c5acf66cc3c6a32fa5279a5f83b5c40ef33573c03",
+    "rag_study/cli.py": "39445c30e9adc0603c3e680da22e4b732c78de4dbeee96f0264b8f4547370e19",
+    "rag_study/evaluation.py": "6bcbc2071a868d1a4bfdb92eab1616430cb0839064c9ef42cdb6c901a2682e31",
+    "rag_study/ingest.py": "f658d18b946ed573d34c0e1e00b7e3de31ea420f144df6e06612a665b43e2c3e",
+    "rag_study/models.py": "134af8214d2df90b4d4e2d6da6a78c5417e2f989747ef70ec1e02548eb9ae6ad",
+    "rag_study/pilot_artifacts.py": "092685675ca4f72fbf7eaf4adeaea57818d43bccd8fc2eab2b6106247bfaad4d",
+    "rag_study/provenance.py": "b4971959e219b106de4ae8fab0366ef56ea40e2ea8ae44909e535957744a7438",
+    "rag_study/retrieval.py": "147c2fee8a969660cc6b82f8bbc4bc221da329c8d5e47e8c123dea1cf332545d",
+    "rag_study/retrieval_experiments.py": "2b76bba40a847f04f45f5110ade91ff064c6befe95214447e3f4f60eeeeb3e08",
+    "rag_study/retrieval_metrics.py": "9569d44d70237f0d6ca18943dc0c8f4c76bda7374c4634a95a6aee7a9c4a5b0d",
+    "rag_study/source_evidence.py": "78d2fc59df67fdc839cd34fbeaa3ef45530242dcbb525ea0f406973152b61d18",
+    "scripts/audit_pilot.py": "c6996f63461ac299c2942b3c67afb53d02f68195d94c09dd03d658eb34471b1b",
+    "scripts/build_pilot_corpus.py": "41ccc0cbe72ab077a1025781e5e3b4e88bbdb72703937461762c92f0d787a5c6",
+    "scripts/build_pilot_questions.py": "ec436a186387071aa72a3e2d377fcee088027c1534abd73d51dbc3e8adc15b62"
+  },
+  "code_hash_policy": "SHA-256 per UTF-8 source file with LF newlines; combined hash over canonical sorted path-to-hash JSON",
+  "git_commit": "e4bb5139757b65a0e7b66cda620c09494b62be67",
+  "git_dirty": false,
+  "installed_versions": {
+    "pip": "26.1.1",
+    "rag-study": "0.1.0"
+  },
+  "hardware": {
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "logical_cpu_count": 20
+  },
+  "seed": null,
+  "seed_note": "No stochastic step in this BM25 implementation",
+  "cache_state": "No persistent index/query cache; freshly built in memory",
+  "metric_version": "source_range_coverage_v1",
+  "code_snapshot_directory": "code"
+}

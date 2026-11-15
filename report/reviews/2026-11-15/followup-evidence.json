@@ -1,0 +1,14 @@
+{
+  "code_checkpoint": "e4bb5139757b65a0e7b66cda620c09494b62be67",
+  "original_git_dirty": false,
+  "code_sha256": "8b8f90ce3ee656e6aa7cc8a69cfe2aca37bb7a1cf3fc16b73705bc091bf75f64",
+  "isolated_snapshot_import": true,
+  "prediction_count": 24,
+  "rankings_and_scores_match": true,
+  "metrics_match": true,
+  "tolerance": 1e-12,
+  "zero_answerable_benchmark_ready": false,
+  "zero_answerable_protocol_passed": false,
+  "compact_review_date_rejected": true,
+  "pilot_labels_sha256": "706dcbe0b1b37b4e896c3b90346c3dc5878fcf9bd418f2bd39286d646ddfa0b0"
+}

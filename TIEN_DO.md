@@ -1,6 +1,6 @@
 # Tiến độ tìm hiểu RAG
 
-**Cập nhật: 15/11/2026 — mốc 05: đã review tổng thể và bổ sung tiêu chí nghiệm thu.**
+**Cập nhật: 15/11/2026 — mốc 06: đã sửa gate/ngày duyệt, lưu phiên bản mã và theo dõi rủi ro.**
 
 Đây là trang mở đầu để bạn theo dõi. Mỗi mốc ghi việc đã làm, bằng chứng, kiến thức cần hiểu và bước tiếp theo. Có code chưa có nghĩa là đã có kết quả nghiên cứu.
 
@@ -28,6 +28,20 @@
 | 9. Tổng hợp/bảo vệ | Chưa bắt đầu | Viết dần sau từng thí nghiệm |
 
 Không tính phần trăm tổng vì khối lượng và dữ liệu thực tế chưa xác định đầy đủ.
+
+## Mốc 06 — Khắc phục rủi ro đầu tiên
+
+- Checkpoint nền 10cd570, checkpoint sửa lỗi e4bb513.
+- Run mới có snapshot/hash mã, Git commit/dirty, package versions, phần cứng/seed/cache và metric version.
+- Tách data/review/sample/protocol gates; benchmark_ready không còn suy từ CLI. Protocol chưa tự nghiệm thu.
+- Ngày review chỉ nhận YYYY-MM-DD và ngày hợp lệ.
+- **83 tests — OK**, có regression test fail trước sửa.
+- Dev preview 02 giữ nguyên metric, đã replay từ snapshot trong Python isolated mode.
+- [Full artifact preview 02](report/experiments/bm25-dev-preview-02/README.md).
+- [Bài 05 để đọc theo](docs/hoc-cung-du-an/05-phien-ban-run-va-cong-nghiem-thu.md).
+- AC-G01 và phần định dạng AC-D07 có bằng chứng sửa; AC-R01/R02/R04/R05 cải thiện cho run mới, chưa coi toàn G4 đạt.
+
+**Rủi ro còn mở:** nhãn chưa duyệt (RV-01), Chunk chưa nối runner (RV-03), separator/metric policy (RV-05), lý thuyết còn mỏng (RV-07). RV-02 đã giảm nhưng clean setup/completion/recovery còn cần kiểm tra.
 
 ## Mốc 05 — Review tổng kết và tiêu chí nghiệm thu
 
@@ -110,7 +124,7 @@ Mở terminal tại It project. Không cần kích hoạt venv:
     .\.venv\Scripts\python.exe -m rag_study validate-eval data/evaluation/questions.example.jsonl --corpus data/corpus
     .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 
-Kết quả hiện tại: **Ran 75 tests — OK**; editable install thành công; convert/chunk lưu JSON; validate-eval đối chiếu được nhãn với nguồn.
+Kết quả hiện tại: **Ran 83 tests — OK**; editable install thành công; convert/chunk lưu JSON; validate-eval đối chiếu được nhãn với nguồn.
 
 ## Bạn nên hiểu sau mốc này
 
@@ -121,16 +135,18 @@ Kết quả hiện tại: **Ran 75 tests — OK**; editable install thành công
 - Ground truth là đáp án/bằng chứng đã được người kiểm tra, không phải đáp án hệ thống tự sinh.
 - Whitespace unit hiện tại không phải token của model.
 
-## Việc tiếp theo theo thứ tự ưu tiên sau review
+## Việc tiếp theo
 
-1. RV-02 / AC-R01,R02: tạo checkpoint và nhận diện mã/môi trường cho run trước benchmark chính thức.
-2. RV-04 / AC-G01: sửa cờ readiness theo các cổng có bằng chứng, có regression test.
-3. RV-01,RV-06 / AC-D02,D04,D06,D07: duyệt pilot, cải thiện bằng chứng/câu ngoài phạm vi và kiểm tra ngày review đúng hợp đồng.
-4. RV-07 / AC-L01,L02: đọc sâu và viết phần nguyên lý/ưu nhược điểm song song cài đặt.
-5. RV-03,RV-05 / AC-C01,P02,M03: nối Chunk → retrieval bằng original-source ranges, chốt separator policy.
-6. Sau các điều kiện phụ thuộc mới so chunking/embedding; converter PDF/OCR/bảng/hình vẫn cần gói nghiên cứu riêng.
-
-Có thể thực hiện các việc độc lập chưa phụ thuộc duyệt nhãn, nhưng không tự duyệt nhãn hoặc gọi preview là benchmark chính thức.
+1. RV-01/RV-07: duyệt/cải thiện pilot và viết sâu lý thuyết; agent không tự duyệt thay người.
+2. RV-03/RV-05: nối Chunk vào passage bằng source range, khóa separator policy trước so sánh.
+3. Hoàn thiện completion/recovery và clean setup để đóng các phần traceability còn lại.
+4. Sau đó so chunking/embedding với protocol cố định; chưa mở test để tuning.
+5. PDF/OCR/bảng/hình vẫn cần dữ liệu chuẩn và nghiên cứu riêng.
 ## Quy tắc cập nhật
 
 Mỗi mốc có ngày, việc làm, mã AC nghiệm thu, artifact/lệnh kiểm tra và điều chưa kết luận được. Xem [nhật ký](docs/nhat-ky.md) để biết các quyết định. Chỉ ghi kết quả nghiên cứu sau khi chạy và lưu cấu hình.
+## Quy tắc báo lại rủi ro chưa giải quyết
+
+Theo yêu cầu người dùng, mỗi mốc phải rà [sổ rủi ro](docs/RUI_RO.md). Nếu còn rủi ro ảnh hưởng bước tiếp/nghiệm thu, phải báo ngắn trong câu trả lời; không chỉ cập nhật file.
+
+Trước benchmark chính thức, mở test hoặc batch API có phí, rà toàn bộ rủi ro và AC phụ thuộc. Chưa xử lý thì ghi rõ chưa xử lý; không âm thầm bỏ qua hoặc tự đổi draft thành approved. Quy tắc này cũng được giữ trong AGENTS.md cho các phiên sau.
