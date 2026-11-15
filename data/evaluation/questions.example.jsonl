@@ -1,0 +1,2 @@
+{"question_id":"ocr-001","question":"Quy trình kiểm tra OCR tối thiểu cần lưu những thông tin nào?","answerable":true,"reference_answer":"Tên file nguồn, số trang, công cụ OCR và ngôn ngữ nhận dạng.","evidence":[{"document_id":"doc_79165eb34d218751","block_id":"doc_79165eb34d218751:b0004","quote":"Một quy trình kiểm tra tối thiểu cần lưu lại tên file nguồn, số trang, công cụ OCR và ngôn ngữ nhận dạng."}]}
+{"question_id":"ocr-002","question":"Mô hình OCR nào có tốc độ GPU cao nhất?","answerable":false,"reference_answer":null,"evidence":[]}

@@ -1,0 +1,40 @@
+{
+  "readiness_with_zero_answerable_questions": {
+    "benchmark_ready": true,
+    "answerable_count": 0,
+    "evidence_recall": null,
+    "interpretation": "Current readiness flag represents metadata gate only; not sufficient to certify a benchmark."
+  },
+  "non_documented_review_date_format": {
+    "value": "20261115",
+    "validation_errors": [],
+    "accepted": true,
+    "expected_contract": "YYYY-MM-DD"
+  },
+  "strict_anchor_spanning_blank_line": {
+    "metrics": {
+      "evidence_recall": 0.0,
+      "all_evidence_success": 0.0,
+      "source_document_recall": 1.0,
+      "source_document_rr": 1.0
+    },
+    "interpretation": "Both text parts are present, but missing source whitespace prevents full exact-range coverage. Annotation policy must address this."
+  },
+  "run_code_identity": {
+    "git_commit": null,
+    "code_sha256": null,
+    "installed_versions": null,
+    "recorded_python": true
+  },
+  "input_sha256": {
+    "data/manifests/pilot-v1.json": "071785e3373d88aa158d6a926cd66ededf4b3afa98ae897fd9c26a9943ddef19",
+    "data/evaluation/pilot-v1.questions.jsonl": "706dcbe0b1b37b4e896c3b90346c3dc5878fcf9bd418f2bd39286d646ddfa0b0"
+  },
+  "pilot_integrity": {
+    "source_count": 10,
+    "question_count": 40,
+    "approved_count": 0,
+    "checksum_errors": []
+  },
+  "git_has_checkpoint": false
+}

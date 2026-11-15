@@ -1,0 +1,4 @@
+id,title,url,read_status,application,remaining
+RAG2020,Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,https://arxiv.org/abs/2005.11401,abstract checked 2026-11-15,original RAG versus modular pipeline,full method and experiments
+DPR2020,Dense Passage Retrieval for Open-Domain Question Answering,https://arxiv.org/abs/2004.04906,abstract checked 2026-11-15,dual encoder retrieval,losses negative sampling and benchmark
+HAYSTACK,Evaluation,https://docs.haystack.deepset.ai/docs/evaluation,page read 2026-11-15,component and end-to-end evaluation,exact selected metric definitions

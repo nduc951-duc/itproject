@@ -1,0 +1,18 @@
+{
+  "mode": "draft_dev_preview",
+  "benchmark_ready": false,
+  "split": "dev",
+  "k": 5,
+  "questions_evaluated": 24,
+  "answerable_count": 22,
+  "unanswerable_count": 2,
+  "metrics": {
+    "evidence_recall": 0.8863636363636364,
+    "all_evidence_success": 0.8636363636363636,
+    "source_document_recall": 0.9318181818181818,
+    "source_document_rr": 0.875
+  },
+  "aggregation": "Macro mean over answerable questions only; null for no answerable questions",
+  "no_hits_count": 0,
+  "warning": "Draft scores are technical preview only. No generation or answer-accuracy measurement. Document-level source hits can miss the actual evidence. Reviewed status is declared metadata, not external identity verification."
+}

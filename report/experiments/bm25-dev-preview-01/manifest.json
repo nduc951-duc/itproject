@@ -1,0 +1,106 @@
+{
+  "experiment": "bm25_original_paragraphs_v1",
+  "created_at_utc": "2026-11-15T02:39:09.262057+00:00",
+  "mode": "draft_dev_preview",
+  "split": "dev",
+  "k": 5,
+  "k1": 1.2,
+  "b": 0.75,
+  "segmentation": "non-empty original TXT paragraphs, including standalone title",
+  "normalization": "NFC + casefold + Unicode word runs; syllables, no stopwords, accents retained",
+  "idf": "log(1+(N-df+0.5)/(df+0.5))",
+  "query_term_weight": "binary",
+  "score": "sum(idf * tf*(k1+1)/(tf+k1*(1-b+b*dl/avgdl)))",
+  "tie_break": "score descending then passage_id ascending; zero-score hits omitted",
+  "questions_source_sha256": "706dcbe0b1b37b4e896c3b90346c3dc5878fcf9bd418f2bd39286d646ddfa0b0",
+  "evaluated_question_ids": [
+    "pilot-001",
+    "pilot-002",
+    "pilot-003",
+    "pilot-004",
+    "pilot-005",
+    "pilot-006",
+    "pilot-007",
+    "pilot-008",
+    "pilot-009",
+    "pilot-010",
+    "pilot-011",
+    "pilot-012",
+    "pilot-013",
+    "pilot-014",
+    "pilot-015",
+    "pilot-016",
+    "pilot-017",
+    "pilot-018",
+    "pilot-031",
+    "pilot-032",
+    "pilot-033",
+    "pilot-034",
+    "pilot-037",
+    "pilot-038"
+  ],
+  "corpus": [
+    {
+      "path": "01-hoc-may.txt",
+      "source_sha256": "9c2978b24b2fc4e5734b32f4fab802c762ae47ad6a30c2a2c4b907ff5e0ff139",
+      "utf8_bytes": 1292
+    },
+    {
+      "path": "02-tri-tue-nhan-tao.txt",
+      "source_sha256": "cdf6385eed8a80a20bbf7aae80e5238cdc255c5b23b94419dc80a6edd8fb38b7",
+      "utf8_bytes": 4199
+    },
+    {
+      "path": "03-hoc-sau.txt",
+      "source_sha256": "d5ce1e53c31ca42ad66161765c7139cbbc9b2fbdd59ca82acbf5dc87ba68abc3",
+      "utf8_bytes": 2728
+    },
+    {
+      "path": "04-xu-ly-ngon-ngu.txt",
+      "source_sha256": "329426055edc66ab57d5eb4ed45277d6ccf3efca8731c6545cdc30e0af7d5858",
+      "utf8_bytes": 462
+    },
+    {
+      "path": "05-khai-pha-du-lieu.txt",
+      "source_sha256": "2b03b8bb9c18d97107cc436a944edb1db56a1ac12fd27792f5d2300d1f9a6ca2",
+      "utf8_bytes": 1060
+    },
+    {
+      "path": "06-thi-giac-may-tinh.txt",
+      "source_sha256": "39034d6ee976593d7621f3b87d0584442c4a906cd0d2a8739d0803b7663006fe",
+      "utf8_bytes": 1898
+    },
+    {
+      "path": "07-hoc-co-giam-sat.txt",
+      "source_sha256": "2516439673f1f1cb1e72fb6fa049592bc149443b20aa07ea39e1f9e1f943ed25",
+      "utf8_bytes": 1749
+    },
+    {
+      "path": "08-hoc-khong-giam-sat.txt",
+      "source_sha256": "16502e112feabe4e76c772de6296496bb38c6fa18b8db41cf0cc83a1dc487867",
+      "utf8_bytes": 1319
+    },
+    {
+      "path": "09-hoc-tang-cuong.txt",
+      "source_sha256": "0f746612dff3814ccef75177dd02ff3304dd727df7a2cfdbec29e329ffff2b5f",
+      "utf8_bytes": 2856
+    },
+    {
+      "path": "10-mang-no-ron.txt",
+      "source_sha256": "5f451475a1c0e00450f64ae67c7437837dbcb37087fe40e3fa37bf29655348be",
+      "utf8_bytes": 1802
+    }
+  ],
+  "passage_count": 43,
+  "source_count": 10,
+  "python": "3.14.5 (main, May 10 2026, 20:29:46) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "index_seconds": 0.0012254000175744295,
+  "timing_note": "Single local diagnostic run; no warm-up/repetition; not a latency benchmark",
+  "metric_definitions": {
+    "evidence_recall": "Best alternative fraction of unique anchors fully covered by the union of top-k ranges in matching source checksums",
+    "all_evidence_success": "1 if any alternative evidence set is fully covered by top-k",
+    "source_document_recall": "Best alternative fraction of source documents present in top-k",
+    "source_document_rr": "Inverse first passage rank from any relevant source document; a source-match proxy, not answer-bearing passage MRR"
+  }
+}
