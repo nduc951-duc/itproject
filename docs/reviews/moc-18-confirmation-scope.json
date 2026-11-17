@@ -1,0 +1,124 @@
+{
+  "frozen_at": "2026-11-17T05:59:11.668135Z",
+  "head": "a1d6d8dd77b7d76b4d55bb41bae1c12ea024b444",
+  "scope": "M18 round-1 fix confirmation; read-only, no tests or project evaluation.",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "523aa1792ece390bf92adca124ec6b46179a4ffb68e5975f62f6503cd46863f6"
+    },
+    {
+      "path": "TIEN_DO.md",
+      "sha256": "1e36eb3886873f4b3a6650455b72d9bc69b83912a84d40bfbd17d64e1fce992a"
+    },
+    {
+      "path": "docs/RUI_RO.md",
+      "sha256": "f12c583cf5c854969512b39061a7526150125e27e50ea5e05a4a75aea6ec3319"
+    },
+    {
+      "path": "docs/TIEU_CHI_NGHIEM_THU.md",
+      "sha256": "f14b04a7206783368f8350bd3fb497dd1af525ae4014b6c6e92274b1c7dc6bb9"
+    },
+    {
+      "path": "docs/data-contract.md",
+      "sha256": "5dbc69c439d9c879d5c27ee1617969694c34279400b5586c9b8d70e19e8c9e4a"
+    },
+    {
+      "path": "docs/hoc-cung-du-an/11-source-map-schema.md",
+      "sha256": "daebb2e7f8631a461f4a273ab66b5a2b4f7d418dba9c0428b2200caf21e0c8bf"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-17-chunk-bm25-source-map.md",
+      "sha256": "dd3b4e174ed1efcaaec31239b501f1cbe12c7a22169556cd3542a8a59d991920"
+    },
+    {
+      "path": "report/09-source-map-schema.md",
+      "sha256": "5ac6eeae5a73fe970ba9c23d8771a13e3ca7db56e5c285ecc6da61eb56bb1240"
+    },
+    {
+      "path": "report/10-chunk-bm25-adapter.md",
+      "sha256": "831b896e2cdf144bb927fca2d6c699d5f43ebcbeeb09c48ea8c7c1f11d6f57a8"
+    },
+    {
+      "path": "docs/reviews/moc-18-review-round-1.md",
+      "sha256": "986fbaa7f11d52f7ad0bdfc65f1f7b92cbe6af1ad8f758adefd556f853569b51"
+    },
+    {
+      "path": "docs/reviews/moc-18-handoff.md",
+      "sha256": "b2b8db5c5584fdae0f8c2a394a3047f38488e623d57f2105ba29d6bdb9f59ae8"
+    },
+    {
+      "path": "docs/reviews/moc-18-review-scope.json",
+      "sha256": "02f7dc1e6eb6ba5060dc624b17b2ef90d4740362fd83baf519c495fbf5ca1a03"
+    },
+    {
+      "path": "rag_study/models.py",
+      "sha256": "b84445ab26bc9e8c44076406713a5c1861cf449ac9bde073f3429b7bd6d84d10"
+    },
+    {
+      "path": "rag_study/ingest.py",
+      "sha256": "4db1884abd3cba3d8b3da0ad15d7278a278f938a481181341588a52f380a4ba4"
+    },
+    {
+      "path": "rag_study/source_mapping.py",
+      "sha256": "28d9e66ef8be3b5706425bcb4a45bab4fd63403c49da3f3d4e88514fa011148e"
+    },
+    {
+      "path": "rag_study/chunk_passages.py",
+      "sha256": "b0bf13a877541adcff80574dd9b40df272b719049b1b1625b8c8d44cbe619fd1"
+    },
+    {
+      "path": "rag_study/retrieval.py",
+      "sha256": "a2c99741bc2dec7f4fce176027d6a92e3152920871b871e94bc495b1b9baa438"
+    },
+    {
+      "path": "rag_study/retrieval_metrics.py",
+      "sha256": "ca588e7c6cc9bb8ae4ff2dc36d5c92c476f8b77e1620f30349d39f4f0bd654bb"
+    },
+    {
+      "path": "rag_study/retrieval_experiments.py",
+      "sha256": "145e857ea3df0aa34ab1dd5e04841e0e62f443ba5d4df439f6c86b989bfb3972"
+    },
+    {
+      "path": "rag_study/cli.py",
+      "sha256": "9185bb8a7f6e515a459d2f15b56fc414fb23dffa29b0645b5153269110d45e33"
+    },
+    {
+      "path": "tests/test_source_mapping.py",
+      "sha256": "7fa45aefe64f5c3803fab802a0c1576a6820808462cce69371e55f54da0d5181"
+    },
+    {
+      "path": "tests/test_ingest.py",
+      "sha256": "4db5e3d6fc76e85228c8e44e9e0f4f127563fc72baf63ad9db0050d22d0d36c1"
+    },
+    {
+      "path": "tests/test_chunk_passages.py",
+      "sha256": "d9ad4c56629016954ab8a9d33b35333edd90266262d3de5b3cd5308a8291940a"
+    },
+    {
+      "path": "tests/test_retrieval_metrics.py",
+      "sha256": "1cfb1a853f357b392cdf5a510bdf27833a98a372019d6a86deccc71bf5ea84da"
+    },
+    {
+      "path": "tests/test_retrieval_experiments.py",
+      "sha256": "0a0af33e52be9488bc3cfc802095a37dd06a6ef963f2feb21ab620d04dcc07c9"
+    },
+    {
+      "path": "tests/test_cli.py",
+      "sha256": "67af7017b7f2609ae45fe49efd7421e93a61fe5216ea88eae7cbf22ae768278f"
+    },
+    {
+      "path": "tests/test_retrieval_protocol.py",
+      "sha256": "f6fdeaef29673b671d52c2c1e112c4e546c2586432dc3a70f76005947bbc60d5"
+    },
+    {
+      "path": ".superpowers/sdd/2026-11-17-chunk-bm25-source-map/progress.md",
+      "sha256": "804877ba33da8c5087b2cf5dfe7d8ef6ace4f5dd1c834e18fceab7b79283b618"
+    },
+    {
+      "path": "docs/reviews/moc-18-confirmation-handoff.md",
+      "sha256": "5976907b8e5f4235e4577e6bd2a7f5f6626b9de092b9e6d3e7cec837c08a301d"
+    }
+  ],
+  "milestone": "M18 confirmation review"
+}

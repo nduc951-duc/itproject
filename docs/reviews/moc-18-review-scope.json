@@ -1,0 +1,112 @@
+{
+  "frozen_at": "2026-11-17T05:53:04.658461Z",
+  "head": "a1d6d8dd77b7d76b4d55bb41bae1c12ea024b444",
+  "scope": "M18 implementation and software-contract review; source files and tests only, no benchmark/data acceptance.",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "523aa1792ece390bf92adca124ec6b46179a4ffb68e5975f62f6503cd46863f6"
+    },
+    {
+      "path": "TIEN_DO.md",
+      "sha256": "7d5e5bfc47ca96f66cf11cddf69d9b45b296a14da48d27de71ad093ba45029f1"
+    },
+    {
+      "path": "docs/RUI_RO.md",
+      "sha256": "1a950a2727561ebed0ec3f6743358613c6b49dae323a9598db889851ca8dd82b"
+    },
+    {
+      "path": "docs/TIEU_CHI_NGHIEM_THU.md",
+      "sha256": "f14b04a7206783368f8350bd3fb497dd1af525ae4014b6c6e92274b1c7dc6bb9"
+    },
+    {
+      "path": "docs/data-contract.md",
+      "sha256": "5dbc69c439d9c879d5c27ee1617969694c34279400b5586c9b8d70e19e8c9e4a"
+    },
+    {
+      "path": "docs/hoc-cung-du-an/11-source-map-schema.md",
+      "sha256": "daebb2e7f8631a461f4a273ab66b5a2b4f7d418dba9c0428b2200caf21e0c8bf"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-17-chunk-bm25-source-map.md",
+      "sha256": "dd3b4e174ed1efcaaec31239b501f1cbe12c7a22169556cd3542a8a59d991920"
+    },
+    {
+      "path": "report/09-source-map-schema.md",
+      "sha256": "5ac6eeae5a73fe970ba9c23d8771a13e3ca7db56e5c285ecc6da61eb56bb1240"
+    },
+    {
+      "path": "report/10-chunk-bm25-adapter.md",
+      "sha256": "48ae2de1f96807e0e2b335468ac0ae0486eb1f294a31db64c7ae289e804439b8"
+    },
+    {
+      "path": "rag_study/models.py",
+      "sha256": "b84445ab26bc9e8c44076406713a5c1861cf449ac9bde073f3429b7bd6d84d10"
+    },
+    {
+      "path": "rag_study/ingest.py",
+      "sha256": "4db1884abd3cba3d8b3da0ad15d7278a278f938a481181341588a52f380a4ba4"
+    },
+    {
+      "path": "rag_study/source_mapping.py",
+      "sha256": "0a10d13dc58f9d5aa109f216a160c3cb4051b5d91d47160d9c6c526f35112e84"
+    },
+    {
+      "path": "rag_study/chunk_passages.py",
+      "sha256": "e4ff0e80b7ba63f86fc8c0c9f04b4bb8018cc34d0815649c9f6f50e0f97d6c00"
+    },
+    {
+      "path": "rag_study/retrieval.py",
+      "sha256": "a2c99741bc2dec7f4fce176027d6a92e3152920871b871e94bc495b1b9baa438"
+    },
+    {
+      "path": "rag_study/retrieval_metrics.py",
+      "sha256": "564fc72e13034a1d505501d47762a1fd54a6b919eba5a11474558cf486c8d100"
+    },
+    {
+      "path": "rag_study/retrieval_experiments.py",
+      "sha256": "145e857ea3df0aa34ab1dd5e04841e0e62f443ba5d4df439f6c86b989bfb3972"
+    },
+    {
+      "path": "rag_study/cli.py",
+      "sha256": "9185bb8a7f6e515a459d2f15b56fc414fb23dffa29b0645b5153269110d45e33"
+    },
+    {
+      "path": "tests/test_source_mapping.py",
+      "sha256": "15c59b17f129b8e12080a6acf7fa88d7cc28c9d7eefff17c759c27f6bc725efb"
+    },
+    {
+      "path": "tests/test_ingest.py",
+      "sha256": "4db5e3d6fc76e85228c8e44e9e0f4f127563fc72baf63ad9db0050d22d0d36c1"
+    },
+    {
+      "path": "tests/test_chunk_passages.py",
+      "sha256": "248778a61e745cab313f8f0adaff28f88333e8e2eebc08ea05651a59d3fa28bf"
+    },
+    {
+      "path": "tests/test_retrieval_metrics.py",
+      "sha256": "10b6f81651bcccbd56d599996b77f060b41c38583f29b01354492d7a6b7bb6dd"
+    },
+    {
+      "path": "tests/test_retrieval_experiments.py",
+      "sha256": "0a0af33e52be9488bc3cfc802095a37dd06a6ef963f2feb21ab620d04dcc07c9"
+    },
+    {
+      "path": "tests/test_cli.py",
+      "sha256": "67af7017b7f2609ae45fe49efd7421e93a61fe5216ea88eae7cbf22ae768278f"
+    },
+    {
+      "path": "tests/test_retrieval_protocol.py",
+      "sha256": "f6fdeaef29673b671d52c2c1e112c4e546c2586432dc3a70f76005947bbc60d5"
+    },
+    {
+      "path": ".superpowers/sdd/2026-11-17-chunk-bm25-source-map/progress.md",
+      "sha256": "cfd65d60168a9d512a6d13f2c06f5a177a996a559a47e12279e2276a61c38c90"
+    },
+    {
+      "path": "docs/reviews/moc-18-handoff.md",
+      "sha256": "b2b8db5c5584fdae0f8c2a394a3047f38488e623d57f2105ba29d6bdb9f59ae8"
+    }
+  ],
+  "milestone": "M18 read-only reviewer"
+}
