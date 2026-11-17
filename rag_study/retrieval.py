@@ -8,6 +8,14 @@ import math
 from pathlib import Path
 import re
 import unicodedata
+from typing import Protocol
+
+
+class TextPassage(Protocol):
+    """Minimum passage shape required by the BM25 index."""
+
+    passage_id: str
+    text: str
 
 
 @dataclass(frozen=True, slots=True)
@@ -25,7 +33,7 @@ class Passage:
 
 @dataclass(frozen=True, slots=True)
 class SearchHit:
-    passage: Passage
+    passage: TextPassage
     score: float
 
     def to_dict(self):
@@ -81,7 +89,7 @@ class BM25Index:
     score = sum IDF(t) * tf*(k1+1)/(tf + k1*(1-b+b*dl/avgdl))
     IDF = log(1+(N-df+0.5)/(df+0.5)).
     """
-    def __init__(self, passages: list[Passage], k1: float = 1.2, b: float = .75):
+    def __init__(self, passages: list[TextPassage], k1: float = 1.2, b: float = .75):
         if not math.isfinite(k1) or k1 <= 0 or not math.isfinite(b) or not 0 <= b <= 1:
             raise ValueError("BM25 requires finite k1 > 0 and 0 <= b <= 1")
         if len({p.passage_id for p in passages}) != len(passages):

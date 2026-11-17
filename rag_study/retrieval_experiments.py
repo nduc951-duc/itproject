@@ -9,19 +9,28 @@ from pathlib import Path
 import sys
 from time import perf_counter
 
+from .chunk_passages import chunk_passages
+from .chunking import chunk_document
 from .evaluation import validate_evaluation_file
+from .ingest import load_document
 from .retrieval import BM25Index, paragraph_passages
 from .retrieval_metrics import METRIC_NAMES, evidence_metrics
 from .provenance import capture_provenance
 
 
-def load_txt_corpus(corpus_dir: str | Path):
+def _corpus_files(corpus_dir: str | Path) -> tuple[Path, list[Path]]:
     root = Path(corpus_dir)
     if not root.is_dir():
         raise ValueError("Corpus directory does not exist")
     files = sorted(path for path in root.rglob("*") if path.is_file())
     if not files or any(path.suffix.lower() != ".txt" for path in files):
-        raise ValueError("This baseline requires a non-empty, TXT-only corpus directory")
+        raise ValueError("BM25 experiment requires a non-empty, TXT-only corpus directory")
+    return root, files
+
+
+def load_txt_corpus(corpus_dir: str | Path):
+    """Load the original-paragraph baseline; its output contract remains unchanged."""
+    root, files = _corpus_files(corpus_dir)
     by_id = {}
     corpus_manifest = []
     for path in files:
@@ -37,6 +46,35 @@ def load_txt_corpus(corpus_dir: str | Path):
     return list(by_id.values()), corpus_manifest
 
 
+def load_chunk_corpus(
+    corpus_dir: str | Path, *, max_units: int = 120, overlap_units: int = 0
+):
+    """Load TXT documents, chunk them, and retain source-coordinate ranges."""
+    if type(max_units) is not int or max_units < 1:
+        raise ValueError("max_units must be a positive integer")
+    if type(overlap_units) is not int or not 0 <= overlap_units < max_units:
+        raise ValueError("overlap_units must be between zero and max_units - 1")
+    root, files = _corpus_files(corpus_dir)
+    passages_by_id = {}
+    corpus_manifest = []
+    for path in files:
+        raw = path.read_bytes()
+        document = load_document(path)
+        chunks = chunk_document(document, max_units=max_units, overlap_units=overlap_units)
+        passages = chunk_passages(document, chunks)
+        corpus_manifest.append(dict(
+            path=path.relative_to(root).as_posix(),
+            source_sha256=hashlib.sha256(raw).hexdigest(),
+            utf8_bytes=len(raw),
+            chunk_count=len(chunks),
+        ))
+        for passage in passages:
+            passages_by_id.setdefault(passage.passage_id, passage)
+    if not passages_by_id:
+        raise ValueError("Corpus has no non-empty chunk passages")
+    return list(passages_by_id.values()), corpus_manifest
+
+
 def run_bm25(
     questions_path: str | Path,
     corpus_dir: str | Path,
@@ -47,6 +85,9 @@ def run_bm25(
     k: int = 5,
     k1: float = 1.2,
     b: float = .75,
+    segmentation: str = "paragraphs",
+    max_units: int = 120,
+    overlap_units: int = 0,
 ) -> dict:
     if split not in ("dev", "test"):
         raise ValueError("split must be dev or test")
@@ -54,6 +95,10 @@ def run_bm25(
         raise ValueError("Draft preview cannot evaluate the test split")
     if type(k) is not int or k < 1:
         raise ValueError("k must be a positive integer")
+    if segmentation not in ("paragraphs", "chunks"):
+        raise ValueError("segmentation must be paragraphs or chunks")
+    if output_dir is None:
+        raise ValueError("output_dir is required")
     questions_path, output = Path(questions_path), Path(output_dir)
     if output.exists() and (not output.is_dir() or any(output.iterdir())):
         raise ValueError("Output run already exists; choose a new output directory")
@@ -71,7 +116,15 @@ def run_bm25(
     if not allow_draft and any(row["review"]["status"] != "approved" for row in selected):
         raise ValueError("Human review required; use --allow-draft for dev preview only")
 
-    passages, corpus_manifest = load_txt_corpus(corpus_dir)
+    if segmentation == "paragraphs":
+        passages, corpus_manifest = load_txt_corpus(corpus_dir)
+        metric_version = "source_range_coverage_v1"
+    else:
+        passages, corpus_manifest = load_chunk_corpus(
+            corpus_dir, max_units=max_units, overlap_units=overlap_units
+        )
+        metric_version = "source_range_coverage_v2"
+
     index_start = perf_counter()
     index = BM25Index(passages, k1=k1, b=b)
     indexing_seconds = perf_counter() - index_start
@@ -85,7 +138,11 @@ def run_bm25(
             question_id=row["question_id"], question=row["question"],
             question_type=row["question_type"], split=split,
             answerable=row["answerable"], review_status=row["review"]["status"],
-            metrics=evidence_metrics(row["evidence_sets"], hits, k),
+            metrics=evidence_metrics(
+                row["evidence_sets"], hits, k,
+                metric_version=metric_version,
+                coordinate_scheme="decoded_text_codepoint_v1",
+            ),
             query_seconds=query_seconds,
             hits=[hit.to_dict() for hit in hits],
         ))
@@ -104,6 +161,7 @@ def run_bm25(
     )
     summary = dict(
         mode=mode, benchmark_ready=False, split=split, k=k,
+        segmentation=segmentation,
         gates=gates,
         acceptance_status="draft_preview" if allow_draft else "not_assessed",
         acceptance_note="The runner validates data and declared review metadata only. "
@@ -114,14 +172,23 @@ def run_bm25(
         aggregation="Macro mean over answerable questions only; null for no answerable questions",
         no_hits_count=sum(not prediction["hits"] for prediction in predictions),
         warning="Draft scores are technical preview only. No generation or answer-accuracy "
-                "measurement. Document-level source hits can miss the actual evidence. "
+                "measurement. Retrieved source ranges still do not measure answer correctness. "
                 "Reviewed status is declared metadata, not external identity verification.",
     )
+    if segmentation == "chunks":
+        summary["chunking"] = dict(
+            strategy="paragraph_aware_window_v2",
+            unit_definition="whitespace-delimited unit, not a model tokenizer token",
+            max_units=max_units, overlap_units=overlap_units,
+        )
+
     manifest = dict(
-        experiment="bm25_original_paragraphs_v2",
+        experiment=("bm25_original_paragraphs_v2" if segmentation == "paragraphs"
+                    else "bm25_chunks_v1"),
         created_at_utc=datetime.now(timezone.utc).isoformat(),
         mode=mode, split=split, k=k, k1=k1, b=b,
-        segmentation="non-empty original TXT paragraphs, including standalone title",
+        segmentation=("non-empty original TXT paragraphs, including standalone title"
+                      if segmentation == "paragraphs" else "paragraph_aware_window_v2 chunks"),
         normalization="NFC + casefold + Unicode word runs; syllables, no stopwords, accents retained",
         idf="log(1+(N-df+0.5)/(df+0.5))", query_term_weight="binary",
         score="sum(idf * tf*(k1+1)/(tf+k1*(1-b+b*dl/avgdl)))",
@@ -135,18 +202,27 @@ def run_bm25(
         timing_note="Single local diagnostic run; no warm-up/repetition; not a latency benchmark",
         metric_definitions={
             "evidence_recall": "Best alternative fraction of unique anchors fully covered by "
-                               "the union of top-k ranges in matching source checksums",
+                               "the union of top-k source ranges with matching source checksum",
             "all_evidence_success": "1 if any alternative evidence set is fully covered by top-k",
             "source_document_recall": "Best alternative fraction of source documents present in top-k",
-            "source_document_rr": "Inverse first passage rank from any relevant source document; "
+            "source_document_rr": "Inverse first hit rank from any relevant source document; "
                                   "a source-match proxy, not answer-bearing passage MRR",
         },
+        metric_version=metric_version,
+        code_snapshot_directory="code",
     )
+    if segmentation == "chunks":
+        manifest["chunking"] = dict(
+            strategy="paragraph_aware_window_v2",
+            unit_definition="whitespace-delimited unit, not a model tokenizer token",
+            max_units=max_units, overlap_units=overlap_units,
+        )
+        manifest["coordinate_scheme"] = "decoded_text_codepoint_v1"
+        manifest["source_map_version"] = "block_source_map_v1"
+
     provenance = capture_provenance()
     code_snapshot = provenance.pop("code_snapshot")
     manifest.update(provenance)
-    manifest["metric_version"] = "source_range_coverage_v1"
-    manifest["code_snapshot_directory"] = "code"
     output.mkdir(parents=True, exist_ok=True)
     for name, source in code_snapshot.items():
         destination = output / "code" / name
@@ -157,7 +233,6 @@ def run_bm25(
     (output / "predictions.jsonl").write_bytes(
         "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in predictions).encode("utf-8")
     )
-    # Only selected questions are copied into the run, not test rows in a dev preview.
     (output / "questions.jsonl").write_bytes(
         "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in selected).encode("utf-8")
     )

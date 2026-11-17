@@ -5,6 +5,29 @@ from typing import Any
 
 
 @dataclass(frozen=True, slots=True)
+class SourceRange:
+    source_sha256: str
+    coordinate_scheme: str
+    char_start: int
+    char_end: int
+
+    def to_dict(self) -> dict[str, Any]:
+        return asdict(self)
+
+
+@dataclass(frozen=True, slots=True)
+class SourceMapSegment:
+    block_char_start: int
+    block_char_end: int
+    source_char_start: int
+    source_char_end: int
+    kind: str
+
+    def to_dict(self) -> dict[str, Any]:
+        return asdict(self)
+
+
+@dataclass(frozen=True, slots=True)
 class DocumentBlock:
     block_id: str
     document_id: str
@@ -14,10 +37,12 @@ class DocumentBlock:
     heading_path: tuple[str, ...]
     source_line_start: int
     source_line_end: int
+    source_map: tuple[SourceMapSegment, ...] = ()
 
     def to_dict(self) -> dict[str, Any]:
         value = asdict(self)
         value["heading_path"] = list(self.heading_path)
+        value["source_map"] = [segment.to_dict() for segment in self.source_map]
         return value
 
 
@@ -30,6 +55,8 @@ class Document:
     language: str | None
     converter: str
     blocks: tuple[DocumentBlock, ...]
+    coordinate_scheme: str = "decoded_text_codepoint_v1"
+    source_char_length: int | None = None
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -39,6 +66,8 @@ class Document:
             "content_sha256": self.content_sha256,
             "language": self.language,
             "converter": self.converter,
+            "coordinate_scheme": self.coordinate_scheme,
+            "source_char_length": self.source_char_length,
             "blocks": [block.to_dict() for block in self.blocks],
         }
 

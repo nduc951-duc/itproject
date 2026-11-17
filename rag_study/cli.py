@@ -69,6 +69,9 @@ def build_parser() -> argparse.ArgumentParser:
     run_parser.add_argument("--k", type=int, default=5)
     run_parser.add_argument("--k1", type=float, default=1.2)
     run_parser.add_argument("--b", type=float, default=.75)
+    run_parser.add_argument("--segmentation", choices=("paragraphs", "chunks"), default="paragraphs")
+    run_parser.add_argument("--max-units", type=int, default=None)
+    run_parser.add_argument("--overlap-units", type=int, default=None)
     return parser
 
 
@@ -95,9 +98,14 @@ def main(argv: Sequence[str] | None = None) -> int:
                                       "hits": [hit.to_dict() for hit in hits]})
             return 0
         if args.command == "evaluate-bm25":
+            if args.segmentation == "paragraphs" and (args.max_units is not None or args.overlap_units is not None):
+                raise ValueError("--max-units/--overlap-units require --segmentation chunks")
             summary = run_bm25(args.questions, args.corpus, args.output_dir,
                                split=args.split, allow_draft=args.allow_draft,
-                               k=args.k, k1=args.k1, b=args.b)
+                               k=args.k, k1=args.k1, b=args.b,
+                               segmentation=args.segmentation,
+                               max_units=120 if args.max_units is None else args.max_units,
+                               overlap_units=0 if args.overlap_units is None else args.overlap_units)
             print(json.dumps(summary, ensure_ascii=False, indent=2))
             return 0
         document = load_document(args.source, language=args.language)
