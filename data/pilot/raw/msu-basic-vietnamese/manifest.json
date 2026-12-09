@@ -1,0 +1,52 @@
+{
+  "source_title": "Basic Vietnamese",
+  "author": "Tung Hoang",
+  "source_url": "https://openbooks.lib.msu.edu/vietnamese/open/download?type=pdf",
+  "license_url": "https://openbooks.lib.msu.edu/vietnamese/front-matter/introduction/",
+  "image_credits_url": "https://openbooks.lib.msu.edu/vietnamese/front-matter/image-credits/",
+  "license": "CC BY-NC 4.0 except where otherwise noted",
+  "source_sha256": "749aba2c7f6d8d583de68a9966aa80ba7eaa072ee7c24253e40f2f10b83963ed",
+  "source_bytes": 6622946,
+  "pdf_version": "PDF 1.7",
+  "pdf_pages": 354,
+  "conversion_note": "Selected pages contain text, bullets, and vector background shapes; PyMuPDF reported zero embedded raster images. They were visually inspected. Pages were rendered as clean digital rasterization, not captured from physical scans; do not call them natural scans.",
+  "limitations": [
+    "Only two selected pages; not the 20-30-page gold set in AC-P05.",
+    "Extracted text is a draft reference, not human-verified ground truth.",
+    "Rasterization has no skew, blur, paper texture, shadows, or scanner noise.",
+    "No OCR has been run; no CER/WER results.",
+    "CC BY-NC 4.0: noncommercial use only; exclude cover and pages/media with separate attributions unless individually audited."
+  ],
+  "pages": [
+    {
+      "pdf_physical_page": 76,
+      "printed_page": 66,
+      "slug": "p076-printed-066",
+      "page_chars": 853,
+      "word_boxes": 126,
+      "embedded_raster_images": 0,
+      "vector_drawings": 3,
+      "png": "p076-printed-066-raster-300dpi.png",
+      "png_sha256": "e56f14e43a902652c5ef9dd78232ffb3abc7af76bea8514c26cd5521dc7ec262",
+      "native_text_draft": "p076-printed-066-native-text-draft.txt",
+      "native_text_sha256": "f3cd74df7d36c64d83eda1673f17e6febdda112693a5dd847b8b5221a6711c90",
+      "render_dpi": 300,
+      "text_extract_method": "PyMuPDF 2.1 Page.get_text('text', sort=True)"
+    },
+    {
+      "pdf_physical_page": 119,
+      "printed_page": 109,
+      "slug": "p119-printed-109",
+      "page_chars": 889,
+      "word_boxes": 169,
+      "embedded_raster_images": 0,
+      "vector_drawings": 1,
+      "png": "p119-printed-109-raster-300dpi.png",
+      "png_sha256": "1d0ee5798d64472d253fdc92a9fb67b5e45a365f725f25a9f1fadf7c4d5b6a91",
+      "native_text_draft": "p119-printed-109-native-text-draft.txt",
+      "native_text_sha256": "9409c7c919579519aa23dd018462407bf7407b31f655eab84f879d15f4bb1448",
+      "render_dpi": 300,
+      "text_extract_method": "PyMuPDF 2.1 Page.get_text('text', sort=True)"
+    }
+  ]
+}

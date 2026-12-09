@@ -1,0 +1,23 @@
+{
+  "milestone": "M25",
+  "review_mode": "read-only",
+  "head": "b2dfde7405add01fdf92478facd2522a72bed6f0",
+  "created_utc": "2026-11-17",
+  "files_sha256": {
+    "report/17-audit-code-artifact-va-tieu-chi.md": "1aa29fffd8a8214bb14894b86e7988bec76780721eb16d31548ee2927b8f6e55",
+    "data/evaluation/pilot-v1-review.md": "9ecc7578247d7685bbeaa29edf5580df17e75065d57785091f3332100519358c",
+    "docs/hoc-cung-du-an/18-audit-code-artifact-va-tieu-chi.md": "490557fb4f80b3168ff2be3a609a08edfcb55a7008aa4c2f16bd83ee6bc2ae67",
+    "TIEN_DO.md": "8f3c2ce5c88324518657d532f3151163d2e3abd0e10f0c6f9a9a010fd217c0e8",
+    "rag_study/ingest.py": "5b5a3f9740ae6ce78878bd2c1c50a1844fd0addd6ee6393ef6125b321f1eaded",
+    "docs/RUI_RO.md": "657aafd90f3745b30fe1bee27adcc0b8ce2ae2de887cc15794ee0bafe70cd323",
+    "rag_study/retrieval_metrics.py": "9e3a3516035d4087c7430fc5dc2628f971b9869ed246fbea475d525a13b3e2f8",
+    "report/experiments/bm25-dev-preview-02/summary.json": "71aec94a799cbf3313034f5a3ec6d8fae83ed9e933a2be96476a89d383951af2",
+    "rag_study/cli.py": "0f3285151d18c873851e0b4cea9f1ff42625a98867712826857fcb24de755535",
+    "rag_study/retrieval.py": "41083e794236ce2e21b492ee1571865f04ae8cb53f94743f8563a5ee642bab88",
+    "report/experiments/bm25-dev-preview-02/manifest.json": "0e68e123c710d2b3105618510d01a02e0040cce6a291a146d1c45db24aa512ac",
+    "docs/TIEU_CHI_NGHIEM_THU.md": "6ee08bcbdd6e2eafacf5dab29880bc1b8dc7909b53f7dc4059e88b7659f176dd",
+    "data/pilot/README.md": "528f69acd87582b8c03d4e4de83ef69ddd994801ebc2230dd26cb87d2a97f786",
+    "rag_study/retrieval_experiments.py": "eda4bbf01d99a9d3c71e0141deacdd6f3c020957fdc08d3d1b4a9ce7ca4da8bf",
+    "rag_study/models.py": "c666b0feac4a3464de8f73e04356681bce94de2252c1fbc070c895212e096341"
+  }
+}

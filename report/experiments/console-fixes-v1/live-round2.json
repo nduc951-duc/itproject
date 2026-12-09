@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    "Tuýp keo silicone đã mở, hôm qua mới nhận, tôi có được đổi không?",
+    "Tôi mua nhầm khổ băng keo hôm qua. Cuộn còn nguyên bao và chưa dùng, có đổi được không?",
+    "Bảo hành ổ điện trong mấy năm?"
+  ],
+  "code": 0,
+  "stdout": "Tài liệu: chinh-sach-mua-hang.md\nNhập câu hỏi. /nguon S1 xem đoạn nguồn. /thoat kết thúc.\n\nBạn hỏi: Không, vì tuýp keo silicone đã mở không còn nguyên niêm phong theo chính sách đổi hàng [S2].\n[S2] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi keo silicone và băng keo khi chọn nhầm\n\nBạn hỏi: Có thể đổi được vì cuộn băng keo còn nguyên bao và chưa sử dụng, đáp ứng điều kiện đổi trong 7 ngày kể từ khi nhận hàng [S2]. Khách phải chịu phí gửi lại hàng khi chọn nhầm [S2].\n[S2] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi keo silicone và băng keo khi chọn nhầm\n\nBạn hỏi: Tài liệu được cung cấp không nêu chi tiết về thời gian bảo hành ổ điện (số năm). [S1] chỉ liệt kê sản phẩm mà cửa hàng bán nhưng không đề cập đến chính sách bảo hành. Các đoạn trích [S2]–[S5] liên quan đến quy trình đổi mẫu, đổi sản phẩm khi chọn nhầm hoặc xử lý hàng hư hỏng khi nhận, không cung cấp thông tin về thời gian bảo hành theo năm cho ổ điện.\n[S1] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định\n[S2] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi mẫu trước khi giao\n[S5] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Hàng hư hỏng khi nhận\n\nBạn hỏi: ",
+  "stderr": ""
+}

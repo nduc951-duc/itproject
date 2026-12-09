@@ -1,0 +1,31 @@
+{
+  "milestone": "M11",
+  "head": "41befe172e618d9aa1be68d8d530905a05e07c96",
+  "scope_sha256": "c4cb8b23e9deb3fcfbdfc64b24abdccb55121b4852a6cf18574e5b05f53a0106",
+  "input_files": {
+    "AGENTS.md": "523aa1792ece390bf92adca124ec6b46179a4ffb68e5975f62f6503cd46863f6",
+    "TIEN_DO.md": "f84adaa85aef906cf3554f363426ad6901cc701a3dbf22c13633f1e097a946c1",
+    "docs/RUI_RO.md": "a0898b6c9586fead2dacf40d6d33a92bd91f87b31161ddca8d1ea815dc31c473",
+    "docs/TIEU_CHI_NGHIEM_THU.md": "7f377d061fdd88c083498097d6384f3ef1abfda33391122ee0cae1691ece4ba1",
+    "docs/quy-trinh-dev-reviewer.md": "72def0ad44979e64ab3fc8eef274c569442c1b8d543d78f20e47280e7e85798d",
+    "data/corpus/rag-vietnamese-v1/README.md": "8d3f2dda5fb59ecf284f137661c6612d4654e96472e7e45e7b4218940c58b49f",
+    "data/corpus/rag-vietnamese-v1/ATTRIBUTION.md": "89f889e29f674023828ce32b55d1211615bb84f065620a97c5743144574af30c",
+    "data/corpus/rag-vietnamese-v1/LICENSE-NOM-APACHE-2.0.txt": "efed6ee19f248f864f4dfdeef904b334ad61ddba7c1e1bec6a32c4e66cd679cf",
+    "data/corpus/rag-vietnamese-v1/01-document-extraction-pipeline.md": "9512378434f72c55e47ef207a2b8b6e45283ba833fd2a733fcdb82d556664684",
+    "data/corpus/rag-vietnamese-v1/02-rag-retrieval-recipes-excerpt.md": "82dfd6431310539558cf476dab02ff1aeb2dd6ddcc28916e8d364e69844e181a",
+    "data/manifests/rag-vietnamese-v1.json": "fb8574af5e913023ce2e4e26d352314a3d9d24ea5786d866f6e53cf12cec5076",
+    "reference/reading-matrix.csv": "31f09b4baa3086aca4b5559107f7d560e9117dcc99b456cbc10f87f01f42a934",
+    "report/03-corpus-rag-tieng-viet.md": "03c0b2b59e48ac44176c75c025e7b334c1bffd53b289469db174f19812ae8e6b"
+  },
+  "review_status": "PASS WITH OPEN ITEMS",
+  "review_completed_at": "2026-11-17",
+  "post_review_records": {
+    "note": "After the frozen review snapshot, only review/progress metadata was recorded; corpus source files and manifest were not changed.",
+    "file_sha256": {
+      "TIEN_DO.md": "9b7c505c3c6d26a7e58fb2b23ccab916924845773c37ae2ea7fdfb6ae2bc149f",
+      "docs/RUI_RO.md": "5e6a353e204cd7ea9d83ae8ba924e87d09330753ba0e148debd481bdf4c81a19",
+      "report/03-corpus-rag-tieng-viet.md": "e4cf28d4864b875c7777fcd579d53495dd86cd9eb950d07726290d171b070e4e",
+      "docs/reviews/moc-11-review.md": "eb1e680d0f423ceb39ca7a3ef394f4eace988ef491b90910791f2470d295eaf4"
+    }
+  }
+}

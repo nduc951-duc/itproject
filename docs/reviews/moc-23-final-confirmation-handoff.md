@@ -1,0 +1,1 @@
+Read-only final confirmation. Verify lesson now contains document/family/template grouping, same-group revisions and synthetic variants, test freeze, and separate within-document diagnostic consistent with report; TATR thresholds remain correct; progress/risk no overclaim. Check 5 hashes and HEAD before/after. No edits, tests, parser/OCR, model/API, labels.

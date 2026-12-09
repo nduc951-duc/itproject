@@ -1,0 +1,91 @@
+{
+  "python": "3.14.5 (main, May 10 2026, 20:29:46) [MSC v.1944 64 bit (AMD64)]",
+  "os": "Windows-11-10.0.26200-SP0",
+  "models": {
+    "bge-m3:latest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+    "qwen3:4b": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7"
+  },
+  "head": "b2dfde7405add01fdf92478facd2522a72bed6f0",
+  "sha256": {
+    "Chay-RAG.cmd": "49d357d90d81d1e7ef14f44272253fe50ba25811eb82fb41163bc2e44d1dbf7a",
+    "scripts/hoi_dap.py": "e6a036279c15566af5ec2ca28501e6a601de672042b191581e038eb135ad09ad",
+    "data/corpus-examples/cua-hang-gia-dinh-v2/chinh-sach-mua-hang.md": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+    ".worktrees/chunk-strategy-child/data/processed/store-policy-v2.sqlite": "95d4a21606c37f1775a195a36deb043f5c826f8c15debd76461ce8dd5728389b",
+    ".worktrees/chunk-strategy-child/rag_study/chunking.py": "1089e78339b3b771c984d52d51991a2da73be25bdf45c870e6db4dfda5f9ab31",
+    ".worktrees/chunk-strategy-child/rag_study/chunk_passages.py": "d8f3cc3b84382eaeb8c4a746e4af13f6bbc83ed84c92639d4ef6c3c83f4aa3bb",
+    ".worktrees/chunk-strategy-child/rag_study/cli.py": "af7d7c8f48a549ea704ca6320b8f8bdd322b7ad7c900cb59c2709c23599947a7",
+    ".worktrees/chunk-strategy-child/rag_study/e5_chunking.py": "2dece205f76f4599fe976ca066b8a181178fcd710047d7da1617ee444b469a30",
+    ".worktrees/chunk-strategy-child/rag_study/e5_structural_report.py": "e6fc8709711e16dcff339733e353d6d339978ae96ae4658a3b81ae50dcd1d08e",
+    ".worktrees/chunk-strategy-child/rag_study/e5_tokenizer.py": "9e3849e1692c6b2a558e21aae36de4fca22d46910b0bd0a5ce824f0adad13d03",
+    ".worktrees/chunk-strategy-child/rag_study/evaluation.py": "6bcbc2071a868d1a4bfdb92eab1616430cb0839064c9ef42cdb6c901a2682e31",
+    ".worktrees/chunk-strategy-child/rag_study/ingest.py": "5b5a3f9740ae6ce78878bd2c1c50a1844fd0addd6ee6393ef6125b321f1eaded",
+    ".worktrees/chunk-strategy-child/rag_study/models.py": "c666b0feac4a3464de8f73e04356681bce94de2252c1fbc070c895212e096341",
+    ".worktrees/chunk-strategy-child/rag_study/ollama_client.py": "ba4e173efedda97d28d090ab8b4129f7f9756f2641269c951731d79261d7ee2b",
+    ".worktrees/chunk-strategy-child/rag_study/pilot_artifacts.py": "092685675ca4f72fbf7eaf4adeaea57818d43bccd8fc2eab2b6106247bfaad4d",
+    ".worktrees/chunk-strategy-child/rag_study/provenance.py": "b4971959e219b106de4ae8fab0366ef56ea40e2ea8ae44909e535957744a7438",
+    ".worktrees/chunk-strategy-child/rag_study/rag_answer.py": "4db41beb552ce643d7f0fd5ac21b1e4a75fe0ce20e27eda56801bf2aca2507d6",
+    ".worktrees/chunk-strategy-child/rag_study/rag_index.py": "0829223117555982ff043842463fb75120a85b6471652b99f51f92ea3da1765b",
+    ".worktrees/chunk-strategy-child/rag_study/rag_retrieval.py": "09dcb198cecd5d68f3fd6fb2de5b2a4f7ad4ed48c33a20a26db173a366301569",
+    ".worktrees/chunk-strategy-child/rag_study/retrieval.py": "41083e794236ce2e21b492ee1571865f04ae8cb53f94743f8563a5ee642bab88",
+    ".worktrees/chunk-strategy-child/rag_study/retrieval_experiments.py": "ae183f16f5e6d5122940cd29e6c717edcd84fa9a12e5084180b083f094f35e9e",
+    ".worktrees/chunk-strategy-child/rag_study/retrieval_metrics.py": "9e3a3516035d4087c7430fc5dc2628f971b9869ed246fbea475d525a13b3e2f8",
+    ".worktrees/chunk-strategy-child/rag_study/source_evidence.py": "78d2fc59df67fdc839cd34fbeaa3ef45530242dcbb525ea0f406973152b61d18",
+    ".worktrees/chunk-strategy-child/rag_study/source_mapping.py": "fc5fab79ed7dcda8c384d569a5360146f80aea61a30582b2ce442e4f4d585ffd",
+    ".worktrees/chunk-strategy-child/rag_study/vector_store.py": "2762f3aecfd9d32fcb771014c4d1deaa70a932fd1e50da37eaced1396960b048",
+    ".worktrees/chunk-strategy-child/rag_study/__init__.py": "42ed01923d2d68b92fd682439d394d373e10dd876c1b0fba7749e27e60990053",
+    ".worktrees/chunk-strategy-child/rag_study/__main__.py": "765525a5b0d1101bd9dc465b1ad44d9692c9af2334453183df350fada4f99b73"
+  },
+  "cases": [
+    {
+      "case": "policy-live",
+      "args": [],
+      "stdin": "\nTôi chọn nhầm màu keo silicone, tuýp đã mở nhưng mới nhận hôm qua. Tôi được đổi không?\nTôi cần mua thêm một ổ cắm, phí giao đến Đà Lạt là bao nhiêu?\n/thoat\n",
+      "code": 0,
+      "seconds": 19.394,
+      "stdout": "Tài liệu: chinh-sach-mua-hang.md\nNhập câu hỏi. Gõ /thoat để kết thúc.\n\nBạn hỏi: \nBạn hỏi: Theo chính sách mua hàng của cửa hàng được nêu trong tài liệu, khách hàng chọn nhầm màu keo silicone hoặc khổ băng keo có thể yêu cầu đổi trong 7 ngày kể từ khi nhận hàng **nếu tuýp keo còn nguyên niêm phong** và cuộn băng keo còn nguyên bao chưa sử dụng [S2]. Trong trường hợp của bạn, tuýp keo đã mở (không còn nguyên niêm phong) nên **không đủ điều kiện đổi** theo quy định, dù bạn nhận hàng hôm qua và trong thời hạn 7 ngày [S2]. Khách hàng phải chịu phí gửi lại hàng khi chọn nhầm, nhưng do tuýp keo đã bị mở, yêu cầu đổi không được thực hiện.\n[S2] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi keo silicone và băng keo khi chọn nhầm\n\nBạn hỏi: Tài liệu được cung cấp không nêu chi tiết về phí giao hàng đến Đà Lạt khi mua ổ cắm. Các đoạn trích dẫn chỉ đề cập đến chính sách liên quan đến hàng hư hỏng [S1], đổi mẫu trước khi giao [S2], danh sách sản phẩm bán ra [S3], và tiêu đề chính sách chung [S4], [S5] nhưng không có thông tin nào về phí giao hàng theo địa điểm cụ thể như Đà Lạt. Do đó, không đủ bằng chứng trong tài liệu để trả lời câu hỏi này.\n[S1] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Hàng hư hỏng khi nhận\n[S2] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi mẫu trước khi giao\n[S3] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định\n[S4] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định\n[S5] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi mẫu trước khi giao\n\nBạn hỏi: ",
+      "stderr": ""
+    },
+    {
+      "case": "own-markdown",
+      "args": [
+        "data/corpus/ocr_quality.md"
+      ],
+      "stdin": "/thoat\n",
+      "code": 0,
+      "seconds": 0.82,
+      "stdout": "Tài liệu: ocr_quality.md\nNhập câu hỏi. Gõ /thoat để kết thúc.\n\nBạn hỏi: ",
+      "stderr": ""
+    },
+    {
+      "case": "unsupported",
+      "args": [
+        "BaoCao/Bao_cao_Tim_hieu_RAG_v2.docx"
+      ],
+      "stdin": "",
+      "code": 1,
+      "seconds": 0.192,
+      "stdout": "",
+      "stderr": "Không thể mở phiên hỏi đáp: Hãy chọn một file Markdown hoặc TXT.\n"
+    },
+    {
+      "case": "missing",
+      "args": [
+        "data/corpus/khong-ton-tai-qa.txt"
+      ],
+      "stdin": "",
+      "code": 1,
+      "seconds": 0.214,
+      "stdout": "",
+      "stderr": "Không thể mở phiên hỏi đáp: [WinError 2] The system cannot find the file specified: 'C:\\\\Nam 4\\\\It project\\\\data\\\\corpus\\\\khong-ton-tai-qa.txt'\n"
+    },
+    {
+      "case": "eof",
+      "args": [],
+      "stdin": "",
+      "code": 0,
+      "seconds": 0.77,
+      "stdout": "Tài liệu: chinh-sach-mua-hang.md\nNhập câu hỏi. Gõ /thoat để kết thúc.\n\nBạn hỏi: ",
+      "stderr": ""
+    }
+  ]
+}

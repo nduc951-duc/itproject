@@ -1,0 +1,17 @@
+{
+  "query": "Tuýp keo silicone đã mở, hôm qua mới nhận, tôi có được đổi không?",
+  "model": "qwen2.5:3b",
+  "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "mode": "direct25",
+  "chunk_ids": [
+    "chk_1985abf0d7580df4",
+    "chk_b1b10e3fa2ce9853",
+    "chk_4cc1450543e277ed",
+    "chk_4f10f6f1c63bdf4f",
+    "chk_ea11f47bdaee7c7f"
+  ],
+  "first_s": 0.14145409991033375,
+  "total_s": 1.1285665000323206,
+  "answer": "Theo chính sách mua hàng được cung cấp trong tài liệu, bạn không được đổi keo silicone đã mở. Chính sách chỉ áp dụng cho keo silicone và băng keo khi khách chọn nhầm màu keo hoặc khổ băng, và yêu cầu tuýp keo phải còn nguyên niêm phong, cuộn băng keo phải còn nguyên bao và chưa sử dụng. Bạn đã mở tuýp keo và đã qua ngày 7 ngày kể từ khi nhận hàng, nên không áp dụng chính sách đổi hàng.",
+  "citation_status": "no_citations"
+}

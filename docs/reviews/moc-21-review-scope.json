@@ -1,0 +1,13 @@
+{
+  "milestone": "M21",
+  "review_mode": "read-only",
+  "head": "b2dfde7405add01fdf92478facd2522a72bed6f0",
+  "created_utc": "2026-11-17",
+  "files_sha256": {
+    "docs/hoc-cung-du-an/14-bm25-hybrid-reranker.md": "ed1ed05746773873c4e574bce84216cabf00b6097dbb795db0a00b229fae7482",
+    "report/13-bm25-hybrid-reranker.md": "bcb3eee93429aa1f3c0834fdd2b60812219b8a7c916cc7d0a096c115374c90fb",
+    "TIEN_DO.md": "44680b7b0fef10720f7d6b42e1ddf31b84f23dcabe5af3f290c59ff4ff5cd3ed",
+    "docs/RUI_RO.md": "b451678ba848b3d4adc21a0e24880b813469e4f7666c9e4d460decaece4e9154",
+    "reference/reading-matrix.csv": "872ba5018493a547cf9b7229d8fa82be175bd99ec505bcba658d12d1329beae7"
+  }
+}

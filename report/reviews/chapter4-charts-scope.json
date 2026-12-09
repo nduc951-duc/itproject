@@ -1,0 +1,10 @@
+{
+  "head": "b2dfde7405add01fdf92478facd2522a72bed6f0",
+  "files": {
+    "BaoCao/Bao_cao_Tim_hieu_RAG_v2.docx": "226d8338d10636edcc408f60bee2cf1c8b42b9db76e0fd0f9b0264856e173d5c",
+    "TIEN_DO.md": "170479749ecc4d53f17997cd0f0879b643988550b66a44da630b40e9e3cd8e68",
+    "docs/RUI_RO.md": "861148de43d2f7d80c9f39020bef6fda69bb71e9264ae7398bfb9374f7121013",
+    "report/experiments/store-policy-dev-v1/results.json": "01c5597e8672aee2e5c4163bb778fed1cb9dd27a7e19b9a7f753978eb3609b70",
+    ".worktrees/chunk-strategy-child/report/experiments/e5-chunk-structure-v1/e5_chunk_structure_results.json": "5f11539163145fdc3911551401a28cd282d79f00dc247b1497ec5d6f0d4828bb"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "args": [
+    "data/not-found.txt"
+  ],
+  "inputs": [],
+  "code": 1,
+  "seconds": 0.306,
+  "stdout": "",
+  "stderr": "Không thể mở phiên hỏi đáp: Không tìm thấy tài liệu: data\\not-found.txt\n"
+}

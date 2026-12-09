@@ -1,0 +1,17 @@
+{
+  "query": "Tôi mua nhầm màu keo silicone thì được đổi trong bao lâu?",
+  "model": "qwen3:4b",
+  "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "mode": "baseline",
+  "chunk_ids": [
+    "chk_b1b10e3fa2ce9853",
+    "chk_1985abf0d7580df4",
+    "chk_4cc1450543e277ed",
+    "chk_4f10f6f1c63bdf4f",
+    "chk_ea11f47bdaee7c7f"
+  ],
+  "first_s": 27.17355900001712,
+  "total_s": 27.403837699908763,
+  "answer": "Bạn có thể đổi keo silicone trong vòng 7 ngày kể từ khi nhận hàng [S1].",
+  "citation_status": "valid"
+}

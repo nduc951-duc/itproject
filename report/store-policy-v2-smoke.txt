@@ -1,0 +1,11 @@
+﻿Question: Đơn đã đóng gói thì tôi có thể đổi màu ánh sáng đèn âm trần không?
+
+Answer: Không, vì theo chính sách, khách hàng chỉ có thể đổi màu ánh sáng đèn âm trần khi đơn đang ở trạng thái “Chờ soạn hàng”. Sau khi kho đóng gói, cửa hàng giao theo mẫu và màu ánh sáng đã đặt [S1].
+
+Citation ID membership: VALID (membership checks only; cited claim support is not automatically checked)
+Sources:
+[S1] chinh-sach-mua-hang.md | section=Chính sách mua hàng online của cửa hàng giả định > Đổi mẫu trước khi giao | ranges=[{"char_end": 345, "char_start": 150, "coordinate_scheme": "decoded_text_codepoint_v1", "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25"}] | rank=1 | score=0.03278688524590164
+[S2] chinh-sach-mua-hang.md | section=Chính sách mua hàng online của cửa hàng giả định > Hàng hư hỏng khi nhận | ranges=[{"char_end": 567, "char_start": 373, "coordinate_scheme": "decoded_text_codepoint_v1", "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25"}] | rank=2 | score=0.031746031746031744
+[S3] chinh-sach-mua-hang.md | section=Chính sách mua hàng online của cửa hàng giả định > Đổi mẫu trước khi giao | ranges=[{"char_end": 148, "char_start": 126, "coordinate_scheme": "decoded_text_codepoint_v1", "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25"}] | rank=3 | score=0.0315136476426799
+[S4] chinh-sach-mua-hang.md | section=Chính sách mua hàng online của cửa hàng giả định | ranges=[{"char_end": 121, "char_start": 52, "coordinate_scheme": "decoded_text_codepoint_v1", "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25"}] | rank=4 | score=0.0315136476426799
+[S5] chinh-sach-mua-hang.md | section=Chính sách mua hàng online của cửa hàng giả định > Đổi keo silicone và băng keo khi chọn nhầm | ranges=[{"char_end": 850, "char_start": 616, "coordinate_scheme": "decoded_text_codepoint_v1", "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25"}] | rank=5 | score=0.03125

@@ -1,0 +1,3 @@
+# M25 reviewer handoff
+
+Read-only review of the audit report and evidence scope. Verify current CLI/code scope, Document vs proposed Revision/Asset claims, preview manifest/summary numbers and limitations (old commit, draft gate, non-passage RR, no latency), pilot 0/40 approvals, two synthetic rasterized pages, acceptance count 3/63, and risk accuracy. No runtime tests/benchmark/API/models/labels. Verify all 15 hashes and HEAD pre/post. Return concrete findings with AC/RV.

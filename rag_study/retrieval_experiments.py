@@ -10,7 +10,7 @@ import sys
 from time import perf_counter
 
 from .chunk_passages import chunk_passages
-from .chunking import chunk_document
+from .chunking import SENTENCE_PACKED_OVERLAP_POLICY, chunk_document
 from .evaluation import validate_evaluation_file
 from .ingest import load_document
 from .retrieval import BM25Index, paragraph_passages
@@ -47,7 +47,8 @@ def load_txt_corpus(corpus_dir: str | Path):
 
 
 def load_chunk_corpus(
-    corpus_dir: str | Path, *, max_units: int = 120, overlap_units: int = 0
+    corpus_dir: str | Path, *, max_units: int = 120, overlap_units: int = 0,
+    strategy: str = "paragraph_aware_window_v2",
 ):
     """Load TXT documents, chunk them, and retain source-coordinate ranges."""
     if type(max_units) is not int or max_units < 1:
@@ -60,7 +61,8 @@ def load_chunk_corpus(
     for path in files:
         raw = path.read_bytes()
         document = load_document(path)
-        chunks = chunk_document(document, max_units=max_units, overlap_units=overlap_units)
+        chunks = chunk_document(document, max_units=max_units, overlap_units=overlap_units,
+                                strategy=strategy)
         passages = chunk_passages(document, chunks)
         corpus_manifest.append(dict(
             path=path.relative_to(root).as_posix(),
@@ -88,6 +90,7 @@ def run_bm25(
     segmentation: str = "paragraphs",
     max_units: int = 120,
     overlap_units: int = 0,
+    chunk_strategy: str = "paragraph_aware_window_v2",
 ) -> dict:
     if split not in ("dev", "test"):
         raise ValueError("split must be dev or test")
@@ -97,6 +100,8 @@ def run_bm25(
         raise ValueError("k must be a positive integer")
     if segmentation not in ("paragraphs", "chunks"):
         raise ValueError("segmentation must be paragraphs or chunks")
+    if segmentation == "paragraphs" and chunk_strategy != "paragraph_aware_window_v2":
+        raise ValueError("chunk_strategy is only valid with chunk segmentation")
     if output_dir is None:
         raise ValueError("output_dir is required")
     questions_path, output = Path(questions_path), Path(output_dir)
@@ -121,7 +126,8 @@ def run_bm25(
         metric_version = "source_range_coverage_v1"
     else:
         passages, corpus_manifest = load_chunk_corpus(
-            corpus_dir, max_units=max_units, overlap_units=overlap_units
+            corpus_dir, max_units=max_units, overlap_units=overlap_units,
+            strategy=chunk_strategy,
         )
         metric_version = "source_range_coverage_v2"
 
@@ -177,10 +183,12 @@ def run_bm25(
     )
     if segmentation == "chunks":
         summary["chunking"] = dict(
-            strategy="paragraph_aware_window_v2",
+            strategy=chunk_strategy,
             unit_definition="whitespace-delimited unit, not a model tokenizer token",
             max_units=max_units, overlap_units=overlap_units,
         )
+        if chunk_strategy == "sentence_packed_heuristic_v1":
+            summary["chunking"]["overlap_policy"] = SENTENCE_PACKED_OVERLAP_POLICY
 
     manifest = dict(
         experiment=("bm25_original_paragraphs_v2" if segmentation == "paragraphs"
@@ -188,7 +196,7 @@ def run_bm25(
         created_at_utc=datetime.now(timezone.utc).isoformat(),
         mode=mode, split=split, k=k, k1=k1, b=b,
         segmentation=("non-empty original TXT paragraphs, including standalone title"
-                      if segmentation == "paragraphs" else "paragraph_aware_window_v2 chunks"),
+                      if segmentation == "paragraphs" else f"{chunk_strategy} chunks"),
         normalization="NFC + casefold + Unicode word runs; syllables, no stopwords, accents retained",
         idf="log(1+(N-df+0.5)/(df+0.5))", query_term_weight="binary",
         score="sum(idf * tf*(k1+1)/(tf+k1*(1-b+b*dl/avgdl)))",
@@ -213,10 +221,12 @@ def run_bm25(
     )
     if segmentation == "chunks":
         manifest["chunking"] = dict(
-            strategy="paragraph_aware_window_v2",
+            strategy=chunk_strategy,
             unit_definition="whitespace-delimited unit, not a model tokenizer token",
             max_units=max_units, overlap_units=overlap_units,
         )
+        if chunk_strategy == "sentence_packed_heuristic_v1":
+            manifest["chunking"]["overlap_policy"] = SENTENCE_PACKED_OVERLAP_POLICY
         manifest["coordinate_scheme"] = "decoded_text_codepoint_v1"
         manifest["source_map_version"] = "block_source_map_v1"
 

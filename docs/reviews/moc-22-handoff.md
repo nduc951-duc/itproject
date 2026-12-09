@@ -1,0 +1,3 @@
+# M22 reviewer handoff
+
+Read-only review of all files in `moc-22-review-scope.json`: check evaluation concepts/metric units and denominators, refusal confusion matrix, experiment controls, human/LLM judge validity, citation correctness vs faithfulness, source claims, progress/risk accuracy, and AC/RV mapping. Verify hashes before/after and HEAD. Do not edit, run tests/benchmarks, download models, use API, or inspect/approve project labels. Return PASS/NEEDS FIX with severity and exact evidence.

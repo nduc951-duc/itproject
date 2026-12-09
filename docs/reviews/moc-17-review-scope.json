@@ -1,0 +1,68 @@
+{
+  "milestone": "M17 source-map schema and plan review",
+  "frozen_at": "2026-11-17T05:08:00Z",
+  "files": [
+    {
+      "path": "docs/hoc-cung-du-an/11-source-map-schema.md",
+      "sha256": "00fe9832e43325efb4d443c58101232ce134e4466a6230d98b4341f5c0b1ab36"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-17-chunk-bm25-source-map.md",
+      "sha256": "2f9331633203583990492b7df7a1f76aa11b6a5a038e300194de8633dce526f4"
+    },
+    {
+      "path": "report/09-source-map-schema.md",
+      "sha256": "310f27d1632da503ad905d3aff2fbf8cb074c172a24cf844244cff4ce6a9425a"
+    },
+    {
+      "path": "TIEN_DO.md",
+      "sha256": "3f01995ed152eaa71fd52e6de9148f7c7a84291d3a64ea1f9e362d6bf5075dcb"
+    },
+    {
+      "path": "docs/RUI_RO.md",
+      "sha256": "d3c2f1dfb24286e573431b819af239631537416fa8ee66f2d2fbaf5a6316c6a3"
+    },
+    {
+      "path": "docs/TIEU_CHI_NGHIEM_THU.md",
+      "sha256": "f14b04a7206783368f8350bd3fb497dd1af525ae4014b6c6e92274b1c7dc6bb9"
+    },
+    {
+      "path": "docs/data-contract.md",
+      "sha256": "5dbc69c439d9c879d5c27ee1617969694c34279400b5586c9b8d70e19e8c9e4a"
+    },
+    {
+      "path": "rag_study/models.py",
+      "sha256": "9122438fa4eec10ba4b132ae2891a0aaf6107424a424b256aed95cf08b751b66"
+    },
+    {
+      "path": "rag_study/ingest.py",
+      "sha256": "20f59fe689870f3c0ac85db6b02b4cb7dbb9b3c12d47fb7ae35f36c06bb8fabe"
+    },
+    {
+      "path": "rag_study/chunking.py",
+      "sha256": "d2b36d52bc5bff575ae4f3d0ad112d19d208480be9beeab390bbaae3558304e5"
+    },
+    {
+      "path": "rag_study/retrieval.py",
+      "sha256": "147c2fee8a969660cc6b82f8bbc4bc221da329c8d5e47e8c123dea1cf332545d"
+    },
+    {
+      "path": "rag_study/retrieval_metrics.py",
+      "sha256": "9569d44d70237f0d6ca18943dc0c8f4c76bda7374c4634a95a6aee7a9c4a5b0d"
+    },
+    {
+      "path": "rag_study/retrieval_experiments.py",
+      "sha256": "1fbd21fc9fc5b40d0d6e52515d9e090e8d7b2bb25f7629c49e32f0d986c80952"
+    },
+    {
+      "path": "rag_study/cli.py",
+      "sha256": "a6def3bddc0336b27dbb4f002e1ca9f4709eed7e5d92ca1c8b6e1fb34f6f8245"
+    },
+    {
+      "path": "docs/reviews/moc-17-handoff.md",
+      "sha256": "bef1c603ff25145da27de1364186399fee173eefe67fece073847797004d636c"
+    }
+  ],
+  "head": "41befe172e618d9aa1be68d8d530905a05e07c96",
+  "scope": "Read-only review of listed M17 artifacts and current code contracts. Unrelated pre-existing worktree changes excluded."
+}

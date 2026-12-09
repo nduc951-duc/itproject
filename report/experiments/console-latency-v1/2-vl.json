@@ -1,0 +1,15 @@
+{
+  "first_s": 0.505,
+  "total_s": 1.358,
+  "question": "Ổ điện bảo hành mấy năm?",
+  "answer": "Tài liệu không nêu rõ thời gian bảo hành của ổ điện [S1]. Không đủ bằng chứng trong tài liệu để trả lời.",
+  "citation_status": "valid",
+  "model_digest": "0533d74300e4f9bc367d675d4e64ffd073d50ff16a2b4096cc2e8a1cf8c96319",
+  "ids": [
+    "chk_ea11f47bdaee7c7f",
+    "chk_4cc1450543e277ed",
+    "chk_fa10f88fb79e6424",
+    "chk_b1b10e3fa2ce9853",
+    "chk_b562fd5a4833c256"
+  ]
+}

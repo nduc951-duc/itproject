@@ -1,0 +1,11 @@
+{
+  "milestone": "M20-status-confirmation",
+  "review_mode": "read-only",
+  "head": "b2dfde7405add01fdf92478facd2522a72bed6f0",
+  "created_utc": "2026-11-17",
+  "files_sha256": {
+    "TIEN_DO.md": "0bcc637ddf665ad0e7fbf4dbbe93801c2683cd5b675e4811a2f5c8b53d31c8c1",
+    "docs/reviews/moc-20-review.md": "c01a7ef1527890eff2dd9a1e44a3f6e9003c40cd0eb860638708a550c4a28a80",
+    "docs/RUI_RO.md": "1dcfd918300230b1d47e9c5303f285e623382afa3f0dce06fe94fb0bd64c2c1e"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "milestone": "M12",
+  "head": "41befe172e618d9aa1be68d8d530905a05e07c96",
+  "scope_sha256": "6c64bff9116e358fca839acbc159d7da430545685f5aae9304843662af44f057",
+  "scope_digest_rule": "Compute SHA-256 from input_files entries in their listed order; each UTF-8 line is path<TAB>lowercase-file-sha256<LF>, including one final LF.",
+  "handoff_path": "docs/reviews/moc-12-handoff.md",
+  "handoff_sha256": "fe632f384eb517cbab5940e817ce39e4dc6854a42b7238a9a5b362f48633bf01",
+  "input_files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "523aa1792ece390bf92adca124ec6b46179a4ffb68e5975f62f6503cd46863f6"
+    },
+    {
+      "path": "data/corpus/rag-vietnamese-v1/01-document-extraction-pipeline.md",
+      "sha256": "9512378434f72c55e47ef207a2b8b6e45283ba833fd2a733fcdb82d556664684"
+    },
+    {
+      "path": "data/corpus/rag-vietnamese-v1/02-rag-retrieval-recipes-excerpt.md",
+      "sha256": "82dfd6431310539558cf476dab02ff1aeb2dd6ddcc28916e8d364e69844e181a"
+    },
+    {
+      "path": "data/corpus/rag-vietnamese-v1/ATTRIBUTION.md",
+      "sha256": "89f889e29f674023828ce32b55d1211615bb84f065620a97c5743144574af30c"
+    },
+    {
+      "path": "data/corpus/rag-vietnamese-v1/LICENSE-NOM-APACHE-2.0.txt",
+      "sha256": "efed6ee19f248f864f4dfdeef904b334ad61ddba7c1e1bec6a32c4e66cd679cf"
+    },
+    {
+      "path": "data/corpus/rag-vietnamese-v1/README.md",
+      "sha256": "8d3f2dda5fb59ecf284f137661c6612d4654e96472e7e45e7b4218940c58b49f"
+    },
+    {
+      "path": "data/corpus/rag-vietnamese-v2/03-microsoft-genai-rag-vi.md",
+      "sha256": "8656cc3e49476c9581f83468c92b42d0af7644252cfe2c50ac434c8a3f2961ec"
+    },
+    {
+      "path": "data/corpus/rag-vietnamese-v2/04-microsoft-langchain4j-rag-vi.md",
+      "sha256": "c43948eedc364514aee13969ee52a87bf16854d02797eb97178f05d7d64ac0ce"
+    },
+    {
+      "path": "data/corpus/rag-vietnamese-v2/05-tom-luoc-vichat-sacr.md",
+      "sha256": "319caa5303f7769154a159d7857fcbc2b449d2e9c0e098a9533c3c6bafc7e24e"
+    },
+    {
+      "path": "data/corpus/rag-vietnamese-v2/06-tom-luoc-rag-ngoai-tuyen-an-toan-thuc-pham.md",
+      "sha256": "fc05ce7e6382a34456ca50d4f05eeecddb4726621c1f99365e82dc806dacf675"
+    },
+    {
+      "path": "data/corpus/rag-vietnamese-v2/ATTRIBUTION.md",
+      "sha256": "2f1d1190537423103bb816d28e74289eebd81fb3f2f01efd00f44eabc7574c5b"
+    },
+    {
+      "path": "data/corpus/rag-vietnamese-v2/LICENSE-MIT-LANGCHAIN4J.txt",
+      "sha256": "d9a1b1e30d633d5732ea18e3cba9538d293ebc53e1a9e4e96ab739e0c5c4f1cb"
+    },
+    {
+      "path": "data/corpus/rag-vietnamese-v2/LICENSE-MIT-MICROSOFT.txt",
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    },
+    {
+      "path": "data/corpus/rag-vietnamese-v2/README.md",
+      "sha256": "90c51b23b19ad9a4b3b8eb1f3b706467e588429527aa4c5b3dce707f2e234a10"
+    },
+    {
+      "path": "data/manifests/rag-vietnamese-v1.json",
+      "sha256": "fb8574af5e913023ce2e4e26d352314a3d9d24ea5786d866f6e53cf12cec5076"
+    },
+    {
+      "path": "data/manifests/rag-vietnamese-v2.json",
+      "sha256": "344c9c0da1a4f76fe7f6057b62baf04a4af13b93ccc5eb149ce040db04b5356c"
+    },
+    {
+      "path": "docs/quy-trinh-dev-reviewer.md",
+      "sha256": "72def0ad44979e64ab3fc8eef274c569442c1b8d543d78f20e47280e7e85798d"
+    },
+    {
+      "path": "docs/reviews/moc-11-review-scope.json",
+      "sha256": "85da12f1e501c93110c4b25a30562f05e539c641f80a9a5ed0e15872b01f9a1e"
+    },
+    {
+      "path": "docs/reviews/moc-11-review.md",
+      "sha256": "eb1e680d0f423ceb39ca7a3ef394f4eace988ef491b90910791f2470d295eaf4"
+    },
+    {
+      "path": "docs/RUI_RO.md",
+      "sha256": "060057a1a40171e73ec437e29e6b8c3193169ea2633a4f95d7d89fcf2d7f45be"
+    },
+    {
+      "path": "docs/TIEU_CHI_NGHIEM_THU.md",
+      "sha256": "f14b04a7206783368f8350bd3fb497dd1af525ae4014b6c6e92274b1c7dc6bb9"
+    },
+    {
+      "path": "reference/reading-matrix.csv",
+      "sha256": "cbaec7916dcee9164e94e6b19f6ac30c1fecb97f6956db50f114ce46ab40ea32"
+    },
+    {
+      "path": "report/04-audit-mo-rong-corpus-rag-vietnamese-v2.md",
+      "sha256": "d76f2af98346609d51f536d7be4043df6813b24ffca9e42d5f05358842b17989"
+    },
+    {
+      "path": "TIEN_DO.md",
+      "sha256": "f33f3a6a1271616dba55e43b5bd253dbf42360fe97a5adaf173981a28aa8f2c6"
+    }
+  ],
+  "review_status": "ROUND 1 REVIEW COMPLETE — PASS WITH OPEN ITEMS"
+}

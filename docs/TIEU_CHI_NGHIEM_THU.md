@@ -22,9 +22,9 @@ Không đặt trước “Recall phải trên 90%” để ép kết quả. Mộ
 | --- | --- | --- |
 | G0: nền kỹ thuật | CLI cơ bản và test hợp đồng chạy | Đạt baseline; chưa nghiệm thu converter tổng quát |
 | G1: sẵn sàng thí nghiệm có nhãn | Nhãn được duyệt, nguồn đúng, protocol/metric khóa | Chưa đạt: 0/40 approved |
-| G2: so từng thành phần | Input/output dùng chung, baseline và điều kiện công bằng | Chưa đạt: Chunk chưa nối runner, chưa so cấu hình |
+| G2: so từng thành phần | Input/output dùng chung, baseline và điều kiện công bằng | Chưa đạt: chunk→BM25/source-range đã tích hợp (AC-C01/M03 đạt phần software); còn dữ liệu/nhãn được duyệt, so sánh component công bằng và bằng chứng thực nghiệm cho các cấu hình. PDF/OCR page/bbox chưa có adapter/gold pages. |
 | G3: kết luận toàn RAG | Pipeline đủ, test cuối, oracle/no-RAG, rubric câu trả lời | Chưa đạt |
-| G4: bàn giao/bảo vệ | Version mã, artifact, clean setup và giải thích được | Chưa đạt: chưa có checkpoint |
+| G4: bàn giao/bảo vệ | Version mã, artifact, clean setup và giải thích được | Chưa đạt: đã có checkpoint local và archive run/replay; còn clean setup trên Python tối thiểu, completion/recovery, và giải thích sâu. Xem RV-02; checkpoint chưa đồng nghĩa G4 đạt. |
 
 ## 3. Tiêu chí chung
 
@@ -44,11 +44,14 @@ Không đặt trước “Recall phải trên 90%” để ép kết quả. Mộ
 - [ ] **AC-D07 — Validator:** từ chối hash/quote/offset sai, bool giả integer, ID trùng, evidence set rỗng, group xuyên split, review không hợp lệ và ngày không đúng chính xác YYYY-MM-DD.
 - [ ] **AC-D08 — Kiểm tra chéo:** ít nhất 20% nhãn được người thứ hai kiểm tra nếu có thể; báo bất đồng và phân xử. Nếu chỉ một người, kiểm tra lại có ghi nhật ký và nêu hạn chế, không khai là independent agreement.
 - [ ] **AC-D09 — Corpus nghiên cứu chính:** mục tiêu khởi đầu 40–60 tài liệu/180–240 câu như master plan; chốt quy mô và phân bố trước benchmark cuối. Nếu thu hẹp, ghi lý do và hạ phạm vi kết luận; không lấy pilot nhỏ thay kết luận phổ quát tiếng Việt.
+- [ ] **AC-D10 — Corpus nguồn có provenance và quyền rõ:** mọi file ingest có revision nguồn, license/ghi công, checksum byte và mô tả chuyển đổi; nguồn link-only không được ingest; corpus nguồn tách khỏi bộ câu hỏi đánh giá. Claim định lượng trong nguồn phải gắn nhãn nguồn tự báo cáo cho tới khi được kiểm tra/tái lập. Không tuyên bố đại diện nếu chưa có kế hoạch độ phủ và người duyệt.
+
+- [ ] **AC-D11 — Độ đa dạng và loại nguồn corpus:** manifest phân biệt snapshot nguồn, bản dịch, bản tóm lược do dự án viết và link-only; ghi ngôn ngữ gốc, revision/DOI, publisher, quyền, chuyển đổi và trạng thái human review. Có ít nhất 3 tổ chức nguồn độc lập trước khi tuyên bố corpus đa nguồn; nguồn gated/thiếu quyền không ingest; chưa human-review thì không dùng tài liệu đó làm gold evidence.
 
 ## 5. Document, converter và provenance
 
 - [ ] **AC-P01 — Contract rõ:** Document/Block/Chunk/index record tách biệt, có version và ví dụ serialized; thay converter/chunker không nhầm cache hay ID.
-- [ ] **AC-P02 — Map về gốc:** mọi đoạn dùng làm bằng chứng có original-source range/page/bbox phù hợp. Không dùng offset trong Block chuẩn hóa như offset TXT/HTML/PDF.
+- [x] **AC-P02 — Map về gốc:** mọi đoạn dùng làm bằng chứng có original-source range/page/bbox phù hợp. Không dùng offset trong Block chuẩn hóa như offset TXT/HTML/PDF. M18 verified source mapping for supported TXT/Markdown inputs. PDF/OCR page/bbox mapping remains unsupported and is not claimed.
 - [ ] **AC-P03 — Lỗi chuyển đổi:** file rỗng/hỏng/không hỗ trợ và nội dung bị bỏ được báo; không âm thầm xem thành công nếu mất dữ liệu.
 - [ ] **AC-P04 — So converter:** tối thiểu hai phương pháp/cấu hình cho trường hợp đang nghiên cứu, trên cùng trang/tài liệu chuẩn; giữ thứ tự đọc, tiếng Việt, bảng và vùng hình.
 - [ ] **AC-P05 — OCR:** bộ 20–30 trang tham khảo có bản chép chuẩn, gồm scan khó; CER/WER định nghĩa normalization/tokenization; thống kê lỗi dấu và ảnh hưởng downstream. Nếu số trang khác, chốt lý do trước chạy.
@@ -57,7 +60,7 @@ Không đặt trước “Recall phải trên 90%” để ép kết quả. Mộ
 
 ## 6. Chunking
 
-- [ ] **AC-C01 — Nối luồng:** runner index đúng đầu ra chunker được chọn. Thay cấu hình làm đổi passage/index khi nguồn phù hợp; metric vẫn dùng cùng ground truth gốc.
+- [x] **AC-C01 — Nối luồng:** runner index đúng đầu ra chunker được chọn. Thay cấu hình làm đổi passage/index khi nguồn phù hợp; metric vẫn dùng cùng ground truth gốc. M18 integrated at commit `6fda7a0`; synthetic integration verifies changed max_units changes indexed passage count while source anchors stay fixed.
 - [ ] **AC-C02 — Đếm đúng:** tokenizer/count unit, model limit, truncation, kích thước/overlap thực tế được ghi. Không gọi whitespace unit là model token.
 - [ ] **AC-C03 — So chiến lược:** baseline độ dài cố định, recursive đoạn/câu, cấu trúc và semantic có mô tả nguyên lý/chi phí. Semantic có thể ở gói nâng cao riêng nhưng phải báo phần chưa khảo sát nếu chưa làm.
 - [ ] **AC-C04 — Kiểm tra cấu hình:** tối thiểu hai kích thước và hai mức overlap trên nhóm phương pháp phù hợp; không cần quét mọi tổ hợp. Mọi phương pháp chưa thử ghi rõ.
@@ -68,7 +71,7 @@ Không đặt trước “Recall phải trên 90%” để ép kết quả. Mộ
 
 - [ ] **AC-M01 — Định nghĩa trước chạy:** unit relevance, cutoff, AND/OR, overlap, denominator và macro/group mean được ghi, có ví dụ tính tay.
 - [ ] **AC-M02 — Proxy ghi đúng tên:** không gọi source_document_rr hiện tại là passage MRR hoặc accuracy câu trả lời.
-- [ ] **AC-M03 — Chính sách neo qua separator:** khóa cách dùng neo atomic/whitespace; kiểm tra hai phần chữ đủ nhưng thiếu newline, chunk bị cắt giữa quote và các tập thay thế. Nếu đổi metric, đặt version và giữ khả năng đọc kết quả cũ.
+- [x] **AC-M03 — Chính sách neo qua separator:** khóa cách dùng neo atomic/whitespace; kiểm tra hai phần chữ đủ nhưng thiếu newline, chunk bị cắt giữa quote và các tập thay thế. Nếu đổi metric, đặt version và giữ khả năng đọc kết quả cũ. M18 locks strict range union/no-gap-fill, AND/OR behavior and v1/v2 metric versions; synthetic edge tests pass.
 - [ ] **AC-M04 — Không cộng trùng:** kết quả cùng nguồn/range không làm tăng recall giả; nhiều anchor cho cùng một fact phải được rà để tránh trọng số kép.
 - [ ] **AC-M05 — Qrels:** muốn passage MRR/nDCG/MAP thì phải có relevance labels cùng unit và grade tương ứng; không suy từ “cùng file” thành passage liên quan.
 - [ ] **AC-M06 — Không có đáp án:** không chấm relevance null thành 0/1 tùy tiện; chấm refusal riêng khi có generator/answerability model.
@@ -123,7 +126,7 @@ Không đặt trước “Recall phải trên 90%” để ép kết quả. Mộ
 2. AC-G01: sửa readiness flag sau regression test tái hiện.
 3. AC-D02/D04/D06/D07: duyệt nhãn, neo đủ ý, câu ngoài phạm vi và ngày review.
 4. AC-L01/L02: tăng độ sâu lý thuyết song song cài đặt.
-5. AC-C01/P02/M03: nối Chunk vào retrieval và thống nhất neo nguồn/metric.
+5. AC-P02/C01/M03 software contract đã có cho TXT/Markdown; còn validate trên corpus/page evidence được duyệt, so chunking/retrieval components và mở rộng PDF/OCR mapping.
 6. Chỉ mở phép so chunking/embedding chính thức sau khi các điều kiện phụ thuộc đạt.
 
 ## 14. Mẫu biên bản nghiệm thu cho từng mốc

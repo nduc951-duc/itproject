@@ -88,3 +88,7 @@ Câu hỏi/đáp án nháp và file xem có trích nội dung cũng được ph�
 - Lấy lúc UTC: 2026-11-15T02:25:26.876147+00:00
 - SHA-256 TXT: 5f451475a1c0e00450f64ae67c7437837dbcb37087fe40e3fa37bf29655348be
 
+
+## Basic Vietnamese sample pages
+
+Hai trang rasterized và bản text nháp được lưu riêng tại `data/pilot/raw/msu-basic-vietnamese/`. License CC BY-NC 4.0 except where otherwise noted; xem attribution/ngoại lệ trong thư mục này. Không áp license văn bản cho ảnh hay media không được audit. Các artifact này chỉ dùng phi thương mại, chưa phải benchmark/gold.

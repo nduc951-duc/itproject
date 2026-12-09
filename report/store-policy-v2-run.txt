@@ -1,0 +1,13 @@
+﻿Run 2026-11-28. Working directory: .worktrees/chunk-strategy-child
+Source and modified code hashes: docs/reviews/store-policy-v2-index-scope.txt
+Python: ../../.venv/Scripts/python.exe with PYTHONPATH=.venv/Lib/site-packages
+python -m rag_study rag-index --manifest ../../data/corpus-examples/cua-hang-gia-dinh-v2/manifest.json --corpus-root ../../data/corpus-examples/cua-hang-gia-dinh-v2 --db data/processed/store-policy-v2.sqlite
+python -m rag_study rag-ask --db data/processed/store-policy-v2.sqlite --question "Đơn đã đóng gói thì tôi có thể đổi màu ánh sáng đèn âm trần không?"
+Index fingerprint 4611ce2082a32ed262274c8cdde92d596794d625a3b9ed7836ce7a014b01a78c. 1 document, 8 chunks, 1024 dimensions. E5 sentence_packed_heuristic_e5_v1, max 256, overlap 0. Hybrid top 5, temperature 0.0.
+bge-m3:latest 7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab
+qwen3:4b 359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7
+E368356CAD6A053060BF7F87E41210077D2AE07A62C77F90CB177E39F335A5F9  rag_study/rag_answer.py
+09DCB198CECD5D68F3FD6FB2DE5B2A4F7AD4ED48C33A20A26DB173A366301569  rag_study/rag_retrieval.py
+BA4E173EFEDDA97D28D090AB8B4129F7F9756F2641269C951731D79261D7EE2B  rag_study/ollama_client.py
+2762F3AECFD9D32FCB771014C4D1DEAA70A932FD1E50DA37EACED1396960B048  rag_study/vector_store.py
+95D4A21606C37F1775A195A36DEB043F5C826F8C15DEBD76461CE8DD5728389B  data/processed/store-policy-v2.sqlite

@@ -1,0 +1,9 @@
+{
+  "question": "tôi nên hỏi gì",
+  "status": "Đang tra tài liệu và chờ Ollama…",
+  "status_seconds": 0.0,
+  "first_answer_seconds": 21.185,
+  "total_seconds": 21.753,
+  "answer": "Bạn nên hỏi về hàng hư hỏng khi nhận [S2][S3], đổi mẫu trước khi giao [S1][S4] hoặc đổi keo silicone và băng keo khi chọn nhầm [S5].\r\n[S1] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi mẫu trước khi giao\r\n[S2] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Hàng hư hỏng khi nhận\r\n[S3] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Hàng hư hỏng khi nhận\r\n[S4] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi mẫu trước khi giao\r\n[S5] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi keo silicone và băng keo khi chọn nhầm\r\n\r\nBạn hỏi: ",
+  "exitcode": 0
+}

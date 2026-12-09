@@ -1,0 +1,17 @@
+{
+  "query": "tôi nên hỏi gì",
+  "model": "qwen3:4b",
+  "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "mode": "baseline",
+  "chunk_ids": [
+    "chk_4f10f6f1c63bdf4f",
+    "chk_fa10f88fb79e6424",
+    "chk_b562fd5a4833c256",
+    "chk_4cc1450543e277ed",
+    "chk_b1b10e3fa2ce9853"
+  ],
+  "first_s": 54.94714939990081,
+  "total_s": 55.52181049995124,
+  "answer": "Hàng hư hỏng khi nhận có thể được hỏi về quy trình xác nhận và bù số lượng khi sản phẩm bị vỡ, mã nguồn [S3]. [S2] quy định chính sách chung cho trường hợp này.",
+  "citation_status": "valid"
+}

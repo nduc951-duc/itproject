@@ -1,0 +1,11 @@
+{
+  "head": "b2dfde7405add01fdf92478facd2522a72bed6f0",
+  "files": {
+    "BaoCao/Bao_cao_Tim_hieu_RAG_v2.docx": "41d2daaa46cf063817e56544981ef877f07b36928a5274d6560e9f296d11354c",
+    "TIEN_DO.md": "a798f3351625f5c68cdaeac2bfd3543c96b5a4eeab3affacb9e889ecb4f0f147",
+    "docs/RUI_RO.md": "861148de43d2f7d80c9f39020bef6fda69bb71e9264ae7398bfb9374f7121013",
+    "report/experiments/store-retrieval-dev-v1/results.json": "3528ab6a23bc386012abe48dcc7cd5c0f36f7d1e744335f20964264f8a5a8753",
+    "report/experiments/console-latency-0ab36e50.json": "2d2aa74e0d230382f90dd15611dd0b50469c31cf4e48f81caefa22fab2462bdb",
+    "report/console-interactive-final.txt": "98b8038d4fbad86efeca18f5aea38475ab829c601c9666314bdcc2faaba04d61"
+  }
+}

@@ -1,0 +1,3847 @@
+{
+  "mode": "draft_dev_preview",
+  "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+  "labels_sha256": "489bc62a2c27e8714da5757068a16f0452f9e6e31c7ce9065dbc03871f63e30c",
+  "tokenizer_sha256": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626",
+  "script_sha256": "e413003173bb2535f61fe75a23780a462d0fa0a04bcbe427abbb7c7ea72b7441",
+  "document": {
+    "document_id": "doc_6a44c888970ca47e",
+    "source_name": "chinh-sach-mua-hang.md",
+    "source_format": "md",
+    "content_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+    "language": "vi",
+    "converter": "markdown_v2",
+    "coordinate_scheme": "decoded_text_codepoint_v1",
+    "source_char_length": 851,
+    "blocks": [
+      {
+        "block_id": "doc_6a44c888970ca47e:b0001",
+        "document_id": "doc_6a44c888970ca47e",
+        "ordinal": 1,
+        "block_type": "heading",
+        "text": "Chính sách mua hàng online của cửa hàng giả định",
+        "heading_path": [
+          "Chính sách mua hàng online của cửa hàng giả định"
+        ],
+        "source_line_start": 1,
+        "source_line_end": 1,
+        "source_map": [
+          {
+            "block_char_start": 0,
+            "block_char_end": 48,
+            "source_char_start": 2,
+            "source_char_end": 50,
+            "kind": "text"
+          }
+        ]
+      },
+      {
+        "block_id": "doc_6a44c888970ca47e:b0002",
+        "document_id": "doc_6a44c888970ca47e",
+        "ordinal": 2,
+        "block_type": "paragraph",
+        "text": "Cửa hàng bán ổ điện, bóng đèn, keo silicone, băng keo và đèn âm trần.",
+        "heading_path": [
+          "Chính sách mua hàng online của cửa hàng giả định"
+        ],
+        "source_line_start": 3,
+        "source_line_end": 3,
+        "source_map": [
+          {
+            "block_char_start": 0,
+            "block_char_end": 69,
+            "source_char_start": 52,
+            "source_char_end": 121,
+            "kind": "text"
+          }
+        ]
+      },
+      {
+        "block_id": "doc_6a44c888970ca47e:b0003",
+        "document_id": "doc_6a44c888970ca47e",
+        "ordinal": 3,
+        "block_type": "heading",
+        "text": "Đổi mẫu trước khi giao",
+        "heading_path": [
+          "Chính sách mua hàng online của cửa hàng giả định",
+          "Đổi mẫu trước khi giao"
+        ],
+        "source_line_start": 5,
+        "source_line_end": 5,
+        "source_map": [
+          {
+            "block_char_start": 0,
+            "block_char_end": 22,
+            "source_char_start": 126,
+            "source_char_end": 148,
+            "kind": "text"
+          }
+        ]
+      },
+      {
+        "block_id": "doc_6a44c888970ca47e:b0004",
+        "document_id": "doc_6a44c888970ca47e",
+        "ordinal": 4,
+        "block_type": "paragraph",
+        "text": "Khách có thể yêu cầu đổi mẫu ổ điện hoặc đổi màu ánh sáng của bóng đèn, đèn âm trần khi đơn đang ở trạng thái “Chờ soạn hàng”. Sau khi kho đóng gói, cửa hàng giao theo mẫu và màu ánh sáng đã đặt.",
+        "heading_path": [
+          "Chính sách mua hàng online của cửa hàng giả định",
+          "Đổi mẫu trước khi giao"
+        ],
+        "source_line_start": 7,
+        "source_line_end": 7,
+        "source_map": [
+          {
+            "block_char_start": 0,
+            "block_char_end": 195,
+            "source_char_start": 150,
+            "source_char_end": 345,
+            "kind": "text"
+          }
+        ]
+      },
+      {
+        "block_id": "doc_6a44c888970ca47e:b0005",
+        "document_id": "doc_6a44c888970ca47e",
+        "ordinal": 5,
+        "block_type": "heading",
+        "text": "Hàng hư hỏng khi nhận",
+        "heading_path": [
+          "Chính sách mua hàng online của cửa hàng giả định",
+          "Hàng hư hỏng khi nhận"
+        ],
+        "source_line_start": 9,
+        "source_line_end": 9,
+        "source_map": [
+          {
+            "block_char_start": 0,
+            "block_char_end": 21,
+            "source_char_start": 350,
+            "source_char_end": 371,
+            "kind": "text"
+          }
+        ]
+      },
+      {
+        "block_id": "doc_6a44c888970ca47e:b0006",
+        "document_id": "doc_6a44c888970ca47e",
+        "ordinal": 6,
+        "block_type": "paragraph",
+        "text": "Nếu bóng đèn hoặc đèn âm trần bị vỡ khi giao, khách ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm bị vỡ. Cửa hàng đối chiếu hai thông tin và chịu phí giao bù số lượng đã xác nhận.",
+        "heading_path": [
+          "Chính sách mua hàng online của cửa hàng giả định",
+          "Hàng hư hỏng khi nhận"
+        ],
+        "source_line_start": 11,
+        "source_line_end": 11,
+        "source_map": [
+          {
+            "block_char_start": 0,
+            "block_char_end": 194,
+            "source_char_start": 373,
+            "source_char_end": 567,
+            "kind": "text"
+          }
+        ]
+      },
+      {
+        "block_id": "doc_6a44c888970ca47e:b0007",
+        "document_id": "doc_6a44c888970ca47e",
+        "ordinal": 7,
+        "block_type": "heading",
+        "text": "Đổi keo silicone và băng keo khi chọn nhầm",
+        "heading_path": [
+          "Chính sách mua hàng online của cửa hàng giả định",
+          "Đổi keo silicone và băng keo khi chọn nhầm"
+        ],
+        "source_line_start": 13,
+        "source_line_end": 13,
+        "source_map": [
+          {
+            "block_char_start": 0,
+            "block_char_end": 42,
+            "source_char_start": 572,
+            "source_char_end": 614,
+            "kind": "text"
+          }
+        ]
+      },
+      {
+        "block_id": "doc_6a44c888970ca47e:b0008",
+        "document_id": "doc_6a44c888970ca47e",
+        "ordinal": 8,
+        "block_type": "paragraph",
+        "text": "Khách chọn nhầm màu keo silicone hoặc khổ băng keo có thể yêu cầu đổi trong 7 ngày kể từ khi nhận hàng. Tuýp keo phải còn nguyên niêm phong. Cuộn băng keo phải còn nguyên bao và chưa sử dụng. Khách chịu phí gửi lại hàng khi chọn nhầm.",
+        "heading_path": [
+          "Chính sách mua hàng online của cửa hàng giả định",
+          "Đổi keo silicone và băng keo khi chọn nhầm"
+        ],
+        "source_line_start": 15,
+        "source_line_end": 15,
+        "source_map": [
+          {
+            "block_char_start": 0,
+            "block_char_end": 234,
+            "source_char_start": 616,
+            "source_char_end": 850,
+            "kind": "text"
+          }
+        ]
+      }
+    ]
+  },
+  "bm25": {
+    "k1": 1.2,
+    "b": 0.75
+  },
+  "runs": [
+    {
+      "strategy": "fixed_window",
+      "cap": 256,
+      "overlap": 0,
+      "passages": [
+        {
+          "passage_id": "cps_10664ddfda24393f6f21",
+          "chunk_id": "chk_c9c9c68af0a4a047",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Chính sách mua hàng online của cửa hàng giả định\n\nCửa hàng bán ổ điện, bóng đèn, keo silicone, băng keo và đèn âm trần.\n\nĐổi mẫu trước khi giao\n\nKhách có thể yêu cầu đổi mẫu ổ điện hoặc đổi màu ánh sáng của bóng đèn, đèn âm trần khi đơn đang ở trạng thái “Chờ soạn hàng”. Sau khi kho đóng gói, cửa hàng giao theo mẫu và màu ánh sáng đã đặt.\n\nHàng hư hỏng khi nhận\n\nNếu bóng đèn hoặc đèn âm trần bị vỡ khi giao, khách ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm bị vỡ. Cửa hàng đối chiếu hai thông tin và chịu phí giao bù số lượng đã xác nhận.\n\nĐổi keo silicone và băng keo khi chọn nhầm\n\nKhách chọn nhầm màu keo silicone hoặc khổ băng keo có thể yêu cầu đổi trong 7 ngày kể từ khi nhận hàng. Tuýp keo phải còn nguyên niêm phong. Cuộn băng keo phải còn nguyên bao và chưa sử dụng. Khách chịu phí gửi lại hàng khi chọn nhầm.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 2,
+              "char_end": 50
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 52,
+              "char_end": 121
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 126,
+              "char_end": 148
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 150,
+              "char_end": 345
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 350,
+              "char_end": 371
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 373,
+              "char_end": 567
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 572,
+              "char_end": 614
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 616,
+              "char_end": 850
+            }
+          ],
+          "strategy": "fixed_window_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 0
+          }
+        }
+      ],
+      "predictions": [
+        {
+          "question_id": "store-dev-01",
+          "ranked_ids": [
+            "cps_10664ddfda24393f6f21"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-02",
+          "ranked_ids": [
+            "cps_10664ddfda24393f6f21"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-03",
+          "ranked_ids": [
+            "cps_10664ddfda24393f6f21"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-04",
+          "ranked_ids": [
+            "cps_10664ddfda24393f6f21"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-05",
+          "ranked_ids": [
+            "cps_10664ddfda24393f6f21"
+          ],
+          "at_1": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          },
+          "at_5": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          }
+        }
+      ]
+    },
+    {
+      "strategy": "fixed_window",
+      "cap": 256,
+      "overlap": 38,
+      "passages": [
+        {
+          "passage_id": "cps_d1a6d5903f1c6d7741cd",
+          "chunk_id": "chk_c5f646d20a8bc2b7",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Chính sách mua hàng online của cửa hàng giả định\n\nCửa hàng bán ổ điện, bóng đèn, keo silicone, băng keo và đèn âm trần.\n\nĐổi mẫu trước khi giao\n\nKhách có thể yêu cầu đổi mẫu ổ điện hoặc đổi màu ánh sáng của bóng đèn, đèn âm trần khi đơn đang ở trạng thái “Chờ soạn hàng”. Sau khi kho đóng gói, cửa hàng giao theo mẫu và màu ánh sáng đã đặt.\n\nHàng hư hỏng khi nhận\n\nNếu bóng đèn hoặc đèn âm trần bị vỡ khi giao, khách ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm bị vỡ. Cửa hàng đối chiếu hai thông tin và chịu phí giao bù số lượng đã xác nhận.\n\nĐổi keo silicone và băng keo khi chọn nhầm\n\nKhách chọn nhầm màu keo silicone hoặc khổ băng keo có thể yêu cầu đổi trong 7 ngày kể từ khi nhận hàng. Tuýp keo phải còn nguyên niêm phong. Cuộn băng keo phải còn nguyên bao và chưa sử dụng. Khách chịu phí gửi lại hàng khi chọn nhầm.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 2,
+              "char_end": 50
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 52,
+              "char_end": 121
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 126,
+              "char_end": 148
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 150,
+              "char_end": 345
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 350,
+              "char_end": 371
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 373,
+              "char_end": 567
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 572,
+              "char_end": 614
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 616,
+              "char_end": 850
+            }
+          ],
+          "strategy": "fixed_window_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 38
+          }
+        }
+      ],
+      "predictions": [
+        {
+          "question_id": "store-dev-01",
+          "ranked_ids": [
+            "cps_d1a6d5903f1c6d7741cd"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-02",
+          "ranked_ids": [
+            "cps_d1a6d5903f1c6d7741cd"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-03",
+          "ranked_ids": [
+            "cps_d1a6d5903f1c6d7741cd"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-04",
+          "ranked_ids": [
+            "cps_d1a6d5903f1c6d7741cd"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-05",
+          "ranked_ids": [
+            "cps_d1a6d5903f1c6d7741cd"
+          ],
+          "at_1": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          },
+          "at_5": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          }
+        }
+      ]
+    },
+    {
+      "strategy": "fixed_window",
+      "cap": 512,
+      "overlap": 0,
+      "passages": [
+        {
+          "passage_id": "cps_7db8f9901800998a438e",
+          "chunk_id": "chk_43b39afaca5faaa2",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Chính sách mua hàng online của cửa hàng giả định\n\nCửa hàng bán ổ điện, bóng đèn, keo silicone, băng keo và đèn âm trần.\n\nĐổi mẫu trước khi giao\n\nKhách có thể yêu cầu đổi mẫu ổ điện hoặc đổi màu ánh sáng của bóng đèn, đèn âm trần khi đơn đang ở trạng thái “Chờ soạn hàng”. Sau khi kho đóng gói, cửa hàng giao theo mẫu và màu ánh sáng đã đặt.\n\nHàng hư hỏng khi nhận\n\nNếu bóng đèn hoặc đèn âm trần bị vỡ khi giao, khách ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm bị vỡ. Cửa hàng đối chiếu hai thông tin và chịu phí giao bù số lượng đã xác nhận.\n\nĐổi keo silicone và băng keo khi chọn nhầm\n\nKhách chọn nhầm màu keo silicone hoặc khổ băng keo có thể yêu cầu đổi trong 7 ngày kể từ khi nhận hàng. Tuýp keo phải còn nguyên niêm phong. Cuộn băng keo phải còn nguyên bao và chưa sử dụng. Khách chịu phí gửi lại hàng khi chọn nhầm.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 2,
+              "char_end": 50
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 52,
+              "char_end": 121
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 126,
+              "char_end": 148
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 150,
+              "char_end": 345
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 350,
+              "char_end": 371
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 373,
+              "char_end": 567
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 572,
+              "char_end": 614
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 616,
+              "char_end": 850
+            }
+          ],
+          "strategy": "fixed_window_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 0
+          }
+        }
+      ],
+      "predictions": [
+        {
+          "question_id": "store-dev-01",
+          "ranked_ids": [
+            "cps_7db8f9901800998a438e"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-02",
+          "ranked_ids": [
+            "cps_7db8f9901800998a438e"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-03",
+          "ranked_ids": [
+            "cps_7db8f9901800998a438e"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-04",
+          "ranked_ids": [
+            "cps_7db8f9901800998a438e"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-05",
+          "ranked_ids": [
+            "cps_7db8f9901800998a438e"
+          ],
+          "at_1": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          },
+          "at_5": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          }
+        }
+      ]
+    },
+    {
+      "strategy": "fixed_window",
+      "cap": 512,
+      "overlap": 77,
+      "passages": [
+        {
+          "passage_id": "cps_8e2fb1826f3040c73b23",
+          "chunk_id": "chk_6ad1211bc41e1698",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Chính sách mua hàng online của cửa hàng giả định\n\nCửa hàng bán ổ điện, bóng đèn, keo silicone, băng keo và đèn âm trần.\n\nĐổi mẫu trước khi giao\n\nKhách có thể yêu cầu đổi mẫu ổ điện hoặc đổi màu ánh sáng của bóng đèn, đèn âm trần khi đơn đang ở trạng thái “Chờ soạn hàng”. Sau khi kho đóng gói, cửa hàng giao theo mẫu và màu ánh sáng đã đặt.\n\nHàng hư hỏng khi nhận\n\nNếu bóng đèn hoặc đèn âm trần bị vỡ khi giao, khách ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm bị vỡ. Cửa hàng đối chiếu hai thông tin và chịu phí giao bù số lượng đã xác nhận.\n\nĐổi keo silicone và băng keo khi chọn nhầm\n\nKhách chọn nhầm màu keo silicone hoặc khổ băng keo có thể yêu cầu đổi trong 7 ngày kể từ khi nhận hàng. Tuýp keo phải còn nguyên niêm phong. Cuộn băng keo phải còn nguyên bao và chưa sử dụng. Khách chịu phí gửi lại hàng khi chọn nhầm.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 2,
+              "char_end": 50
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 52,
+              "char_end": 121
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 126,
+              "char_end": 148
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 150,
+              "char_end": 345
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 350,
+              "char_end": 371
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 373,
+              "char_end": 567
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 572,
+              "char_end": 614
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 616,
+              "char_end": 850
+            }
+          ],
+          "strategy": "fixed_window_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 77
+          }
+        }
+      ],
+      "predictions": [
+        {
+          "question_id": "store-dev-01",
+          "ranked_ids": [
+            "cps_8e2fb1826f3040c73b23"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-02",
+          "ranked_ids": [
+            "cps_8e2fb1826f3040c73b23"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-03",
+          "ranked_ids": [
+            "cps_8e2fb1826f3040c73b23"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-04",
+          "ranked_ids": [
+            "cps_8e2fb1826f3040c73b23"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-05",
+          "ranked_ids": [
+            "cps_8e2fb1826f3040c73b23"
+          ],
+          "at_1": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          },
+          "at_5": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          }
+        }
+      ]
+    },
+    {
+      "strategy": "paragraph_aware_window",
+      "cap": 256,
+      "overlap": 0,
+      "passages": [
+        {
+          "passage_id": "cps_bdd931a68923a511e41e",
+          "chunk_id": "chk_ad6f0e4da4afcb4f",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Chính sách mua hàng online của cửa hàng giả định\n\nCửa hàng bán ổ điện, bóng đèn, keo silicone, băng keo và đèn âm trần.\n\nĐổi mẫu trước khi giao\n\nKhách có thể yêu cầu đổi mẫu ổ điện hoặc đổi màu ánh sáng của bóng đèn, đèn âm trần khi đơn đang ở trạng thái “Chờ soạn hàng”. Sau khi kho đóng gói, cửa hàng giao theo mẫu và màu ánh sáng đã đặt.\n\nHàng hư hỏng khi nhận\n\nNếu bóng đèn hoặc đèn âm trần bị vỡ khi giao, khách ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm bị vỡ. Cửa hàng đối chiếu hai thông tin và chịu phí giao bù số lượng đã xác nhận.\n\nĐổi keo silicone và băng keo khi chọn nhầm\n\nKhách chọn nhầm màu keo silicone hoặc khổ băng keo có thể yêu cầu đổi trong 7 ngày kể từ khi nhận hàng. Tuýp keo phải còn nguyên niêm phong. Cuộn băng keo phải còn nguyên bao và chưa sử dụng. Khách chịu phí gửi lại hàng khi chọn nhầm.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 2,
+              "char_end": 50
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 52,
+              "char_end": 121
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 126,
+              "char_end": 148
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 150,
+              "char_end": 345
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 350,
+              "char_end": 371
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 373,
+              "char_end": 567
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 572,
+              "char_end": 614
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 616,
+              "char_end": 850
+            }
+          ],
+          "strategy": "paragraph_aware_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 0
+          }
+        }
+      ],
+      "predictions": [
+        {
+          "question_id": "store-dev-01",
+          "ranked_ids": [
+            "cps_bdd931a68923a511e41e"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-02",
+          "ranked_ids": [
+            "cps_bdd931a68923a511e41e"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-03",
+          "ranked_ids": [
+            "cps_bdd931a68923a511e41e"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-04",
+          "ranked_ids": [
+            "cps_bdd931a68923a511e41e"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-05",
+          "ranked_ids": [
+            "cps_bdd931a68923a511e41e"
+          ],
+          "at_1": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          },
+          "at_5": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          }
+        }
+      ]
+    },
+    {
+      "strategy": "paragraph_aware_window",
+      "cap": 256,
+      "overlap": 38,
+      "passages": [
+        {
+          "passage_id": "cps_67b83484e07b76a6cff2",
+          "chunk_id": "chk_6ea43256be3edf41",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Chính sách mua hàng online của cửa hàng giả định\n\nCửa hàng bán ổ điện, bóng đèn, keo silicone, băng keo và đèn âm trần.\n\nĐổi mẫu trước khi giao\n\nKhách có thể yêu cầu đổi mẫu ổ điện hoặc đổi màu ánh sáng của bóng đèn, đèn âm trần khi đơn đang ở trạng thái “Chờ soạn hàng”. Sau khi kho đóng gói, cửa hàng giao theo mẫu và màu ánh sáng đã đặt.\n\nHàng hư hỏng khi nhận\n\nNếu bóng đèn hoặc đèn âm trần bị vỡ khi giao, khách ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm bị vỡ. Cửa hàng đối chiếu hai thông tin và chịu phí giao bù số lượng đã xác nhận.\n\nĐổi keo silicone và băng keo khi chọn nhầm\n\nKhách chọn nhầm màu keo silicone hoặc khổ băng keo có thể yêu cầu đổi trong 7 ngày kể từ khi nhận hàng. Tuýp keo phải còn nguyên niêm phong. Cuộn băng keo phải còn nguyên bao và chưa sử dụng. Khách chịu phí gửi lại hàng khi chọn nhầm.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 2,
+              "char_end": 50
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 52,
+              "char_end": 121
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 126,
+              "char_end": 148
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 150,
+              "char_end": 345
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 350,
+              "char_end": 371
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 373,
+              "char_end": 567
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 572,
+              "char_end": 614
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 616,
+              "char_end": 850
+            }
+          ],
+          "strategy": "paragraph_aware_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 38
+          }
+        }
+      ],
+      "predictions": [
+        {
+          "question_id": "store-dev-01",
+          "ranked_ids": [
+            "cps_67b83484e07b76a6cff2"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-02",
+          "ranked_ids": [
+            "cps_67b83484e07b76a6cff2"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-03",
+          "ranked_ids": [
+            "cps_67b83484e07b76a6cff2"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-04",
+          "ranked_ids": [
+            "cps_67b83484e07b76a6cff2"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-05",
+          "ranked_ids": [
+            "cps_67b83484e07b76a6cff2"
+          ],
+          "at_1": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          },
+          "at_5": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          }
+        }
+      ]
+    },
+    {
+      "strategy": "paragraph_aware_window",
+      "cap": 512,
+      "overlap": 0,
+      "passages": [
+        {
+          "passage_id": "cps_0ddf609822d9f4d9823f",
+          "chunk_id": "chk_a4c9fecf987ad571",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Chính sách mua hàng online của cửa hàng giả định\n\nCửa hàng bán ổ điện, bóng đèn, keo silicone, băng keo và đèn âm trần.\n\nĐổi mẫu trước khi giao\n\nKhách có thể yêu cầu đổi mẫu ổ điện hoặc đổi màu ánh sáng của bóng đèn, đèn âm trần khi đơn đang ở trạng thái “Chờ soạn hàng”. Sau khi kho đóng gói, cửa hàng giao theo mẫu và màu ánh sáng đã đặt.\n\nHàng hư hỏng khi nhận\n\nNếu bóng đèn hoặc đèn âm trần bị vỡ khi giao, khách ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm bị vỡ. Cửa hàng đối chiếu hai thông tin và chịu phí giao bù số lượng đã xác nhận.\n\nĐổi keo silicone và băng keo khi chọn nhầm\n\nKhách chọn nhầm màu keo silicone hoặc khổ băng keo có thể yêu cầu đổi trong 7 ngày kể từ khi nhận hàng. Tuýp keo phải còn nguyên niêm phong. Cuộn băng keo phải còn nguyên bao và chưa sử dụng. Khách chịu phí gửi lại hàng khi chọn nhầm.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 2,
+              "char_end": 50
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 52,
+              "char_end": 121
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 126,
+              "char_end": 148
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 150,
+              "char_end": 345
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 350,
+              "char_end": 371
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 373,
+              "char_end": 567
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 572,
+              "char_end": 614
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 616,
+              "char_end": 850
+            }
+          ],
+          "strategy": "paragraph_aware_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 0
+          }
+        }
+      ],
+      "predictions": [
+        {
+          "question_id": "store-dev-01",
+          "ranked_ids": [
+            "cps_0ddf609822d9f4d9823f"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-02",
+          "ranked_ids": [
+            "cps_0ddf609822d9f4d9823f"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-03",
+          "ranked_ids": [
+            "cps_0ddf609822d9f4d9823f"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-04",
+          "ranked_ids": [
+            "cps_0ddf609822d9f4d9823f"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-05",
+          "ranked_ids": [
+            "cps_0ddf609822d9f4d9823f"
+          ],
+          "at_1": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          },
+          "at_5": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          }
+        }
+      ]
+    },
+    {
+      "strategy": "paragraph_aware_window",
+      "cap": 512,
+      "overlap": 77,
+      "passages": [
+        {
+          "passage_id": "cps_49412f4fb9618d3f0a02",
+          "chunk_id": "chk_7614f4e9df5d1047",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Chính sách mua hàng online của cửa hàng giả định\n\nCửa hàng bán ổ điện, bóng đèn, keo silicone, băng keo và đèn âm trần.\n\nĐổi mẫu trước khi giao\n\nKhách có thể yêu cầu đổi mẫu ổ điện hoặc đổi màu ánh sáng của bóng đèn, đèn âm trần khi đơn đang ở trạng thái “Chờ soạn hàng”. Sau khi kho đóng gói, cửa hàng giao theo mẫu và màu ánh sáng đã đặt.\n\nHàng hư hỏng khi nhận\n\nNếu bóng đèn hoặc đèn âm trần bị vỡ khi giao, khách ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm bị vỡ. Cửa hàng đối chiếu hai thông tin và chịu phí giao bù số lượng đã xác nhận.\n\nĐổi keo silicone và băng keo khi chọn nhầm\n\nKhách chọn nhầm màu keo silicone hoặc khổ băng keo có thể yêu cầu đổi trong 7 ngày kể từ khi nhận hàng. Tuýp keo phải còn nguyên niêm phong. Cuộn băng keo phải còn nguyên bao và chưa sử dụng. Khách chịu phí gửi lại hàng khi chọn nhầm.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 2,
+              "char_end": 50
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 52,
+              "char_end": 121
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 126,
+              "char_end": 148
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 150,
+              "char_end": 345
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 350,
+              "char_end": 371
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 373,
+              "char_end": 567
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 572,
+              "char_end": 614
+            },
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 616,
+              "char_end": 850
+            }
+          ],
+          "strategy": "paragraph_aware_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 77
+          }
+        }
+      ],
+      "predictions": [
+        {
+          "question_id": "store-dev-01",
+          "ranked_ids": [
+            "cps_49412f4fb9618d3f0a02"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-02",
+          "ranked_ids": [
+            "cps_49412f4fb9618d3f0a02"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-03",
+          "ranked_ids": [
+            "cps_49412f4fb9618d3f0a02"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-04",
+          "ranked_ids": [
+            "cps_49412f4fb9618d3f0a02"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-05",
+          "ranked_ids": [
+            "cps_49412f4fb9618d3f0a02"
+          ],
+          "at_1": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          },
+          "at_5": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          }
+        }
+      ]
+    },
+    {
+      "strategy": "structure_first_child",
+      "cap": 256,
+      "overlap": 0,
+      "passages": [
+        {
+          "passage_id": "cps_adb059fa976001b3037b",
+          "chunk_id": "chk_44e2663356c24fe2",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Chính sách mua hàng online của cửa hàng giả định",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 2,
+              "char_end": 50
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_cc70fd4ea53470ca01a8",
+          "chunk_id": "chk_2b67ab5b83c43313",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Cửa hàng bán ổ điện, bóng đèn, keo silicone, băng keo và đèn âm trần.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 52,
+              "char_end": 121
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_4d1e5556818f5451c756",
+          "chunk_id": "chk_2dc52b761df45c40",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Đổi mẫu trước khi giao",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 126,
+              "char_end": 148
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_0dbf463b3d71f3a0e9e4",
+          "chunk_id": "chk_82bc4f337b80ef0e",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Khách có thể yêu cầu đổi mẫu ổ điện hoặc đổi màu ánh sáng của bóng đèn, đèn âm trần khi đơn đang ở trạng thái “Chờ soạn hàng”. Sau khi kho đóng gói, cửa hàng giao theo mẫu và màu ánh sáng đã đặt.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 150,
+              "char_end": 345
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_e3f64a2355ac0974bd43",
+          "chunk_id": "chk_28250e8bb73175c6",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Hàng hư hỏng khi nhận",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 350,
+              "char_end": 371
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_947633d1f5426209d0e0",
+          "chunk_id": "chk_6b49a7de38564544",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Nếu bóng đèn hoặc đèn âm trần bị vỡ khi giao, khách ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm bị vỡ. Cửa hàng đối chiếu hai thông tin và chịu phí giao bù số lượng đã xác nhận.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 373,
+              "char_end": 567
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_3a53a3666503e1647375",
+          "chunk_id": "chk_8e4ee4378c420807",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Đổi keo silicone và băng keo khi chọn nhầm",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 572,
+              "char_end": 614
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_d7609e08bf6a7c9ba85b",
+          "chunk_id": "chk_17db878a5713c718",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Khách chọn nhầm màu keo silicone hoặc khổ băng keo có thể yêu cầu đổi trong 7 ngày kể từ khi nhận hàng. Tuýp keo phải còn nguyên niêm phong. Cuộn băng keo phải còn nguyên bao và chưa sử dụng. Khách chịu phí gửi lại hàng khi chọn nhầm.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 616,
+              "char_end": 850
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 0
+          }
+        }
+      ],
+      "predictions": [
+        {
+          "question_id": "store-dev-01",
+          "ranked_ids": [
+            "cps_947633d1f5426209d0e0",
+            "cps_d7609e08bf6a7c9ba85b",
+            "cps_0dbf463b3d71f3a0e9e4",
+            "cps_cc70fd4ea53470ca01a8",
+            "cps_e3f64a2355ac0974bd43"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-02",
+          "ranked_ids": [
+            "cps_0dbf463b3d71f3a0e9e4",
+            "cps_cc70fd4ea53470ca01a8",
+            "cps_4d1e5556818f5451c756",
+            "cps_d7609e08bf6a7c9ba85b",
+            "cps_3a53a3666503e1647375"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-03",
+          "ranked_ids": [
+            "cps_d7609e08bf6a7c9ba85b",
+            "cps_3a53a3666503e1647375",
+            "cps_0dbf463b3d71f3a0e9e4",
+            "cps_cc70fd4ea53470ca01a8",
+            "cps_4d1e5556818f5451c756"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-04",
+          "ranked_ids": [
+            "cps_d7609e08bf6a7c9ba85b",
+            "cps_3a53a3666503e1647375",
+            "cps_0dbf463b3d71f3a0e9e4",
+            "cps_cc70fd4ea53470ca01a8",
+            "cps_4d1e5556818f5451c756"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-05",
+          "ranked_ids": [
+            "cps_cc70fd4ea53470ca01a8",
+            "cps_0dbf463b3d71f3a0e9e4",
+            "cps_d7609e08bf6a7c9ba85b"
+          ],
+          "at_1": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          },
+          "at_5": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          }
+        }
+      ]
+    },
+    {
+      "strategy": "structure_first_child",
+      "cap": 256,
+      "overlap": 38,
+      "passages": [
+        {
+          "passage_id": "cps_b5e6a9c81f42bef87bbd",
+          "chunk_id": "chk_cd3cc18f6070a944",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Chính sách mua hàng online của cửa hàng giả định",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 2,
+              "char_end": 50
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 38
+          }
+        },
+        {
+          "passage_id": "cps_e0b87eec161efbcc4737",
+          "chunk_id": "chk_d84cd13034af0b24",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Cửa hàng bán ổ điện, bóng đèn, keo silicone, băng keo và đèn âm trần.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 52,
+              "char_end": 121
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 38
+          }
+        },
+        {
+          "passage_id": "cps_46f6294fe15cd7b235c5",
+          "chunk_id": "chk_99dd000322a89af6",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Đổi mẫu trước khi giao",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 126,
+              "char_end": 148
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 38
+          }
+        },
+        {
+          "passage_id": "cps_e1f056a9786934ead017",
+          "chunk_id": "chk_00da1e531f1a172c",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Khách có thể yêu cầu đổi mẫu ổ điện hoặc đổi màu ánh sáng của bóng đèn, đèn âm trần khi đơn đang ở trạng thái “Chờ soạn hàng”. Sau khi kho đóng gói, cửa hàng giao theo mẫu và màu ánh sáng đã đặt.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 150,
+              "char_end": 345
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 38
+          }
+        },
+        {
+          "passage_id": "cps_a1d59966b5aa5e80e4a5",
+          "chunk_id": "chk_01f77003431ff2a3",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Hàng hư hỏng khi nhận",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 350,
+              "char_end": 371
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 38
+          }
+        },
+        {
+          "passage_id": "cps_51826253d53aaa78a65b",
+          "chunk_id": "chk_158413bf15ba1b17",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Nếu bóng đèn hoặc đèn âm trần bị vỡ khi giao, khách ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm bị vỡ. Cửa hàng đối chiếu hai thông tin và chịu phí giao bù số lượng đã xác nhận.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 373,
+              "char_end": 567
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 38
+          }
+        },
+        {
+          "passage_id": "cps_0bb2d8afdc0745978854",
+          "chunk_id": "chk_528807175029353c",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Đổi keo silicone và băng keo khi chọn nhầm",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 572,
+              "char_end": 614
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 38
+          }
+        },
+        {
+          "passage_id": "cps_7a72884f9855013b746b",
+          "chunk_id": "chk_326e30ac409d5cdd",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Khách chọn nhầm màu keo silicone hoặc khổ băng keo có thể yêu cầu đổi trong 7 ngày kể từ khi nhận hàng. Tuýp keo phải còn nguyên niêm phong. Cuộn băng keo phải còn nguyên bao và chưa sử dụng. Khách chịu phí gửi lại hàng khi chọn nhầm.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 616,
+              "char_end": 850
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 38
+          }
+        }
+      ],
+      "predictions": [
+        {
+          "question_id": "store-dev-01",
+          "ranked_ids": [
+            "cps_51826253d53aaa78a65b",
+            "cps_7a72884f9855013b746b",
+            "cps_e1f056a9786934ead017",
+            "cps_e0b87eec161efbcc4737",
+            "cps_a1d59966b5aa5e80e4a5"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-02",
+          "ranked_ids": [
+            "cps_e1f056a9786934ead017",
+            "cps_e0b87eec161efbcc4737",
+            "cps_46f6294fe15cd7b235c5",
+            "cps_7a72884f9855013b746b",
+            "cps_0bb2d8afdc0745978854"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-03",
+          "ranked_ids": [
+            "cps_7a72884f9855013b746b",
+            "cps_0bb2d8afdc0745978854",
+            "cps_e1f056a9786934ead017",
+            "cps_e0b87eec161efbcc4737",
+            "cps_46f6294fe15cd7b235c5"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-04",
+          "ranked_ids": [
+            "cps_7a72884f9855013b746b",
+            "cps_0bb2d8afdc0745978854",
+            "cps_e1f056a9786934ead017",
+            "cps_e0b87eec161efbcc4737",
+            "cps_46f6294fe15cd7b235c5"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-05",
+          "ranked_ids": [
+            "cps_e0b87eec161efbcc4737",
+            "cps_e1f056a9786934ead017",
+            "cps_7a72884f9855013b746b"
+          ],
+          "at_1": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          },
+          "at_5": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          }
+        }
+      ]
+    },
+    {
+      "strategy": "structure_first_child",
+      "cap": 512,
+      "overlap": 0,
+      "passages": [
+        {
+          "passage_id": "cps_b171a0bb8d18704adb89",
+          "chunk_id": "chk_c8b74a9f382c25d1",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Chính sách mua hàng online của cửa hàng giả định",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 2,
+              "char_end": 50
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_c0185b7be175243068e6",
+          "chunk_id": "chk_37bb5e6eb94e908d",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Cửa hàng bán ổ điện, bóng đèn, keo silicone, băng keo và đèn âm trần.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 52,
+              "char_end": 121
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_a7c5cd219850f3e4e9c5",
+          "chunk_id": "chk_94d0eb421df44a57",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Đổi mẫu trước khi giao",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 126,
+              "char_end": 148
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_89e6f82951b7fa214712",
+          "chunk_id": "chk_27dab4b86bded5e5",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Khách có thể yêu cầu đổi mẫu ổ điện hoặc đổi màu ánh sáng của bóng đèn, đèn âm trần khi đơn đang ở trạng thái “Chờ soạn hàng”. Sau khi kho đóng gói, cửa hàng giao theo mẫu và màu ánh sáng đã đặt.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 150,
+              "char_end": 345
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_6e51ccb25e76c22bcd41",
+          "chunk_id": "chk_22f6663d089742e5",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Hàng hư hỏng khi nhận",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 350,
+              "char_end": 371
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_d308f518a97ce587a097",
+          "chunk_id": "chk_d4db317755e08d9c",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Nếu bóng đèn hoặc đèn âm trần bị vỡ khi giao, khách ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm bị vỡ. Cửa hàng đối chiếu hai thông tin và chịu phí giao bù số lượng đã xác nhận.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 373,
+              "char_end": 567
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_e9c7f4d67d6226438919",
+          "chunk_id": "chk_e39a38bbe9578d88",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Đổi keo silicone và băng keo khi chọn nhầm",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 572,
+              "char_end": 614
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_ad20f8feb2dc71e8c729",
+          "chunk_id": "chk_9a3a0ddd72c06100",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Khách chọn nhầm màu keo silicone hoặc khổ băng keo có thể yêu cầu đổi trong 7 ngày kể từ khi nhận hàng. Tuýp keo phải còn nguyên niêm phong. Cuộn băng keo phải còn nguyên bao và chưa sử dụng. Khách chịu phí gửi lại hàng khi chọn nhầm.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 616,
+              "char_end": 850
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 0
+          }
+        }
+      ],
+      "predictions": [
+        {
+          "question_id": "store-dev-01",
+          "ranked_ids": [
+            "cps_d308f518a97ce587a097",
+            "cps_ad20f8feb2dc71e8c729",
+            "cps_89e6f82951b7fa214712",
+            "cps_c0185b7be175243068e6",
+            "cps_6e51ccb25e76c22bcd41"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-02",
+          "ranked_ids": [
+            "cps_89e6f82951b7fa214712",
+            "cps_c0185b7be175243068e6",
+            "cps_a7c5cd219850f3e4e9c5",
+            "cps_ad20f8feb2dc71e8c729",
+            "cps_e9c7f4d67d6226438919"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-03",
+          "ranked_ids": [
+            "cps_ad20f8feb2dc71e8c729",
+            "cps_e9c7f4d67d6226438919",
+            "cps_89e6f82951b7fa214712",
+            "cps_c0185b7be175243068e6",
+            "cps_a7c5cd219850f3e4e9c5"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-04",
+          "ranked_ids": [
+            "cps_ad20f8feb2dc71e8c729",
+            "cps_e9c7f4d67d6226438919",
+            "cps_89e6f82951b7fa214712",
+            "cps_c0185b7be175243068e6",
+            "cps_a7c5cd219850f3e4e9c5"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-05",
+          "ranked_ids": [
+            "cps_c0185b7be175243068e6",
+            "cps_89e6f82951b7fa214712",
+            "cps_ad20f8feb2dc71e8c729"
+          ],
+          "at_1": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          },
+          "at_5": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          }
+        }
+      ]
+    },
+    {
+      "strategy": "structure_first_child",
+      "cap": 512,
+      "overlap": 77,
+      "passages": [
+        {
+          "passage_id": "cps_81d03fb2b5b16e617198",
+          "chunk_id": "chk_0122c7df0dec9e74",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Chính sách mua hàng online của cửa hàng giả định",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 2,
+              "char_end": 50
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 77
+          }
+        },
+        {
+          "passage_id": "cps_8dbb253239b13da6472b",
+          "chunk_id": "chk_48e614ed6b8068cb",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Cửa hàng bán ổ điện, bóng đèn, keo silicone, băng keo và đèn âm trần.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 52,
+              "char_end": 121
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 77
+          }
+        },
+        {
+          "passage_id": "cps_0fb3e92d00d2eeb5d038",
+          "chunk_id": "chk_b2259d9f615eb092",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Đổi mẫu trước khi giao",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 126,
+              "char_end": 148
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 77
+          }
+        },
+        {
+          "passage_id": "cps_51007fa12ed504facdf0",
+          "chunk_id": "chk_96f9058ae7699729",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Khách có thể yêu cầu đổi mẫu ổ điện hoặc đổi màu ánh sáng của bóng đèn, đèn âm trần khi đơn đang ở trạng thái “Chờ soạn hàng”. Sau khi kho đóng gói, cửa hàng giao theo mẫu và màu ánh sáng đã đặt.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 150,
+              "char_end": 345
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 77
+          }
+        },
+        {
+          "passage_id": "cps_1770a0cb30293e68b46f",
+          "chunk_id": "chk_c5248b6cf7af47a6",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Hàng hư hỏng khi nhận",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 350,
+              "char_end": 371
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 77
+          }
+        },
+        {
+          "passage_id": "cps_b5866aa8b5fed30c9eb5",
+          "chunk_id": "chk_3dc19510925f6af0",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Nếu bóng đèn hoặc đèn âm trần bị vỡ khi giao, khách ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm bị vỡ. Cửa hàng đối chiếu hai thông tin và chịu phí giao bù số lượng đã xác nhận.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 373,
+              "char_end": 567
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 77
+          }
+        },
+        {
+          "passage_id": "cps_97de003b662f48754529",
+          "chunk_id": "chk_7fe353ba0aa64a88",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Đổi keo silicone và băng keo khi chọn nhầm",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 572,
+              "char_end": 614
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 77
+          }
+        },
+        {
+          "passage_id": "cps_ad425f4921029917e8de",
+          "chunk_id": "chk_859d5460542a9c09",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Khách chọn nhầm màu keo silicone hoặc khổ băng keo có thể yêu cầu đổi trong 7 ngày kể từ khi nhận hàng. Tuýp keo phải còn nguyên niêm phong. Cuộn băng keo phải còn nguyên bao và chưa sử dụng. Khách chịu phí gửi lại hàng khi chọn nhầm.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 616,
+              "char_end": 850
+            }
+          ],
+          "strategy": "structure_first_child_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 77
+          }
+        }
+      ],
+      "predictions": [
+        {
+          "question_id": "store-dev-01",
+          "ranked_ids": [
+            "cps_b5866aa8b5fed30c9eb5",
+            "cps_ad425f4921029917e8de",
+            "cps_51007fa12ed504facdf0",
+            "cps_8dbb253239b13da6472b",
+            "cps_1770a0cb30293e68b46f"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-02",
+          "ranked_ids": [
+            "cps_51007fa12ed504facdf0",
+            "cps_8dbb253239b13da6472b",
+            "cps_0fb3e92d00d2eeb5d038",
+            "cps_ad425f4921029917e8de",
+            "cps_97de003b662f48754529"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-03",
+          "ranked_ids": [
+            "cps_ad425f4921029917e8de",
+            "cps_97de003b662f48754529",
+            "cps_51007fa12ed504facdf0",
+            "cps_8dbb253239b13da6472b",
+            "cps_0fb3e92d00d2eeb5d038"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-04",
+          "ranked_ids": [
+            "cps_ad425f4921029917e8de",
+            "cps_97de003b662f48754529",
+            "cps_51007fa12ed504facdf0",
+            "cps_8dbb253239b13da6472b",
+            "cps_0fb3e92d00d2eeb5d038"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-05",
+          "ranked_ids": [
+            "cps_8dbb253239b13da6472b",
+            "cps_51007fa12ed504facdf0",
+            "cps_ad425f4921029917e8de"
+          ],
+          "at_1": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          },
+          "at_5": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          }
+        }
+      ]
+    },
+    {
+      "strategy": "sentence_packed_heuristic",
+      "cap": 256,
+      "overlap": 0,
+      "passages": [
+        {
+          "passage_id": "cps_cedb92c80fa3da1235d2",
+          "chunk_id": "chk_b8aed084aa298892",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Chính sách mua hàng online của cửa hàng giả định",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 2,
+              "char_end": 50
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_44c10d90c287c1ee552b",
+          "chunk_id": "chk_ea11f47bdaee7c7f",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Cửa hàng bán ổ điện, bóng đèn, keo silicone, băng keo và đèn âm trần.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 52,
+              "char_end": 121
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_09d7cb3c0b499a7a97b2",
+          "chunk_id": "chk_4f10f6f1c63bdf4f",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Đổi mẫu trước khi giao",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 126,
+              "char_end": 148
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_f003c95e71e3b4ac809f",
+          "chunk_id": "chk_4cc1450543e277ed",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Khách có thể yêu cầu đổi mẫu ổ điện hoặc đổi màu ánh sáng của bóng đèn, đèn âm trần khi đơn đang ở trạng thái “Chờ soạn hàng”. Sau khi kho đóng gói, cửa hàng giao theo mẫu và màu ánh sáng đã đặt.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 150,
+              "char_end": 345
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_8ef74023d06defe28a85",
+          "chunk_id": "chk_fa10f88fb79e6424",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Hàng hư hỏng khi nhận",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 350,
+              "char_end": 371
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_1dea5d1c2d06c270f728",
+          "chunk_id": "chk_b562fd5a4833c256",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Nếu bóng đèn hoặc đèn âm trần bị vỡ khi giao, khách ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm bị vỡ. Cửa hàng đối chiếu hai thông tin và chịu phí giao bù số lượng đã xác nhận.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 373,
+              "char_end": 567
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_70c2e3c99f1c29a2a335",
+          "chunk_id": "chk_1985abf0d7580df4",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Đổi keo silicone và băng keo khi chọn nhầm",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 572,
+              "char_end": 614
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_b855fd85d9429b0cf6fe",
+          "chunk_id": "chk_b1b10e3fa2ce9853",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Khách chọn nhầm màu keo silicone hoặc khổ băng keo có thể yêu cầu đổi trong 7 ngày kể từ khi nhận hàng. Tuýp keo phải còn nguyên niêm phong. Cuộn băng keo phải còn nguyên bao và chưa sử dụng. Khách chịu phí gửi lại hàng khi chọn nhầm.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 616,
+              "char_end": 850
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 0
+          }
+        }
+      ],
+      "predictions": [
+        {
+          "question_id": "store-dev-01",
+          "ranked_ids": [
+            "cps_1dea5d1c2d06c270f728",
+            "cps_b855fd85d9429b0cf6fe",
+            "cps_f003c95e71e3b4ac809f",
+            "cps_44c10d90c287c1ee552b",
+            "cps_8ef74023d06defe28a85"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-02",
+          "ranked_ids": [
+            "cps_f003c95e71e3b4ac809f",
+            "cps_44c10d90c287c1ee552b",
+            "cps_09d7cb3c0b499a7a97b2",
+            "cps_b855fd85d9429b0cf6fe",
+            "cps_70c2e3c99f1c29a2a335"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-03",
+          "ranked_ids": [
+            "cps_b855fd85d9429b0cf6fe",
+            "cps_70c2e3c99f1c29a2a335",
+            "cps_f003c95e71e3b4ac809f",
+            "cps_44c10d90c287c1ee552b",
+            "cps_09d7cb3c0b499a7a97b2"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-04",
+          "ranked_ids": [
+            "cps_b855fd85d9429b0cf6fe",
+            "cps_70c2e3c99f1c29a2a335",
+            "cps_f003c95e71e3b4ac809f",
+            "cps_44c10d90c287c1ee552b",
+            "cps_09d7cb3c0b499a7a97b2"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-05",
+          "ranked_ids": [
+            "cps_44c10d90c287c1ee552b",
+            "cps_f003c95e71e3b4ac809f",
+            "cps_b855fd85d9429b0cf6fe"
+          ],
+          "at_1": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          },
+          "at_5": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          }
+        }
+      ]
+    },
+    {
+      "strategy": "sentence_packed_heuristic",
+      "cap": 256,
+      "overlap": 38,
+      "passages": [
+        {
+          "passage_id": "cps_baa7dc85c012c648ccc3",
+          "chunk_id": "chk_3a6462b6b028482e",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Chính sách mua hàng online của cửa hàng giả định",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 2,
+              "char_end": 50
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 38
+          }
+        },
+        {
+          "passage_id": "cps_cc2d997752821b035d74",
+          "chunk_id": "chk_9ba4adf7dea26711",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Cửa hàng bán ổ điện, bóng đèn, keo silicone, băng keo và đèn âm trần.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 52,
+              "char_end": 121
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 38
+          }
+        },
+        {
+          "passage_id": "cps_e9fb04e68a38a2920189",
+          "chunk_id": "chk_0ff310ff20a72cb9",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Đổi mẫu trước khi giao",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 126,
+              "char_end": 148
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 38
+          }
+        },
+        {
+          "passage_id": "cps_189f34ea78cabc302410",
+          "chunk_id": "chk_37736c43edfa56bd",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Khách có thể yêu cầu đổi mẫu ổ điện hoặc đổi màu ánh sáng của bóng đèn, đèn âm trần khi đơn đang ở trạng thái “Chờ soạn hàng”. Sau khi kho đóng gói, cửa hàng giao theo mẫu và màu ánh sáng đã đặt.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 150,
+              "char_end": 345
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 38
+          }
+        },
+        {
+          "passage_id": "cps_face20062a4515044bac",
+          "chunk_id": "chk_9a1ddb49cee6c4aa",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Hàng hư hỏng khi nhận",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 350,
+              "char_end": 371
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 38
+          }
+        },
+        {
+          "passage_id": "cps_1c6c82bde4779d80b443",
+          "chunk_id": "chk_b7dff182e7df909d",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Nếu bóng đèn hoặc đèn âm trần bị vỡ khi giao, khách ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm bị vỡ. Cửa hàng đối chiếu hai thông tin và chịu phí giao bù số lượng đã xác nhận.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 373,
+              "char_end": 567
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 38
+          }
+        },
+        {
+          "passage_id": "cps_d9b717bbf2bcd7d16481",
+          "chunk_id": "chk_ccf23c31b90d250c",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Đổi keo silicone và băng keo khi chọn nhầm",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 572,
+              "char_end": 614
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 38
+          }
+        },
+        {
+          "passage_id": "cps_583512a9a476780ba9ea",
+          "chunk_id": "chk_523fed999deee4d9",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Khách chọn nhầm màu keo silicone hoặc khổ băng keo có thể yêu cầu đổi trong 7 ngày kể từ khi nhận hàng. Tuýp keo phải còn nguyên niêm phong. Cuộn băng keo phải còn nguyên bao và chưa sử dụng. Khách chịu phí gửi lại hàng khi chọn nhầm.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 616,
+              "char_end": 850
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 256,
+            "overlap_tokens": 38
+          }
+        }
+      ],
+      "predictions": [
+        {
+          "question_id": "store-dev-01",
+          "ranked_ids": [
+            "cps_1c6c82bde4779d80b443",
+            "cps_583512a9a476780ba9ea",
+            "cps_189f34ea78cabc302410",
+            "cps_cc2d997752821b035d74",
+            "cps_face20062a4515044bac"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-02",
+          "ranked_ids": [
+            "cps_189f34ea78cabc302410",
+            "cps_cc2d997752821b035d74",
+            "cps_e9fb04e68a38a2920189",
+            "cps_583512a9a476780ba9ea",
+            "cps_d9b717bbf2bcd7d16481"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-03",
+          "ranked_ids": [
+            "cps_583512a9a476780ba9ea",
+            "cps_d9b717bbf2bcd7d16481",
+            "cps_189f34ea78cabc302410",
+            "cps_cc2d997752821b035d74",
+            "cps_e9fb04e68a38a2920189"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-04",
+          "ranked_ids": [
+            "cps_583512a9a476780ba9ea",
+            "cps_d9b717bbf2bcd7d16481",
+            "cps_189f34ea78cabc302410",
+            "cps_cc2d997752821b035d74",
+            "cps_e9fb04e68a38a2920189"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-05",
+          "ranked_ids": [
+            "cps_cc2d997752821b035d74",
+            "cps_189f34ea78cabc302410",
+            "cps_583512a9a476780ba9ea"
+          ],
+          "at_1": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          },
+          "at_5": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          }
+        }
+      ]
+    },
+    {
+      "strategy": "sentence_packed_heuristic",
+      "cap": 512,
+      "overlap": 0,
+      "passages": [
+        {
+          "passage_id": "cps_9f7c40bbbaf11ffc36fd",
+          "chunk_id": "chk_fcd1dc85a0046df9",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Chính sách mua hàng online của cửa hàng giả định",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 2,
+              "char_end": 50
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_404864690948b7340d9c",
+          "chunk_id": "chk_af56510134aa4343",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Cửa hàng bán ổ điện, bóng đèn, keo silicone, băng keo và đèn âm trần.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 52,
+              "char_end": 121
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_7eb3df4532b80c410cfb",
+          "chunk_id": "chk_0352ca4b26182f0f",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Đổi mẫu trước khi giao",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 126,
+              "char_end": 148
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_6ff6fafb4fbffeafffc7",
+          "chunk_id": "chk_ee9535a3362abfec",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Khách có thể yêu cầu đổi mẫu ổ điện hoặc đổi màu ánh sáng của bóng đèn, đèn âm trần khi đơn đang ở trạng thái “Chờ soạn hàng”. Sau khi kho đóng gói, cửa hàng giao theo mẫu và màu ánh sáng đã đặt.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 150,
+              "char_end": 345
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_0d2652adad1c90bab3dc",
+          "chunk_id": "chk_7302a8d88d1382c1",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Hàng hư hỏng khi nhận",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 350,
+              "char_end": 371
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_f4b546e1c3eabce9f57f",
+          "chunk_id": "chk_5e07b5a05b8d689e",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Nếu bóng đèn hoặc đèn âm trần bị vỡ khi giao, khách ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm bị vỡ. Cửa hàng đối chiếu hai thông tin và chịu phí giao bù số lượng đã xác nhận.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 373,
+              "char_end": 567
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_d1d1328fdd358caadb0e",
+          "chunk_id": "chk_41526394aa6bf063",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Đổi keo silicone và băng keo khi chọn nhầm",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 572,
+              "char_end": 614
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 0
+          }
+        },
+        {
+          "passage_id": "cps_aee67680b57051514172",
+          "chunk_id": "chk_6044b63006414c96",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Khách chọn nhầm màu keo silicone hoặc khổ băng keo có thể yêu cầu đổi trong 7 ngày kể từ khi nhận hàng. Tuýp keo phải còn nguyên niêm phong. Cuộn băng keo phải còn nguyên bao và chưa sử dụng. Khách chịu phí gửi lại hàng khi chọn nhầm.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 616,
+              "char_end": 850
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 0
+          }
+        }
+      ],
+      "predictions": [
+        {
+          "question_id": "store-dev-01",
+          "ranked_ids": [
+            "cps_f4b546e1c3eabce9f57f",
+            "cps_aee67680b57051514172",
+            "cps_6ff6fafb4fbffeafffc7",
+            "cps_404864690948b7340d9c",
+            "cps_0d2652adad1c90bab3dc"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-02",
+          "ranked_ids": [
+            "cps_6ff6fafb4fbffeafffc7",
+            "cps_404864690948b7340d9c",
+            "cps_7eb3df4532b80c410cfb",
+            "cps_aee67680b57051514172",
+            "cps_d1d1328fdd358caadb0e"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-03",
+          "ranked_ids": [
+            "cps_aee67680b57051514172",
+            "cps_d1d1328fdd358caadb0e",
+            "cps_6ff6fafb4fbffeafffc7",
+            "cps_404864690948b7340d9c",
+            "cps_7eb3df4532b80c410cfb"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-04",
+          "ranked_ids": [
+            "cps_aee67680b57051514172",
+            "cps_d1d1328fdd358caadb0e",
+            "cps_6ff6fafb4fbffeafffc7",
+            "cps_404864690948b7340d9c",
+            "cps_7eb3df4532b80c410cfb"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-05",
+          "ranked_ids": [
+            "cps_404864690948b7340d9c",
+            "cps_6ff6fafb4fbffeafffc7",
+            "cps_aee67680b57051514172"
+          ],
+          "at_1": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          },
+          "at_5": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          }
+        }
+      ]
+    },
+    {
+      "strategy": "sentence_packed_heuristic",
+      "cap": 512,
+      "overlap": 77,
+      "passages": [
+        {
+          "passage_id": "cps_f4becc13017f9b51c607",
+          "chunk_id": "chk_820f8ac1d4eed9af",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Chính sách mua hàng online của cửa hàng giả định",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 2,
+              "char_end": 50
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 77
+          }
+        },
+        {
+          "passage_id": "cps_3fb3541b2fbbcdb93035",
+          "chunk_id": "chk_50ea155a9f7631fd",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Cửa hàng bán ổ điện, bóng đèn, keo silicone, băng keo và đèn âm trần.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 52,
+              "char_end": 121
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 77
+          }
+        },
+        {
+          "passage_id": "cps_16bea39f2c6cb23080d7",
+          "chunk_id": "chk_25edb49d94468462",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Đổi mẫu trước khi giao",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 126,
+              "char_end": 148
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 77
+          }
+        },
+        {
+          "passage_id": "cps_7b626a9d5b4ec2f9db83",
+          "chunk_id": "chk_f7db32dffea05d82",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Khách có thể yêu cầu đổi mẫu ổ điện hoặc đổi màu ánh sáng của bóng đèn, đèn âm trần khi đơn đang ở trạng thái “Chờ soạn hàng”. Sau khi kho đóng gói, cửa hàng giao theo mẫu và màu ánh sáng đã đặt.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 150,
+              "char_end": 345
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 77
+          }
+        },
+        {
+          "passage_id": "cps_2febb23f187b8ea3bba2",
+          "chunk_id": "chk_dda252a0299842ed",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Hàng hư hỏng khi nhận",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 350,
+              "char_end": 371
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 77
+          }
+        },
+        {
+          "passage_id": "cps_8c42f9067752dce094ca",
+          "chunk_id": "chk_71a931175818475b",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Nếu bóng đèn hoặc đèn âm trần bị vỡ khi giao, khách ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm bị vỡ. Cửa hàng đối chiếu hai thông tin và chịu phí giao bù số lượng đã xác nhận.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 373,
+              "char_end": 567
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 77
+          }
+        },
+        {
+          "passage_id": "cps_115ef36c5ecf1445f854",
+          "chunk_id": "chk_51c662cdb7bcf71e",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Đổi keo silicone và băng keo khi chọn nhầm",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 572,
+              "char_end": 614
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 77
+          }
+        },
+        {
+          "passage_id": "cps_93fb110d785c90e3c8df",
+          "chunk_id": "chk_23f0496e76463c10",
+          "document_id": "doc_6a44c888970ca47e",
+          "source_name": "chinh-sach-mua-hang.md",
+          "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+          "coordinate_scheme": "decoded_text_codepoint_v1",
+          "text": "Khách chọn nhầm màu keo silicone hoặc khổ băng keo có thể yêu cầu đổi trong 7 ngày kể từ khi nhận hàng. Tuýp keo phải còn nguyên niêm phong. Cuộn băng keo phải còn nguyên bao và chưa sử dụng. Khách chịu phí gửi lại hàng khi chọn nhầm.",
+          "source_ranges": [
+            {
+              "source_sha256": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25",
+              "coordinate_scheme": "decoded_text_codepoint_v1",
+              "char_start": 616,
+              "char_end": 850
+            }
+          ],
+          "strategy": "sentence_packed_heuristic_e5_v1",
+          "parameters": {
+            "max_tokens": 512,
+            "overlap_tokens": 77
+          }
+        }
+      ],
+      "predictions": [
+        {
+          "question_id": "store-dev-01",
+          "ranked_ids": [
+            "cps_8c42f9067752dce094ca",
+            "cps_93fb110d785c90e3c8df",
+            "cps_7b626a9d5b4ec2f9db83",
+            "cps_3fb3541b2fbbcdb93035",
+            "cps_2febb23f187b8ea3bba2"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-02",
+          "ranked_ids": [
+            "cps_7b626a9d5b4ec2f9db83",
+            "cps_3fb3541b2fbbcdb93035",
+            "cps_16bea39f2c6cb23080d7",
+            "cps_93fb110d785c90e3c8df",
+            "cps_115ef36c5ecf1445f854"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-03",
+          "ranked_ids": [
+            "cps_93fb110d785c90e3c8df",
+            "cps_115ef36c5ecf1445f854",
+            "cps_7b626a9d5b4ec2f9db83",
+            "cps_3fb3541b2fbbcdb93035",
+            "cps_16bea39f2c6cb23080d7"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-04",
+          "ranked_ids": [
+            "cps_93fb110d785c90e3c8df",
+            "cps_115ef36c5ecf1445f854",
+            "cps_7b626a9d5b4ec2f9db83",
+            "cps_3fb3541b2fbbcdb93035",
+            "cps_16bea39f2c6cb23080d7"
+          ],
+          "at_1": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          },
+          "at_5": {
+            "evidence_recall": 1.0,
+            "all_evidence_success": 1.0,
+            "source_document_recall": 1.0,
+            "source_document_rr": 1.0
+          }
+        },
+        {
+          "question_id": "store-dev-05",
+          "ranked_ids": [
+            "cps_3fb3541b2fbbcdb93035",
+            "cps_7b626a9d5b4ec2f9db83",
+            "cps_93fb110d785c90e3c8df"
+          ],
+          "at_1": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          },
+          "at_5": {
+            "evidence_recall": null,
+            "all_evidence_success": null,
+            "source_document_recall": null,
+            "source_document_rr": null
+          }
+        }
+      ]
+    }
+  ]
+}

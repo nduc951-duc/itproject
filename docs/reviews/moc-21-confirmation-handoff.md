@@ -1,0 +1,3 @@
+# M21 finding-fix confirmation handoff
+
+Read-only confirmation limited to the two files in `moc-21-confirmation-scope.json`. Verify both M21 minor fixes: (1) Recall ceilings use the same relevance unit/denominator, with a separate source-range evidence-coverage ceiling; (2) normalization is framed as a controlled baseline, while identity/raw-score fusion is allowed as an explicitly logged dev-tuned ablation. Check SHA-256 before and after; do not edit, run tests/benchmarks, download models, or inspect/approve labels. Return PASS/NEEDS FIX with file/line evidence and AC/RV mapping.

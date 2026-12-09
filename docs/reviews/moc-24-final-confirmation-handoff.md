@@ -1,0 +1,1 @@
+Read-only final confirmation that G2 is unaccepted for data/labels/fair comparisons/empirical evidence while recognizing M18 TXT/Markdown software contract and PDF/OCR limits; priority item is updated. Confirm M24 log status/links/3-of-63/risks. Hash 4 scoped files and HEAD before/after; no edits/experiments.

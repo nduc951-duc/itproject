@@ -53,3 +53,8 @@ Hiện lệnh phải trả exit code 1 với 40 câu draft. Đây là cổng ch�
 - Wikipedia là dữ liệu truy xuất trong pilot, không thay tài liệu nghiên cứu gốc khi giải thích thuật toán.
 - Kiểm tra quote và checksum chỉ chứng minh toàn vẹn dữ liệu; không tự chứng minh đáp án đúng/đủ hoặc câu ngoài phạm vi thật sự không thể trả lời.
 - Số liệu audit không phải Recall/MRR hay độ đúng câu trả lời RAG.
+## Mẫu chuyển đổi PDF bổ sung — chưa phải benchmark
+
+- [Audit nguồn Basic Vietnamese](raw/msu-basic-vietnamese/README.md): hai trang rasterized từ PDF CC BY-NC 4.0, kèm manifest, SHA-256 và bản text nháp chưa được người kiểm tra.
+- Ảnh đầu ra là rasterization sạch từ PDF, không phải ảnh scan tự nhiên. Chưa chạy OCR và chưa đo CER/WER.
+- Attribution/license riêng: `raw/msu-basic-vietnamese/ATTRIBUTION.md`. Bản đầy đủ chỉ dùng cho mục đích phi thương mại và các ngoại lệ media phải được tôn trọng.

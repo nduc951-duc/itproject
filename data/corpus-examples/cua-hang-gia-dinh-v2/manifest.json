@@ -1,0 +1,36 @@
+{
+  "corpus_id": "cua-hang-gia-dinh-v2",
+  "status": "study_corpus_not_eval",
+  "language": "vi",
+  "modified_at": "2026-12-07",
+  "purpose": "Synthetic single-store purchase-policy corpus for the RAG study; all policy terms are fictional and need user review.",
+  "counts": {
+    "documents": 1,
+    "policy_sections": 10,
+    "questions": 40,
+    "answerable_draft": 32,
+    "unanswerable_draft": 8,
+    "dev": 24,
+    "test": 16,
+    "approved_questions": 0,
+    "gold_questions": 0
+  },
+  "documents": [
+    {
+      "document_id": "chinh-sach-mua-hang-v2",
+      "title": "Chính sách mua hàng của Cửa hàng Gia Định",
+      "path": "chinh-sach-mua-hang.md",
+      "document_kind": "project_authored_synthetic_policy",
+      "language": "vi",
+      "sha256": "6de2426c97512c9436e705a099bc3b09cd4eb60a65d3d52f2c6940b00e7ae90c",
+      "utf8_bytes": 5086,
+      "characters": 3797,
+      "corpus_sha256": "6de2426c97512c9436e705a099bc3b09cd4eb60a65d3d52f2c6940b00e7ae90c"
+    }
+  ],
+  "limitations": [
+    "One consolidated synthetic policy document, not a real retailer policy.",
+    "All 40 questions are drafts pending human review; not a benchmark.",
+    "Results cannot be generalized beyond this fictional policy corpus."
+  ]
+}

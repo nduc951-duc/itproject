@@ -1,0 +1,14 @@
+{
+  "milestone": "M22-fix-confirmation",
+  "review_mode": "read-only",
+  "head": "b2dfde7405add01fdf92478facd2522a72bed6f0",
+  "created_utc": "2026-11-17",
+  "files_sha256": {
+    "docs/RUI_RO.md": "8a9679af6cb0a2e0a425864c3e02cb7f1226cccea5c9422f2e01f3a21a17ae32",
+    "report/14-danh-gia-generation-faithfulness.md": "1429144baa75285e93b4788f4d157db8c24e0cc915fae70014904e64f8de3d03",
+    "docs/hoc-cung-du-an/15-danh-gia-generation-va-faithfulness.md": "0b1e8740b8899dac9dd0b370498ea5b8649e319ca1675c137e782e26e4b28806",
+    "TIEN_DO.md": "0360b0f26ce99ab92d2122be228902f13ab28b449e8c87a1af1a8fe25d275bc4",
+    "reference/reading-matrix.csv": "7118cc00b7ab07158be07cf7e7051fc6d45243badc98100896809d0dd7087382",
+    "docs/reviews/moc-22-review.md": "f4a9fbbdb0a2d428f4212fba66ae6a65a4e15d6a3db8a133d09940333aba488f"
+  }
+}

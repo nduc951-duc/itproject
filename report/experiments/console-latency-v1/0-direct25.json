@@ -1,0 +1,17 @@
+{
+  "query": "Tôi mua nhầm màu keo silicone thì được đổi trong bao lâu?",
+  "model": "qwen2.5:3b",
+  "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "mode": "direct25",
+  "chunk_ids": [
+    "chk_b1b10e3fa2ce9853",
+    "chk_1985abf0d7580df4",
+    "chk_4cc1450543e277ed",
+    "chk_4f10f6f1c63bdf4f",
+    "chk_ea11f47bdaee7c7f"
+  ],
+  "first_s": 20.285188399953768,
+  "total_s": 20.950573700014502,
+  "answer": "Đổi màu keo silicone hoặc khổ băng keo có thể được yêu cầu đổi trong 7 ngày kể từ khi nhận hàng. Điều kiện là tuýp keo phải còn nguyên niêm phong và cuộn băng keo phải còn nguyên bao và chưa sử dụng. Khách hàng chịu phí gửi lại hàng khi chọn nhầm.",
+  "citation_status": "no_citations"
+}

@@ -1,0 +1,10 @@
+{
+  "milestone": "M22-final-confirmation",
+  "review_mode": "read-only",
+  "head": "b2dfde7405add01fdf92478facd2522a72bed6f0",
+  "created_utc": "2026-11-17",
+  "files_sha256": {
+    "report/14-danh-gia-generation-faithfulness.md": "342427392a389e1aa6a6eba3840b06d6d1890ba4c48852f96006a5b1eb100969",
+    "docs/hoc-cung-du-an/15-danh-gia-generation-va-faithfulness.md": "435b81c3a151358b0e1eee39834cc0daeb9baf4ede5e79c9ee7ffc8919109812"
+  }
+}

@@ -15,3 +15,6 @@ rag-study = "rag_study.cli:main"
 
 [tool.setuptools.packages.find]
 include = ["rag_study*"]
+
+[project.optional-dependencies]
+e5-tokenizer = ["tokenizers==0.23.3"]

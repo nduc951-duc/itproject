@@ -1,0 +1,13 @@
+{
+  "milestone": "M23-final-confirmation",
+  "review_mode": "read-only",
+  "head": "b2dfde7405add01fdf92478facd2522a72bed6f0",
+  "created_utc": "2026-11-17",
+  "files_sha256": {
+    "docs/hoc-cung-du-an/16-pdf-ocr-bang-hinh-conversion.md": "cffd3d31c0d2df95a7565a6843e8119ecd60b6f7c83754d608d13dc7d52939d6",
+    "docs/reviews/moc-23-review.md": "7b11858038e25170ce8aeecd658b12800cd82dab4329cfa16c56146942d07ff4",
+    "docs/RUI_RO.md": "fd1b0bcdd5b1e84097ccf9e58565c50428b5698478297975dfb8660925c856c9",
+    "TIEN_DO.md": "10bf65720de1206991781926eb4e0c220976b764c924866b9c55276a27354a7c",
+    "report/15-pdf-ocr-bang-hinh.md": "7af5bfcc8ad04a43a82391967932ec5672963d407f57c120162720f5c9a1bfc0"
+  }
+}

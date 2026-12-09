@@ -1,0 +1,171 @@
+{
+  "corpus_id": "rag-vietnamese-v2",
+  "parent_corpus_id": "rag-vietnamese-v1",
+  "status": "study_corpus_not_eval",
+  "language": "vi",
+  "created_at": "2026-11-17",
+  "purpose": "Expanded Vietnamese-language RAG study corpus with source snapshots and clearly labeled project-authored research summaries; not a gold dataset or benchmark.",
+  "counts": {
+    "ingest_documents": 6,
+    "inherited_documents": 2,
+    "new_files": 4,
+    "link_only_sources": 3,
+    "gold_questions": 0,
+    "distinct_source_organizations": 4
+  },
+  "source_organizations": [
+    "nrl-ai / Nôm-VN",
+    "Microsoft",
+    "Can Tho University Journal of Innovation and Sustainable Development",
+    "Acadlore Publishing Services"
+  ],
+  "license_snapshots": [
+    {
+      "license": "MIT",
+      "path": "data/corpus/rag-vietnamese-v2/LICENSE-MIT-MICROSOFT.txt",
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "source_git_blob_sha1": "9e841e7a26e4eb057b24511e7b92d42b257a80e5"
+    },
+    {
+      "license": "Apache-2.0",
+      "path": "data/corpus/rag-vietnamese-v1/LICENSE-NOM-APACHE-2.0.txt",
+      "sha256": "efed6ee19f248f864f4dfdeef904b334ad61ddba7c1e1bec6a32c4e66cd679cf"
+    },
+    {
+      "license": "MIT",
+      "path": "data/corpus/rag-vietnamese-v2/LICENSE-MIT-LANGCHAIN4J.txt",
+      "sha256": "d9a1b1e30d633d5732ea18e3cba9538d293ebc53e1a9e4e96ab739e0c5c4f1cb",
+      "source_git_blob_sha1": "79656060de00aa4659ad2c276d5be8830664d544",
+      "source_repository": "https://github.com/microsoft/LangChain4j-for-Beginners",
+      "source_commit": "a97b14740f563bc0453a471a2578ec10cabd8904"
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "nom-document-extraction-pipeline",
+      "title": "Nôm v0.1 — pipeline trích xuất tài liệu",
+      "path": "data/corpus/rag-vietnamese-v1/01-document-extraction-pipeline.md",
+      "source_url": "https://github.com/nrl-ai/nom-vn/blob/2c99458ff55d7aa6b8c97398e2f0b1282efbcb73/docs/pipeline.md",
+      "source_repository": "https://github.com/nrl-ai/nom-vn",
+      "source_commit": "2c99458ff55d7aa6b8c97398e2f0b1282efbcb73",
+      "source_path": "docs/pipeline.md",
+      "source_git_blob_sha1": "1122eaf3e236e340fded67840fc5b4f8d6a059b4",
+      "license": "Apache-2.0",
+      "license_path": "data/corpus/rag-vietnamese-v1/LICENSE-NOM-APACHE-2.0.txt",
+      "transformation": "Inherited byte-for-byte from rag-vietnamese-v1; unchanged.",
+      "corpus_sha256": "9512378434f72c55e47ef207a2b8b6e45283ba833fd2a733fcdb82d556664684"
+    },
+    {
+      "document_id": "nom-retrieval-rag-recipes-excerpt",
+      "title": "Nôm — recipe retrieval và RAG (trích đoạn)",
+      "path": "data/corpus/rag-vietnamese-v1/02-rag-retrieval-recipes-excerpt.md",
+      "source_url": "https://github.com/nrl-ai/nom-vn/blob/2c99458ff55d7aa6b8c97398e2f0b1282efbcb73/docs/recipes.md",
+      "source_repository": "https://github.com/nrl-ai/nom-vn",
+      "source_commit": "2c99458ff55d7aa6b8c97398e2f0b1282efbcb73",
+      "source_path": "docs/recipes.md",
+      "source_lines_inclusive": [
+        535,
+        669
+      ],
+      "source_git_blob_sha1": "d1f5905cb3c7fb3c3c717fa3927f5c91188f67c2",
+      "license": "Apache-2.0",
+      "license_path": "data/corpus/rag-vietnamese-v1/LICENSE-NOM-APACHE-2.0.txt",
+      "transformation": "Inherited excerpt from rag-vietnamese-v1; unchanged.",
+      "corpus_sha256": "82dfd6431310539558cf476dab02ff1aeb2dd6ddcc28916e8d364e69844e181a"
+    },
+    {
+      "document_id": "microsoft-generative-ai-rag-lesson-vi",
+      "title": "Tạo sinh tăng cường truy xuất (RAG) và cơ sở dữ liệu vector",
+      "path": "data/corpus/rag-vietnamese-v2/03-microsoft-genai-rag-vi.md",
+      "source_url": "https://github.com/microsoft/generative-ai-for-beginners/blob/c9657f3fdb6e4f50a168b1d026eadf4cda2f0d07/translations/vi/15-rag-and-vector-databases/README.md",
+      "source_repository": "https://github.com/microsoft/generative-ai-for-beginners",
+      "source_commit": "c9657f3fdb6e4f50a168b1d026eadf4cda2f0d07",
+      "source_path": "translations/vi/15-rag-and-vector-databases/README.md",
+      "source_git_blob_sha1": "09e022d188d80132ed1cccfa9af36fcafa870554",
+      "license": "MIT",
+      "license_path": "data/corpus/rag-vietnamese-v2/LICENSE-MIT-MICROSOFT.txt",
+      "language": "vi",
+      "translation_status": "upstream machine-translation disclaimer present; human review pending",
+      "transformation": "Snapshot of the exact Markdown file at the pinned commit; linked image/video assets not copied.",
+      "corpus_sha256": "8656cc3e49476c9581f83468c92b42d0af7644252cfe2c50ac434c8a3f2961ec"
+    },
+    {
+      "document_id": "microsoft-langchain4j-rag-lesson-vi",
+      "title": "Module 03: RAG (Tăng cường truy xuất)",
+      "path": "data/corpus/rag-vietnamese-v2/04-microsoft-langchain4j-rag-vi.md",
+      "source_url": "https://github.com/microsoft/LangChain4j-for-Beginners/blob/a97b14740f563bc0453a471a2578ec10cabd8904/translations/vi/03-rag/README.md",
+      "source_repository": "https://github.com/microsoft/LangChain4j-for-Beginners",
+      "source_commit": "a97b14740f563bc0453a471a2578ec10cabd8904",
+      "source_path": "translations/vi/03-rag/README.md",
+      "source_git_blob_sha1": "ad36005ae5f7b01fb49c4de82d800de7e57d7121",
+      "license": "MIT",
+      "license_path": "data/corpus/rag-vietnamese-v2/LICENSE-MIT-LANGCHAIN4J.txt",
+      "language": "vi",
+      "transformation": "Snapshot of exact Markdown file at pinned commit; linked assets and application code are not copied.",
+      "corpus_sha256": "c43948eedc364514aee13969ee52a87bf16854d02797eb97178f05d7d64ac0ce",
+      "translation_status": "upstream Co-op Translator AI-translation disclaimer present; human technical review pending"
+    },
+    {
+      "document_id": "ctu-vichat-sacr-project-summary",
+      "title": "Tóm lược nghiên cứu SACR và ViCH-QA",
+      "path": "data/corpus/rag-vietnamese-v2/05-tom-luoc-vichat-sacr.md",
+      "source_url": "https://ctujs.ctu.edu.vn/index.php/ctujs/article/view/3152",
+      "source_doi": "10.22144/ctujoisd.2026.056",
+      "source_revision": "version of record identified by DOI; page published 2026-11-09",
+      "source_sections": "article metadata and abstract only",
+      "license": "CC BY-NC 4.0 (article page)",
+      "language": "vi",
+      "document_kind": "AI-assisted project-authored summary; human review pending",
+      "transformation": "New Vietnamese summary; not a translation or full-text copy. Underlying benchmark dataset not included.",
+      "corpus_sha256": "319caa5303f7769154a159d7857fcbc2b449d2e9c0e098a9533c3c6bafc7e24e"
+    },
+    {
+      "document_id": "jorit-offline-rag-project-summary",
+      "title": "Tóm lược nghiên cứu RAG ngoại tuyến cho an toàn thực phẩm",
+      "path": "data/corpus/rag-vietnamese-v2/06-tom-luoc-rag-ngoai-tuyen-an-toan-thuc-pham.md",
+      "source_url": "https://library.acadlore.com/JORIT/2026/5/1/JORIT_05.01_08.pdf",
+      "source_doi": "10.56578/jorit050108",
+      "source_revision": "version of record identified by DOI; 2026 volume 5 issue 1",
+      "source_sections": "first page and abstract only",
+      "license": "CC BY 4.0 (article states reuse permitted with attribution)",
+      "language": "vi",
+      "document_kind": "AI-assisted project-authored summary; human review pending",
+      "transformation": "New Vietnamese summary; not a translation or full-text copy.",
+      "corpus_sha256": "fc05ce7e6382a34456ca50d4f05eeecddb4726621c1f99365e82dc806dacf675"
+    }
+  ],
+  "link_only_sources": [
+    {
+      "source_id": "hou-rag-technical-chatbot-2026",
+      "title": "Xây dựng hệ thống chatbot hỏi đáp trên tài liệu kỹ thuật sử dụng RAG",
+      "doi": "10.59266/houjs.2026.1173",
+      "url": "https://jshou.edu.vn/houjs/article/view/1173",
+      "license_status": "No explicit open redistribution license located on checked pages as of 2026-11-17.",
+      "ingested": false,
+      "reason": "Do not copy the PDF/full text until redistribution terms are clear."
+    },
+    {
+      "source_id": "vihermes-dataset",
+      "title": "ViHERMES: Vietnamese Healthcare Regulations Multihop Reasoning Dataset",
+      "url": "https://huggingface.co/datasets/ura-hcmut/ViHERMES",
+      "license_status": "CC BY-NC-SA 4.0; gated access requiring sign-in and request form; citation/access conditions apply.",
+      "ingested": false,
+      "reason": "No access request or dataset download; keep only metadata/link. Dataset source texts and annotations need separate provenance/rights audit."
+    },
+    {
+      "source_id": "vich-qa-dataset",
+      "title": "ViCH-QA benchmark mentioned by Tran et al. 2026",
+      "url": "https://ctujs.ctu.edu.vn/index.php/ctujs/article/view/3152",
+      "license_status": "Article license is stated, but a separate dataset license/access procedure was not verified.",
+      "ingested": false,
+      "reason": "Do not ingest benchmark until dataset-specific terms are checked."
+    }
+  ],
+  "limitations": [
+    "Six study documents are not a representative corpus: two Nôm-VN docs, two Microsoft lessons, and two AI-assisted project summaries based only on abstracts/metadata.",
+    "The two Microsoft lessons are translation material; both include an explicit Co-op Translator AI-translation disclaimer. Human Vietnamese technical review is pending.",
+    "The summaries are project-authored drafts and require human review; source articles' reported results are not reproduced.",
+    "No gold questions, evidence annotations, splits, retrieval runs, OCR, conversion-quality tests, or benchmark results.",
+    "No PDF/media assets were copied; external third-party media referenced by source Markdown were not audited."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "hello": "Tài liệu: chinh-sach-mua-hang.md\r\nModel trả lời: qwen3-vl:8b-instruct\r\nNhập câu hỏi. /nguon S1 xem đoạn nguồn. /thoat kết thúc.\r\n\r\nBạn hỏi: ",
+  "rows": [
+    {
+      "question": "Tài liệu nói về sản phẩm nào?",
+      "first_seconds": 51.342,
+      "complete_seconds": 52.452,
+      "display": "Tài liệu nói về sản phẩm **bóng đèn**, **đèn âm trần**, **ổ điện**, **keo silicone**, và **băng keo** [S3].\r\n[S3] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định\r\n\r\nBạn hỏi: "
+    },
+    {
+      "question": "Tôi mua nhầm màu keo silicone thì được đổi trong bao lâu?",
+      "first_seconds": 2.592,
+      "complete_seconds": 3.824,
+      "display": "Nếu bạn mua nhầm màu keo silicone, bạn có thể đổi trong vòng 7 ngày kể từ khi nhận hàng, provided tuýp keo còn nguyên niêm phong [S1].\r\n[S1] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi keo silicone và băng keo khi chọn nhầm\r\n\r\nBạn hỏi: "
+    },
+    {
+      "question": "Tuýp keo silicone đã mở, hôm qua mới nhận, tôi có được đổi không?",
+      "first_seconds": 0.543,
+      "complete_seconds": 2.296,
+      "display": "Không được đổi tuýp keo silicone đã mở, vì theo chính sách, chỉ đổi khi khách chọn nhầm màu hoặc khổ, và tuýp keo phải còn nguyên niêm phong [S2]. Vì tuýp keo đã mở, không đáp ứng điều kiện đổi.\r\n[S2] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi keo silicone và băng keo khi chọn nhầm\r\n\r\nBạn hỏi: "
+    },
+    {
+      "question": "Ổ điện bảo hành mấy năm?",
+      "first_seconds": 0.454,
+      "complete_seconds": 1.319,
+      "display": "Tài liệu không nêu rõ thời gian bảo hành của ổ điện [S1]. Không đủ bằng chứng trong tài liệu để trả lời.\r\n[S1] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định\r\n\r\nBạn hỏi: "
+    },
+    {
+      "question": "tôi nên hỏi gì",
+      "first_seconds": 0.486,
+      "complete_seconds": 6.358,
+      "display": "Bạn nên hỏi về cách đổi mẫu trước khi giao, hoặc về quy trình xử lý hàng hư hỏng khi nhận, tùy theo nhu cầu cụ thể của bạn [S1], [S2]. Nếu bạn lo ngại về việc sản phẩm bị vỡ trong quá trình giao, hãy ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm để cửa hàng xác nhận và bù phí giao cho số lượng đã xác nhận [S3]. Nếu bạn muốn đổi mẫu ổ điện hoặc màu ánh sáng bóng đèn, hãy yêu cầu trong trạng thái “Chờ soạn hàng” — sau đó, cửa hàng sẽ giao theo mẫu bạn đã đặt [S4]. Nếu chọn nhầm màu keo silicone hoặc khổ băng keo, bạn có thể đổi trong 7 ngày, nhưng phải đảm bảo tuýp keo nguyên niêm phong và cuộn băng keo chưa sử dụng, đồng thời chịu phí gửi lại hàng [S5].\r\n[S1] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi mẫu trước khi giao\r\n[S2] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Hàng hư hỏng khi nhận\r\n[S3] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Hàng hư hỏng khi nhận\r\n[S4] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi mẫu trước khi giao\r\n[S5] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi keo silicone và băng keo khi chọn nhầm\r\n\r\nBạn hỏi: "
+    }
+  ]
+}

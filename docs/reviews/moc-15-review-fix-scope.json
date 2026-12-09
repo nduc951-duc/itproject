@@ -1,0 +1,54 @@
+{
+  "milestone": "M15 round 2",
+  "head": "41befe172e618d9aa1be68d8d530905a05e07c96",
+  "scope_sha256": "2a140aebe62230fbab80fa879043716d4fb70c98739737bb305935a1174f08a3",
+  "scope_digest_rule": "Compute SHA-256 from input_files entries in their listed order; each UTF-8 line is path<TAB>lowercase-file-sha256<LF>, including one final LF.",
+  "handoff_path": "docs/reviews/moc-15-review-fix-handoff.md",
+  "handoff_sha256": "b0a3fc0851d2ecf45e4407bf089965bd7395b4f62802d3a2d69312c1354a70b9",
+  "input_files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "523aa1792ece390bf92adca124ec6b46179a4ffb68e5975f62f6503cd46863f6"
+    },
+    {
+      "path": "rag_study/chunking.py",
+      "sha256": "d2b36d52bc5bff575ae4f3d0ad112d19d208480be9beeab390bbaae3558304e5"
+    },
+    {
+      "path": "docs/hoc-cung-du-an/09-walkthrough-chunking.md",
+      "sha256": "6e4e876348d3d01ff30732c4168bcffea0b055f64bcea8501d1a86763d3fa5a9"
+    },
+    {
+      "path": "report/07-walkthrough-chunking-vi.md",
+      "sha256": "027d27c6d079835d4df45a476d99f0c77f6d259e924059b35db17b0ed96e3d67"
+    },
+    {
+      "path": "TIEN_DO.md",
+      "sha256": "c20c17af44f98a063b4095c4a8c8c825c7474807b43e5826dd04528fefb7a10b"
+    },
+    {
+      "path": "docs/RUI_RO.md",
+      "sha256": "b294c0a5e7a51625008a9924f798925efbc0683a243add3f082b91f3bf8fb510"
+    },
+    {
+      "path": "docs/TIEU_CHI_NGHIEM_THU.md",
+      "sha256": "f14b04a7206783368f8350bd3fb497dd1af525ae4014b6c6e92274b1c7dc6bb9"
+    },
+    {
+      "path": "docs/hoc-cung-du-an/08-chunking.md",
+      "sha256": "209a4d4c8e9a4eaf265a2981bb6830136f61822d21af6ebd577de55d65c6df0f"
+    },
+    {
+      "path": "report/06-so-sanh-chunking-va-thiet-ke-danh-gia.md",
+      "sha256": "8a1bd88eb1f44dc9c654a88d2fd228aa048075a0725d2ecd59881d617b3a54b2"
+    },
+    {
+      "path": "docs/reviews/moc-14-review-round-2.md",
+      "sha256": "53ac27468628d76ee0461a198ba3d40451d2279344658fb371de49207f8b651b"
+    },
+    {
+      "path": "docs/reviews/moc-15-review-round-1.md",
+      "sha256": "08f77cb85a88cf704d804805c1e1c02945b3165e6e065b143cf8938ce1df1b07"
+    }
+  ]
+}

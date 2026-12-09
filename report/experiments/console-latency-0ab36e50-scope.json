@@ -1,0 +1,11 @@
+{
+  "head": "b2dfde7405add01fdf92478facd2522a72bed6f0",
+  "files": {
+    "report/experiments/console-latency-0ab36e50.json": "2d2aa74e0d230382f90dd15611dd0b50469c31cf4e48f81caefa22fab2462bdb",
+    "TIEN_DO.md": "3dd9efef867b0635cec57871a8bb43f234e3ac830ef4fcc02d1bb8ce97cfff06",
+    "docs/RUI_RO.md": "6b45345573a11e3234f64459b98331df4774f7f0722aaa0a5836272723e0bcd1",
+    "docs/TIEU_CHI_NGHIEM_THU.md": "6ee08bcbdd6e2eafacf5dab29880bc1b8dc7909b53f7dc4059e88b7659f176dd",
+    "scripts/hoi_dap.py": "998bb7223afbd8fa836045cfa4c3d81d96c5a92f40d2ed4c67bd859f2fac92a4",
+    "rag_study/rag_answer.py": "313b2414234d3fd9f39add2304d865e662fb90514b9917d0deecd4f95945a663"
+  }
+}

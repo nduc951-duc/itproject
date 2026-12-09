@@ -1,0 +1,12 @@
+{
+  "milestone": "M24-final-confirmation",
+  "review_mode": "read-only",
+  "head": "b2dfde7405add01fdf92478facd2522a72bed6f0",
+  "created_utc": "2026-11-17",
+  "files_sha256": {
+    "TIEN_DO.md": "4b65726e4ac76dfd6a6bdc2e1acf4d330443acfdd0cf3459f9e2ce104dd6a4ba",
+    "docs/TIEU_CHI_NGHIEM_THU.md": "6ee08bcbdd6e2eafacf5dab29880bc1b8dc7909b53f7dc4059e88b7659f176dd",
+    "docs/reviews/moc-24-review.md": "beac9b83e02f60801857e94f332fdf355c536d27da1328054e0d1add47d5ea39",
+    "docs/RUI_RO.md": "7b02cb4547b0a4dcbb33acbbbba18d7510c9d442f8852eb3477d5916cbd65a51"
+  }
+}

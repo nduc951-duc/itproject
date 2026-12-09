@@ -1,0 +1,76 @@
+{
+  "frozen_at": "2026-11-17T05:14:35Z",
+  "head": "41befe172e618d9aa1be68d8d530905a05e07c96",
+  "scope": "Read-only confirmation of reviewer round-1 fixes; unrelated worktree changes excluded.",
+  "files": [
+    {
+      "path": "docs/hoc-cung-du-an/11-source-map-schema.md",
+      "sha256": "6e200c34a351ec039e924565286cfe7b55ef986f73e7529269ffb9c2ef646a9e"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-17-chunk-bm25-source-map.md",
+      "sha256": "1e0c47c2d12ca91b84f4cfb280f111f2fc76691b5eec100f9738059ca2c8651d"
+    },
+    {
+      "path": "report/09-source-map-schema.md",
+      "sha256": "435fb365c825dc82fca1ed90473aa298b3bb193740656a214c1999af16383152"
+    },
+    {
+      "path": "TIEN_DO.md",
+      "sha256": "2505b2346be1ecdf9f4dee4454228c1ab4ba6dac2ca36dfb6159e4a3122a06e6"
+    },
+    {
+      "path": "docs/RUI_RO.md",
+      "sha256": "528287edcce38195ab9c0b9a38403974399ef73afd76b67f5a522f857a1c256e"
+    },
+    {
+      "path": "docs/TIEU_CHI_NGHIEM_THU.md",
+      "sha256": "f14b04a7206783368f8350bd3fb497dd1af525ae4014b6c6e92274b1c7dc6bb9"
+    },
+    {
+      "path": "docs/data-contract.md",
+      "sha256": "5dbc69c439d9c879d5c27ee1617969694c34279400b5586c9b8d70e19e8c9e4a"
+    },
+    {
+      "path": "docs/reviews/moc-17-review-round-1.md",
+      "sha256": "8bbf11d8111400d1584baba6fa9a6072f577a6b543cb830217e8f620e6d8213f"
+    },
+    {
+      "path": "docs/reviews/moc-17-review-scope.json",
+      "sha256": "c054ba03b6cc0b66c75451493e2726b70bf7b5525635e1ae1f5b6c0a0c00fd1d"
+    },
+    {
+      "path": "rag_study/models.py",
+      "sha256": "9122438fa4eec10ba4b132ae2891a0aaf6107424a424b256aed95cf08b751b66"
+    },
+    {
+      "path": "rag_study/ingest.py",
+      "sha256": "20f59fe689870f3c0ac85db6b02b4cb7dbb9b3c12d47fb7ae35f36c06bb8fabe"
+    },
+    {
+      "path": "rag_study/chunking.py",
+      "sha256": "d2b36d52bc5bff575ae4f3d0ad112d19d208480be9beeab390bbaae3558304e5"
+    },
+    {
+      "path": "rag_study/retrieval.py",
+      "sha256": "147c2fee8a969660cc6b82f8bbc4bc221da329c8d5e47e8c123dea1cf332545d"
+    },
+    {
+      "path": "rag_study/retrieval_metrics.py",
+      "sha256": "9569d44d70237f0d6ca18943dc0c8f4c76bda7374c4634a95a6aee7a9c4a5b0d"
+    },
+    {
+      "path": "rag_study/retrieval_experiments.py",
+      "sha256": "1fbd21fc9fc5b40d0d6e52515d9e090e8d7b2bb25f7629c49e32f0d986c80952"
+    },
+    {
+      "path": "rag_study/cli.py",
+      "sha256": "a6def3bddc0336b27dbb4f002e1ca9f4709eed7e5d92ca1c8b6e1fb34f6f8245"
+    },
+    {
+      "path": "docs/reviews/moc-17-confirmation-handoff.md",
+      "sha256": "2b7d7a81447622228e7815ceec39e16a6f022012555a6cf2ec8a998ce7544721"
+    }
+  ],
+  "milestone": "M17 confirmation review"
+}

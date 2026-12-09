@@ -1,0 +1,75 @@
+{
+  "corpus_id": "rag-vietnamese-v1",
+  "status": "seed_not_eval",
+  "language": "vi",
+  "created_at": "2026-11-17",
+  "purpose": "Vietnamese source material for study and initial ingestion/retrieval experiments; not a gold dataset or benchmark.",
+  "counts": {
+    "ingest_documents": 2,
+    "link_only_sources": 1,
+    "gold_questions": 0
+  },
+  "license_snapshot": {
+    "license": "Apache-2.0",
+    "path": "data/corpus/rag-vietnamese-v1/LICENSE-NOM-APACHE-2.0.txt",
+    "sha256": "efed6ee19f248f864f4dfdeef904b334ad61ddba7c1e1bec6a32c4e66cd679cf"
+  },
+  "documents": [
+    {
+      "document_id": "nom-document-extraction-pipeline",
+      "title": "Nôm v0.1 — pipeline trích xuất tài liệu",
+      "path": "data/corpus/rag-vietnamese-v1/01-document-extraction-pipeline.md",
+      "source_url": "https://github.com/nrl-ai/nom-vn/blob/2c99458ff55d7aa6b8c97398e2f0b1282efbcb73/docs/pipeline.md",
+      "source_repository": "https://github.com/nrl-ai/nom-vn",
+      "source_commit": "2c99458ff55d7aa6b8c97398e2f0b1282efbcb73",
+      "source_path": "docs/pipeline.md",
+      "source_git_blob_sha1": "1122eaf3e236e340fded67840fc5b4f8d6a059b4",
+      "license": "Apache-2.0",
+      "license_path": "data/corpus/rag-vietnamese-v1/LICENSE-NOM-APACHE-2.0.txt",
+      "transformation": "Byte-for-byte source Markdown snapshot; no content edits.",
+      "corpus_sha256": "9512378434f72c55e47ef207a2b8b6e45283ba833fd2a733fcdb82d556664684"
+    },
+    {
+      "document_id": "nom-retrieval-rag-recipes-excerpt",
+      "title": "Nôm — recipe retrieval và RAG (trích đoạn)",
+      "path": "data/corpus/rag-vietnamese-v1/02-rag-retrieval-recipes-excerpt.md",
+      "source_url": "https://github.com/nrl-ai/nom-vn/blob/2c99458ff55d7aa6b8c97398e2f0b1282efbcb73/docs/recipes.md",
+      "source_repository": "https://github.com/nrl-ai/nom-vn",
+      "source_commit": "2c99458ff55d7aa6b8c97398e2f0b1282efbcb73",
+      "source_path": "docs/recipes.md",
+      "source_lines_inclusive": [
+        535,
+        669
+      ],
+      "source_git_blob_sha1": "d1f5905cb3c7fb3c3c717fa3927f5c91188f67c2",
+      "license": "Apache-2.0",
+      "license_path": "data/corpus/rag-vietnamese-v1/LICENSE-NOM-APACHE-2.0.txt",
+      "transformation": "Verbatim excerpt of the specified source lines; not the full upstream document.",
+      "corpus_sha256": "82dfd6431310539558cf476dab02ff1aeb2dd6ddcc28916e8d364e69844e181a",
+      "source_excerpt_sha256": "82dfd6431310539558cf476dab02ff1aeb2dd6ddcc28916e8d364e69844e181a"
+    }
+  ],
+  "link_only_sources": [
+    {
+      "source_id": "hou-rag-technical-chatbot-2026",
+      "title": "Xây dựng hệ thống chatbot hỏi đáp trên tài liệu kỹ thuật sử dụng Retrieval-Augmented Generation",
+      "authors": [
+        "Đặng Khánh Hòa",
+        "Phạm Minh Việt",
+        "Phạm Thị Thu Trang",
+        "Nguyễn Thanh Nghị"
+      ],
+      "doi": "10.59266/houjs.2026.1173",
+      "url": "https://jshou.edu.vn/houjs/article/view/1173",
+      "license_status": "No explicit open redistribution license located on article and author-submission pages checked 2026-11-17.",
+      "ingested": false,
+      "reason": "Keep link/metadata only; do not redistribute the article PDF or full text."
+    }
+  ],
+  "limitations": [
+    "Two ingested documents come from one upstream project and are not representative of Vietnamese RAG literature.",
+    "No human-reviewed questions, answers, evidence labels, or benchmark results.",
+    "Upstream benchmark statements are source claims and have not been independently reproduced.",
+    "No PDF, scan, table/image OCR benchmark, or offline copy of the link-only article."
+  ]
+}

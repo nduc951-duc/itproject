@@ -1,0 +1,14 @@
+{
+  "milestone": "M24-fix-confirmation",
+  "review_mode": "read-only",
+  "head": "b2dfde7405add01fdf92478facd2522a72bed6f0",
+  "created_utc": "2026-11-17",
+  "files_sha256": {
+    "docs/hoc-cung-du-an/17-end-to-end-rag-blueprint.md": "3828a3a437d619e230fe20793db26ea2ec1b11f3f0adf50df320c55e8fef5259",
+    "report/16-end-to-end-rag-blueprint.md": "5ffabd69fdd7f57e3523d2d94efcff35346e9dcbd67359f4b4b1f3461702ed1f",
+    "docs/TIEU_CHI_NGHIEM_THU.md": "6ee08bcbdd6e2eafacf5dab29880bc1b8dc7909b53f7dc4059e88b7659f176dd",
+    "TIEN_DO.md": "63dbeb6e6f061b71a7a21cc4e113e430b4b89a8d252e13a41f6b9b49a43d0faa",
+    "docs/reviews/moc-24-review.md": "5257ff14e5f6a2b36a4af232e5a9ae70c6fc63d52256f0fd8d4072b033a1bfe7",
+    "docs/RUI_RO.md": "35a151b3f08b0d8bacc93f80567e6766a4eb578420e958e11b88a25b1e2005c0"
+  }
+}

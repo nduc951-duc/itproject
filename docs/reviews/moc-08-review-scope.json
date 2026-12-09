@@ -1,0 +1,93 @@
+{
+  "scope": "moc-08-rag-and-dpr-foundation",
+  "created_at": "2026-11-15",
+  "git_head": "41befe172e618d9aa1be68d8d530905a05e07c96",
+  "git_status": [
+    " M AGENTS.md",
+    " M TIEN_DO.md",
+    " M docs/TIEU_CHI_NGHIEM_THU.md",
+    " M reference/reading-matrix.csv",
+    "?? .codex/",
+    "?? docs/hoc-cung-du-an/06-nen-tang-rag-goc-va-dpr.md",
+    "?? docs/quy-trinh-dev-reviewer.md",
+    "?? docs/reviews/"
+  ],
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "523aa1792ece390bf92adca124ec6b46179a4ffb68e5975f62f6503cd46863f6"
+    },
+    {
+      "path": "TIEN_DO.md",
+      "sha256": "41115e19457fac93ee472c8943a43141c8268e291c7ec095fe59dc42ff9284e2"
+    },
+    {
+      "path": "docs/RUI_RO.md",
+      "sha256": "374c5ff827cc958f7c974959b3e6bd3012be1f17c1671f05b41be23df3ec6c07"
+    },
+    {
+      "path": "docs/TIEU_CHI_NGHIEM_THU.md",
+      "sha256": "7f3a453ee207807dc5812818e46019b12386e1ebd90105252ad850b1cded9828"
+    },
+    {
+      "path": "docs/study-method.md",
+      "sha256": "75f2890f2e6c340e37b116c18da67136ac22feeb5d6ad9a019d1b220156f3ba1"
+    },
+    {
+      "path": "docs/hoc-cung-du-an/01-document-block-chunk.md",
+      "sha256": "76de118fd27ac5ca0ffc90a5f568a3c82d9ff58c2bb0cf1549cee0f8dfac1cde"
+    },
+    {
+      "path": "docs/hoc-cung-du-an/02-parser-overlap-va-bang-chung.md",
+      "sha256": "1ff7de1a36a4e6197985e091ebbf046a8f79af668b88079818a7f46d8a171298"
+    },
+    {
+      "path": "docs/hoc-cung-du-an/03-pilot-va-neo-bang-chung.md",
+      "sha256": "5d247f8f1a6db8016acdfc728dab14c0d932bc122d2ca4822b4136570b168be8"
+    },
+    {
+      "path": "docs/hoc-cung-du-an/04-bm25-va-cach-do-retrieval.md",
+      "sha256": "584415ca14740dbc4f9dee5aa8fba90d6c23127946ec35636a5f0ac99809aaf6"
+    },
+    {
+      "path": "docs/hoc-cung-du-an/05-phien-ban-run-va-cong-nghiem-thu.md",
+      "sha256": "3ffafe5ff80e5e907d077fc7a4fcdf6438630164af10c18ba05249350c697438"
+    },
+    {
+      "path": "docs/hoc-cung-du-an/06-nen-tang-rag-goc-va-dpr.md",
+      "sha256": "baf316905e521e07b7142119e342189715f90a689a1f1d3a82b09492fc0b569e"
+    },
+    {
+      "path": "reference/reading-matrix.csv",
+      "sha256": "baa6f476a97dec8df0980b0e927d702932b495c79536b452645b8c1b00b69851"
+    },
+    {
+      "path": "docs/reviews/moc-08-handoff.md",
+      "sha256": "cffb090d59ce4600707429311f62fa4d352c5434328a87e39f72b8bc0cba601a"
+    },
+    {
+      "path": "rag_study/models.py",
+      "sha256": "9122438fa4eec10ba4b132ae2891a0aaf6107424a424b256aed95cf08b751b66"
+    },
+    {
+      "path": "rag_study/ingest.py",
+      "sha256": "20f59fe689870f3c0ac85db6b02b4cb7dbb9b3c12d47fb7ae35f36c06bb8fabe"
+    },
+    {
+      "path": "rag_study/chunking.py",
+      "sha256": "d2b36d52bc5bff575ae4f3d0ad112d19d208480be9beeab390bbaae3558304e5"
+    },
+    {
+      "path": "rag_study/retrieval.py",
+      "sha256": "147c2fee8a969660cc6b82f8bbc4bc221da329c8d5e47e8c123dea1cf332545d"
+    },
+    {
+      "path": "rag_study/retrieval_metrics.py",
+      "sha256": "9569d44d70237f0d6ca18943dc0c8f4c76bda7374c4634a95a6aee7a9c4a5b0d"
+    },
+    {
+      "path": "rag_study/retrieval_experiments.py",
+      "sha256": "1fbd21fc9fc5b40d0d6e52515d9e090e8d7b2bb25f7629c49e32f0d986c80952"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Read-only final status confirmation only. Verify both TIEN_DO M20 occurrences distinguish original NEEDS FIX from subsequent fix-confirmation PASS and no benchmark/backend/AC acceptance is claimed; risk summary is consistent. Verify scoped hashes and HEAD before/after. No edits, tests, benchmarks, models, API or labels.

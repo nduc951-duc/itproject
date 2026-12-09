@@ -1,0 +1,3 @@
+# M23 reviewer handoff
+
+Read-only review of scoped files. Check Document/Revision/Block/Chunk/Asset definitions and provenance; born-digital/scan/mixed OCR routing; table/image handling; published numerical results/limitations; OCR vs downstream metrics and sample protocol; AC/RV/progress honesty. Verify all hashes and HEAD before/after. No edits, tests, parser/OCR run, model/API/download, or label inspection/approval.

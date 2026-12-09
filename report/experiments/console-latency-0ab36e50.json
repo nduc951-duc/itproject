@@ -1,0 +1,107 @@
+{
+  "head": "b2dfde7405add01fdf92478facd2522a72bed6f0",
+  "sha256": {
+    "rag_study\\chunking.py": "1089e78339b3b771c984d52d51991a2da73be25bdf45c870e6db4dfda5f9ab31",
+    "rag_study\\chunk_passages.py": "d8f3cc3b84382eaeb8c4a746e4af13f6bbc83ed84c92639d4ef6c3c83f4aa3bb",
+    "rag_study\\cli.py": "af7d7c8f48a549ea704ca6320b8f8bdd322b7ad7c900cb59c2709c23599947a7",
+    "rag_study\\e5_chunking.py": "2dece205f76f4599fe976ca066b8a181178fcd710047d7da1617ee444b469a30",
+    "rag_study\\e5_structural_report.py": "e6fc8709711e16dcff339733e353d6d339978ae96ae4658a3b81ae50dcd1d08e",
+    "rag_study\\e5_tokenizer.py": "9e3849e1692c6b2a558e21aae36de4fca22d46910b0bd0a5ce824f0adad13d03",
+    "rag_study\\evaluation.py": "6bcbc2071a868d1a4bfdb92eab1616430cb0839064c9ef42cdb6c901a2682e31",
+    "rag_study\\ingest.py": "5b5a3f9740ae6ce78878bd2c1c50a1844fd0addd6ee6393ef6125b321f1eaded",
+    "rag_study\\models.py": "c666b0feac4a3464de8f73e04356681bce94de2252c1fbc070c895212e096341",
+    "rag_study\\ollama_client.py": "c79d3778e5c38bd85165a1cff1f8472616614599fbde0ef42ca1e33a7cd6cfb9",
+    "rag_study\\pilot_artifacts.py": "092685675ca4f72fbf7eaf4adeaea57818d43bccd8fc2eab2b6106247bfaad4d",
+    "rag_study\\provenance.py": "b4971959e219b106de4ae8fab0366ef56ea40e2ea8ae44909e535957744a7438",
+    "rag_study\\rag_answer.py": "313b2414234d3fd9f39add2304d865e662fb90514b9917d0deecd4f95945a663",
+    "rag_study\\rag_index.py": "41b9dcfd4c3e762ce49593b70111078a084c1b11a4c0ab6dd245ac3d8c402909",
+    "rag_study\\rag_retrieval.py": "e28191f59c1354dc006e49f3e999c7817d6bcad18e52ef6337218812ff51c15c",
+    "rag_study\\retrieval.py": "41083e794236ce2e21b492ee1571865f04ae8cb53f94743f8563a5ee642bab88",
+    "rag_study\\retrieval_experiments.py": "ae183f16f5e6d5122940cd29e6c717edcd84fa9a12e5084180b083f094f35e9e",
+    "rag_study\\retrieval_metrics.py": "9e3a3516035d4087c7430fc5dc2628f971b9869ed246fbea475d525a13b3e2f8",
+    "rag_study\\source_evidence.py": "78d2fc59df67fdc839cd34fbeaa3ef45530242dcbb525ea0f406973152b61d18",
+    "rag_study\\source_mapping.py": "fc5fab79ed7dcda8c384d569a5360146f80aea61a30582b2ce442e4f4d585ffd",
+    "rag_study\\vector_store.py": "14adb850174acfc6d0465a878f2fea1ab15521c41a328f11b40f388cac62df44",
+    "rag_study\\__init__.py": "42ed01923d2d68b92fd682439d394d373e10dd876c1b0fba7749e27e60990053",
+    "rag_study\\__main__.py": "765525a5b0d1101bd9dc465b1ad44d9692c9af2334453183df350fada4f99b73",
+    "scripts\\hoi_dap.py": "998bb7223afbd8fa836045cfa4c3d81d96c5a92f40d2ed4c67bd859f2fac92a4",
+    "data\\corpus-examples\\cua-hang-gia-dinh-v2\\manifest.json": "0895964f4981a973f10cda83e0d3f22d8a610ff418ddabd1926a5acbcf251094",
+    "data\\corpus-examples\\cua-hang-gia-dinh-v2\\chinh-sach-mua-hang.md": "6a44c888970ca47e00acd2421fb25c6df7a9296a15529b224c6246615fa3ca25"
+  },
+  "models": {
+    "qwen3-vl:8b-instruct": "0533d74300e4f9bc367d675d4e64ffd073d50ff16a2b4096cc2e8a1cf8c96319",
+    "qwen2.5:3b": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "bge-m3:latest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+  },
+  "ollama": "0.40.19",
+  "question": "tôi nên hỏi gì",
+  "rows": [
+    {
+      "model": "qwen3-vl:8b-instruct",
+      "iteration": 1,
+      "first": 24.54485539998859,
+      "total": 31.8337180998642,
+      "answer": "Bạn nên hỏi về chính sách đổi mẫu trước khi giao, hoặc về cách xử lý hàng hư hỏng khi nhận, tùy theo nhu cầu cụ thể của bạn [S1], [S2]. Nếu bạn lo ngại về sản phẩm bị vỡ trong quá trình giao, hãy ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm để cửa hàng xác nhận và bù phí giao cho số lượng đã xác nhận [S3]. Nếu bạn muốn đổi mẫu ổ điện hoặc màu ánh sáng bóng đèn, hãy yêu cầu trong trạng thái “Chờ soạn hàng” — sau đó, cửa hàng sẽ giao theo mẫu bạn đã đặt [S4]. Nếu bạn chọn nhầm màu keo silicone hoặc khổ băng keo, bạn có thể đổi trong 7 ngày, nhưng phải đảm bảo tuýp keo nguyên niêm phong và cuộn băng keo chưa sử dụng, đồng thời chịu phí gửi lại hàng [S5].",
+      "citations": {
+        "status": "valid",
+        "valid": true,
+        "cited_source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "invalid_markers": []
+      }
+    },
+    {
+      "model": "qwen3-vl:8b-instruct",
+      "iteration": 2,
+      "first": 3.1718560999725014,
+      "total": 9.828257499961182,
+      "answer": "Bạn nên hỏi về cách đổi mẫu trước khi giao, hoặc về quy trình xử lý hàng hư hỏng khi nhận, tùy theo nhu cầu cụ thể của bạn [S1], [S2]. Nếu bạn lo ngại về việc sản phẩm bị vỡ trong quá trình giao, hãy ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm để cửa hàng xác nhận và bù phí giao cho số lượng đã xác nhận [S3]. Nếu bạn muốn đổi mẫu ổ điện hoặc màu ánh sáng bóng đèn, hãy yêu cầu trong trạng thái “Chờ soạn hàng” — sau đó, cửa hàng sẽ giao theo mẫu bạn đã đặt [S4]. Nếu bạn chọn nhầm màu keo silicone hoặc khổ băng keo, bạn có thể đổi trong 7 ngày, nhưng phải đảm bảo tuýp keo nguyên niêm phong và cuộn băng keo chưa sử dụng, đồng thời chịu phí gửi lại hàng [S5].",
+      "citations": {
+        "status": "valid",
+        "valid": true,
+        "cited_source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "invalid_markers": []
+      }
+    },
+    {
+      "model": "qwen2.5:3b",
+      "iteration": 1,
+      "first": 7.918135200161487,
+      "total": 9.271945400163531,
+      "answer": "Bạn nên hỏi về chính sách đổi mẫu trước khi giao hoặc chính sách hàng hư hỏng khi nhận. Ví dụ:\n\n- Nếu bạn mua một bóng đèn và nó bị vỡ khi giao hàng, bạn cần ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm bị vỡ. Sau đó, cửa hàng sẽ đối chiếu hai thông tin và chịu phí giao bù số lượng đã xác nhận [S3].\n\n- Hoặc nếu bạn muốn đổi mẫu ổ điện hoặc đổi màu ánh sáng của bóng đèn, đèn âm trần khi đơn hàng đang ở trạng thái \"Chờ soạn hàng\", bạn có thể yêu cầu đổi mẫu trước khi giao [S4].",
+      "citations": {
+        "status": "valid",
+        "valid": true,
+        "cited_source_ids": [
+          "S3",
+          "S4"
+        ],
+        "invalid_markers": []
+      }
+    },
+    {
+      "model": "qwen2.5:3b",
+      "iteration": 2,
+      "first": 0.17649580002762377,
+      "total": 0.8819489001762122,
+      "answer": "Tôi nên hỏi về chính sách đổi mẫu trước khi giao hoặc chính sách hàng hư hỏng khi nhận, tùy thuộc vào vấn đề bạn muốn giải quyết. Ví dụ, nếu bạn nhận được một sản phẩm bị vỡ, bạn có thể hỏi về chính sách hàng hư hỏng khi nhận. Nếu bạn muốn đổi mẫu trước khi giao, bạn có thể hỏi về chính sách đổi mẫu trước khi giao.",
+      "citations": {
+        "status": "no_citations",
+        "valid": false,
+        "cited_source_ids": [],
+        "invalid_markers": []
+      }
+    }
+  ]
+}

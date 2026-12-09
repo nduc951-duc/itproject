@@ -1,0 +1,12 @@
+{
+  "args": [
+    "data/corpus/ocr_quality.md"
+  ],
+  "inputs": [
+    "/thoat"
+  ],
+  "code": 0,
+  "seconds": 1.22,
+  "stdout": "Tài liệu: ocr_quality.md\nNhập câu hỏi. /nguon S1 xem đoạn nguồn. /thoat kết thúc.\n\nBạn hỏi: ",
+  "stderr": ""
+}

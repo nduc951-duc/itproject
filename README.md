@@ -1,14 +1,31 @@
 # Tìm hiểu Retrieval Augmented Generation (RAG)
 
+## Test tay trên Windows
+
+Ở thư mục dự án, mở **Chay-RAG.cmd** để hỏi trực tiếp về tài liệu chính sách cửa hàng. Nhập mỗi câu hỏi trên một dòng, nhấn Enter, gõ `/thoat` để kết thúc. Mỗi câu được truy xuất độc lập. Để hỏi trên tài liệu riêng, chạy `.\Chay-RAG.cmd "C:\duong-dan\tai-lieu.md"` hoặc kéo một file TXT/Markdown vào biểu tượng Chay-RAG.cmd.
+
+Gõ `/nguon S1` để xem nguyên văn đoạn S1 của lượt hỏi gần nhất, vị trí ký tự, hạng và mã chunk. Chạy `/nguon` để liệt kê mã đoạn. Console dùng engine trong thư mục `rag_study` ở gốc dự án, Ollama local ở cổng 11434 và cache riêng theo digest của BGE-M3. Mở Ollama trước khi chạy. Lần đầu chọn tài liệu mới, console tạo index trước khi hiện ô nhập.
+
+Trên máy mới đã có Python 3.11+ và Ollama, chạy từ thư mục gốc bằng PowerShell:
+
+Console ưu tiên `qwen3-vl:8b-instruct` khi model đó có sẵn. Với máy chỉ cài `qwen3:4b`, console tự dùng cấu hình cũ. Xem tên model lúc mở app. Để chọn rõ cấu hình cho một phiên, chạy `.\Chay-RAG.cmd --chat-model qwen3:4b`. Thời gian tải model lần đầu phụ thuộc RAM/VRAM và những model đang chạy.
+
+    python -m venv .venv
+    .\.venv\Scripts\python.exe -m pip install -e ".[e5-tokenizer]"
+    .\.venv\Scripts\python.exe -c "from pathlib import Path; from rag_study.e5_tokenizer import download_tokenizer_asset; download_tokenizer_asset(Path('data/processed/multilingual-e5-base-tokenizer.json'))"
+    ollama pull bge-m3:latest
+    ollama pull qwen3:4b
+    .\Chay-RAG.cmd
+
 Bắt đầu tại [TIEN_DO.md](TIEN_DO.md) để xem trạng thái, bài giải thích và lệnh tự chạy.
 
 Repo này là bộ thực nghiệm chạy bằng console để tìm hiểu sâu từng giai đoạn của RAG trên tài liệu tiếng Việt. Mỗi thử nghiệm cần lưu cấu hình, dữ liệu nguồn, kết quả đo và các trường hợp lỗi để có thể giải thích và tái lập.
 
-Giai đoạn nền tảng hiện thực hóa luồng **tài liệu Markdown/TXT → Document/Block → Chunk có nguồn gốc** và quy tắc gán nhãn câu hỏi tham chiếu. Chưa chọn model hay vector store thay người học; các thành phần đó sẽ được thêm thành từng thí nghiệm độc lập.
+Console hiện dùng BGE-M3, SQLite exact cosine, BM25/hybrid và Qwen3 4B. Phần nghiên cứu tiếp tục so sánh các thành phần trên dữ liệu có nhãn.
 
 ## Chạy nhanh
 
-Yêu cầu Python 3.11 trở lên. Các chức năng hiện tại chỉ dùng thư viện chuẩn.
+Các lệnh nền tảng dưới đây dùng thư viện chuẩn; console RAG cần thêm tokenizer và Ollama như hướng dẫn bên trên.
 
     python -m venv .venv
     .\.venv\Scripts\Activate.ps1

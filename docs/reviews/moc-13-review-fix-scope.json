@@ -1,0 +1,38 @@
+{
+  "milestone": "M13 round 2",
+  "head": "41befe172e618d9aa1be68d8d530905a05e07c96",
+  "scope_sha256": "b7ec3ea2d2cd863afc8d54685df74e00a76dea6ab0c1f3fd987baf675a0a637b",
+  "scope_digest_rule": "Compute SHA-256 from input_files entries in their listed order; each UTF-8 line is path<TAB>lowercase-file-sha256<LF>, including one final LF.",
+  "handoff_path": "docs/reviews/moc-13-review-fix-handoff.md",
+  "handoff_sha256": "674d485720bca2e61ff0de1e1e4cf6db8fbd8d3c8cd9599544aacd9104ee8b13",
+  "input_files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "523aa1792ece390bf92adca124ec6b46179a4ffb68e5975f62f6503cd46863f6"
+    },
+    {
+      "path": "report/05-doi-chieu-phuong-phap-bai-rag.md",
+      "sha256": "9fef5e2a83fd47ea3d8a5d4374f15fa055856ff1d8a2a1ff49ee8921ab877bc0"
+    },
+    {
+      "path": "TIEN_DO.md",
+      "sha256": "8851312b34fba130da3b723d6fdbef3b35033bcda81cf9f346a089f92668314e"
+    },
+    {
+      "path": "docs/RUI_RO.md",
+      "sha256": "e665af6723800fb4110eebedb3646b6cf6eaaf2c9cb8b7d5bf00a9bd787d0503"
+    },
+    {
+      "path": "reference/reading-matrix.csv",
+      "sha256": "8e80c803c20374919c5b0553e1b56a8f3d13a82e82be0ec149d2593f0a840531"
+    },
+    {
+      "path": "docs/TIEU_CHI_NGHIEM_THU.md",
+      "sha256": "f14b04a7206783368f8350bd3fb497dd1af525ae4014b6c6e92274b1c7dc6bb9"
+    },
+    {
+      "path": "docs/reviews/moc-13-review-round-1.md",
+      "sha256": "eebffc5f6591f187abcc12d48dd39b869c456705d12ba00d84ffb7d57a6917da"
+    }
+  ]
+}

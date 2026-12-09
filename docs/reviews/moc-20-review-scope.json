@@ -1,0 +1,13 @@
+{
+  "milestone": "M20",
+  "review_mode": "read-only",
+  "head": "b2dfde7405add01fdf92478facd2522a72bed6f0",
+  "created_utc": "2026-11-17",
+  "files_sha256": {
+    "docs/hoc-cung-du-an/13-vector-index-store.md": "5603328a4482a9634b0a705f0a5ecb14087b9f3a583dd4c10e4070246cc1f374",
+    "report/12-vector-index-store.md": "c664da3b7d964fea58c3773bc1a3b71606716882f3f144722927e6c5f76d3bcd",
+    "TIEN_DO.md": "221251adb431a1710031394e40a792e0779603737ebfc70f6d3a279c2f0c1e05",
+    "docs/RUI_RO.md": "0149577236dc821a04772aa016a0b36294c9a3f079cff6134f9e5ee47986d3a9",
+    "reference/reading-matrix.csv": "2c757f1580a162e7b23d91cc46954944dd18a77b458c8a7cdac510715b28e35b"
+  }
+}

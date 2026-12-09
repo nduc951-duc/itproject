@@ -59,6 +59,25 @@ class ChunkBM25RunnerTests(unittest.TestCase):
         self.assertIn("rag_study/chunk_passages.py", manifest["code_file_sha256"])
         self.assertIn("rag_study/source_mapping.py", manifest["code_file_sha256"])
 
+    def test_selected_chunk_strategy_is_used_and_recorded_in_run_metadata(self):
+        summary = self.run_chunks("fixed-run", max_units=2, overlap_units=0,
+                                  chunk_strategy="fixed_window_v1")
+        manifest = json.loads((self.root / "fixed-run/manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(summary["chunking"]["strategy"], "fixed_window_v1")
+        self.assertEqual(manifest["chunking"]["strategy"], "fixed_window_v1")
+        self.assertIn("fixed_window_v1", manifest["segmentation"])
+        self.assertIn("source.txt", [row["path"] for row in manifest["corpus"]])
+
+    def test_non_default_strategy_is_rejected_for_paragraph_segmentation(self):
+        with self.assertRaisesRegex(ValueError, "only valid with chunk segmentation"):
+            run_bm25(self.questions, self.corpus, self.root / "paragraph-run",
+                     allow_draft=True, chunk_strategy="fixed_window_v1")
+
+    def test_unknown_chunk_strategy_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, "Unknown chunking strategy"):
+            self.run_chunks("invalid-strategy", chunk_strategy="unknown")
+        self.assertFalse((self.root / "invalid-strategy").exists())
+
     def test_chunk_size_changes_index_but_not_source_gold(self):
         small = self.run_chunks("small", max_units=1, overlap_units=0)
         large = self.run_chunks("large", max_units=3, overlap_units=0)
@@ -96,6 +115,35 @@ class ChunkBM25RunnerTests(unittest.TestCase):
             self.run_chunks("test-run", split="test", max_units=2, overlap_units=0)
         self.assertFalse((self.root / "test-run").exists())
 
+    def test_sentence_packing_strategy_propagates_into_summary_and_manifest(self):
+        summary = self.run_chunks(
+            "sentence-run", max_units=3, overlap_units=1,
+            chunk_strategy="sentence_packed_heuristic_v1",
+        )
+        manifest = json.loads((self.root / "sentence-run/manifest.json").read_text(encoding="utf-8"))
+        expected_policy = (
+            "Whole-sentence suffix reuse applies only within prose and heading "
+            "chunks and is bounded by overlap_units; no overlap crosses "
+            "DocumentBlock boundaries or transitions between sentence-packed "
+            "chunks and fallback chunks. Realized sentence overlap is zero when "
+            "no whole suffix sentence fits the budget and leaves room for a new "
+            "sentence. Exact whitespace-unit overlap applies within "
+            "oversized-sentence fallback windows and non-prose block-local "
+            "list/table/code windows."
+        )
+        self.assertEqual(summary["chunking"], {
+            "strategy": "sentence_packed_heuristic_v1",
+            "unit_definition": "whitespace-delimited unit, not a model tokenizer token",
+            "max_units": 3,
+            "overlap_units": 1,
+            "overlap_policy": expected_policy,
+        })
+        self.assertEqual(manifest["chunking"]["strategy"], "sentence_packed_heuristic_v1")
+        self.assertEqual(manifest["chunking"]["max_units"], 3)
+        self.assertEqual(manifest["chunking"]["overlap_units"], 1)
+        self.assertEqual(manifest["segmentation"], "sentence_packed_heuristic_v1 chunks")
+        self.assertEqual(summary["chunking"]["overlap_policy"], expected_policy)
+        self.assertEqual(manifest["chunking"]["overlap_policy"], expected_policy)
 
 if __name__ == "__main__":
     unittest.main()

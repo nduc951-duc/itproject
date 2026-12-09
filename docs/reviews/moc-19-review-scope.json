@@ -1,0 +1,13 @@
+{
+  "milestone": "M19",
+  "review_mode": "read-only",
+  "head": "b2dfde7405add01fdf92478facd2522a72bed6f0",
+  "created_utc": "2026-11-17",
+  "files_sha256": {
+    "docs/hoc-cung-du-an/12-embedding-tieng-viet.md": "4b94324c04548577383d97987ded6c554a9a4fe1230c1b5bb875d993ad28af5b",
+    "report/11-embedding-tieng-viet.md": "989ee7197dcc08eab23f30f081498e0dd1ebdef044cb66a4d005bb5fd802ad64",
+    "TIEN_DO.md": "4986b0e324dcc8096a64e4c0ea63a3c6ff3ef17c9f7765354b980b90efdca69e",
+    "docs/RUI_RO.md": "b2578173d79fb558fe23f986f7ed2349ff2edba6b55add278514c484bdd4b14f",
+    "reference/reading-matrix.csv": "0bcd26a5fbf5405965fbfe6dbbc1dd851f264920df79a2dd873a05ee62797dbc"
+  }
+}

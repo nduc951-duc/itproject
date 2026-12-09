@@ -1,0 +1,17 @@
+{
+  "args": [],
+  "inputs": [
+    "/nguon",
+    "Tuýp keo silicone đã mở, hôm qua mới nhận, tôi có được đổi không?",
+    "/nguon S1",
+    "/nguon S2",
+    "/nguon S99",
+    "Cước chuyển ổ điện đến Đà Lạt là bao nhiêu?",
+    "/nguồn s1",
+    "/thoat"
+  ],
+  "code": 0,
+  "seconds": 23.026,
+  "stdout": "Tài liệu: chinh-sach-mua-hang.md\nNhập câu hỏi. /nguon S1 xem đoạn nguồn. /thoat kết thúc.\n\nBạn hỏi: Nguồn của lượt gần nhất: chưa có\n\nBạn hỏi: Theo chính sách được truy xuất từ tài liệu [S2], khách hàng có thể yêu cầu đổi keo silicone khi chọn nhầm màu hoặc khổ băng keo trong 7 ngày kể từ khi nhận hàng **nhưng tuýp keo phải còn nguyên niêm phong**. Trong trường hợp của bạn, tuýp keo đã mở (niêm phong bị vỡ) nên không đáp ứng điều kiện này. Do đó, bạn **không được đổi** vì sản phẩm không còn nguyên niêm phong [S2].\n[S2] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi keo silicone và băng keo khi chọn nhầm\n\nBạn hỏi: [S1] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi keo silicone và băng keo khi chọn nhầm\nChunk chk_1985abf0d7580df4 | hạng 1\nKý tự [572, 614)\nĐổi keo silicone và băng keo khi chọn nhầm\n\nBạn hỏi: [S2] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi keo silicone và băng keo khi chọn nhầm\nChunk chk_b1b10e3fa2ce9853 | hạng 2\nKý tự [616, 850)\nKhách chọn nhầm màu keo silicone hoặc khổ băng keo có thể yêu cầu đổi trong 7 ngày kể từ khi nhận hàng. Tuýp keo phải còn nguyên niêm phong. Cuộn băng keo phải còn nguyên bao và chưa sử dụng. Khách chịu phí gửi lại hàng khi chọn nhầm.\n\nBạn hỏi: Nguồn của lượt gần nhất: S1, S2, S3, S4, S5\n\nBạn hỏi: Tài liệu được cung cấp không nêu chi tiết về cước chuyển ổ điện đến Đà Lạt. Các đoạn trích dẫn chỉ đề cập đến chính sách mua hàng, đổi mẫu, đổi sản phẩm khi chọn nhầm hoặc xử lý hàng hư hỏng khi nhận hàng, nhưng không có thông tin liên quan đến chi phí vận chuyển hoặc giá cước cho bất kỳ địa điểm nào, đặc biệt là Đà Lạt. [S1], [S2], [S3], [S4], [S5] đều không cung cấp dữ liệu về mức phí chuyển phát.\n[S1] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi mẫu trước khi giao\n[S2] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định\n[S3] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi mẫu trước khi giao\n[S4] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi keo silicone và băng keo khi chọn nhầm\n[S5] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Hàng hư hỏng khi nhận\n\nBạn hỏi: [S1] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi mẫu trước khi giao\nChunk chk_4cc1450543e277ed | hạng 1\nKý tự [150, 345)\nKhách có thể yêu cầu đổi mẫu ổ điện hoặc đổi màu ánh sáng của bóng đèn, đèn âm trần khi đơn đang ở trạng thái “Chờ soạn hàng”. Sau khi kho đóng gói, cửa hàng giao theo mẫu và màu ánh sáng đã đặt.\n\nBạn hỏi: ",
+  "stderr": ""
+}

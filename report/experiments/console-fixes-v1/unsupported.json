@@ -1,0 +1,10 @@
+{
+  "args": [
+    "pyproject.toml"
+  ],
+  "inputs": [],
+  "code": 1,
+  "seconds": 0.284,
+  "stdout": "",
+  "stderr": "Không thể mở phiên hỏi đáp: Hãy chọn một file Markdown hoặc TXT.\n"
+}

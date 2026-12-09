@@ -1,0 +1,1 @@
+Read-only final status/hash check: ensure TIEN_DO M24 body no longer says confirmation pending and agrees with heading/review. G2 checklist remains correct and acceptance stays 3/63; verify hashes/HEAD before-after. No edits or experiments.

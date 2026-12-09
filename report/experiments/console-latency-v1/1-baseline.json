@@ -1,0 +1,17 @@
+{
+  "query": "Tuýp keo silicone đã mở, hôm qua mới nhận, tôi có được đổi không?",
+  "model": "qwen3:4b",
+  "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "mode": "baseline",
+  "chunk_ids": [
+    "chk_1985abf0d7580df4",
+    "chk_b1b10e3fa2ce9853",
+    "chk_4cc1450543e277ed",
+    "chk_4f10f6f1c63bdf4f",
+    "chk_ea11f47bdaee7c7f"
+  ],
+  "first_s": 6.622075200080872,
+  "total_s": 6.940712400013581,
+  "answer": "Tuýp keo silicone đã mở không được đổi vì phải còn nguyên niêm phong theo chính sách đổi hàng [S2].",
+  "citation_status": "valid"
+}

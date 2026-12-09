@@ -1,0 +1,17 @@
+{
+  "query": "Ổ điện bảo hành mấy năm?",
+  "model": "qwen3:4b",
+  "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "mode": "direct3",
+  "chunk_ids": [
+    "chk_ea11f47bdaee7c7f",
+    "chk_4cc1450543e277ed",
+    "chk_fa10f88fb79e6424",
+    "chk_b1b10e3fa2ce9853",
+    "chk_b562fd5a4833c256"
+  ],
+  "first_s": 6.659512800164521,
+  "total_s": 6.914175800047815,
+  "answer": "Tài liệu được cung cấp không nêu chi tiết về thời gian bảo hành cho ổ điện.",
+  "citation_status": "no_citations"
+}

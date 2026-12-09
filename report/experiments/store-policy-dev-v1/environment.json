@@ -1,0 +1,7 @@
+{
+  "python": "3.14.5 (main, May 10 2026, 20:29:46) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "tokenizers": "0.23.3",
+  "metric_version": "source_range_coverage_v2",
+  "snapshot_sha256": "7bf3f697008060e2f108f0de886dcf45f89b3bde2a2105823978c8285ee10d92"
+}

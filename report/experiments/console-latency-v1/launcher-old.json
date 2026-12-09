@@ -1,0 +1,35 @@
+{
+  "hello": "Tài liệu: chinh-sach-mua-hang.md\r\nModel trả lời: qwen3:4b\r\nNhập câu hỏi. /nguon S1 xem đoạn nguồn. /thoat kết thúc.\r\n\r\nBạn hỏi: ",
+  "rows": [
+    {
+      "question": "Tài liệu nói về sản phẩm nào?",
+      "first_seconds": 27.442,
+      "complete_seconds": 27.782,
+      "display": "Tài liệu nói về sản phẩm ổ điện, bóng đèn, keo silicone, băng keo và đèn âm trần [S3].\r\n[S3] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định\r\n\r\nBạn hỏi: "
+    },
+    {
+      "question": "Tôi mua nhầm màu keo silicone thì được đổi trong bao lâu?",
+      "first_seconds": 28.477,
+      "complete_seconds": 28.789,
+      "display": "Khách hàng được đổi keo silicone khi mua nhầm màu trong 7 ngày kể từ khi nhận hàng [S1].\r\n[S1] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi keo silicone và băng keo khi chọn nhầm\r\n\r\nBạn hỏi: "
+    },
+    {
+      "question": "Tuýp keo silicone đã mở, hôm qua mới nhận, tôi có được đổi không?",
+      "first_seconds": 8.055,
+      "complete_seconds": 8.575,
+      "display": "Không, bạn không thể đổi tuýp keo silicone đã mở vì tuýp keo phải còn nguyên niêm phong theo chính sách đổi hàng khi chọn nhầm [S2].\r\n[S2] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi keo silicone và băng keo khi chọn nhầm\r\n\r\nBạn hỏi: "
+    },
+    {
+      "question": "Ổ điện bảo hành mấy năm?",
+      "first_seconds": 9.442,
+      "complete_seconds": 9.695,
+      "display": "Tài liệu được cung cấp không nêu chi tiết về thời gian bảo hành cho ổ điện.\r\nPhản hồi không kèm trích dẫn.\r\n\r\nBạn hỏi: "
+    },
+    {
+      "question": "tôi nên hỏi gì",
+      "first_seconds": 50.301,
+      "complete_seconds": 50.857,
+      "display": "Bạn nên hỏi về quy định khi sản phẩm bị hư hỏng khi nhận (ví dụ: bóng đèn vỡ) hoặc đổi keo silicone và băng keo khi chọn nhầm [S3], [S5].\r\n[S3] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Hàng hư hỏng khi nhận\r\n[S5] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi keo silicone và băng keo khi chọn nhầm\r\n\r\nBạn hỏi: "
+    }
+  ]
+}

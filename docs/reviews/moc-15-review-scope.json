@@ -1,0 +1,50 @@
+{
+  "milestone": "M15",
+  "head": "41befe172e618d9aa1be68d8d530905a05e07c96",
+  "scope_sha256": "9acc2dba5a8b816abf50d8f33c00eff6155e5da96455d10ae6ef92b608de7363",
+  "scope_digest_rule": "Compute SHA-256 from input_files entries in their listed order; each UTF-8 line is path<TAB>lowercase-file-sha256<LF>, including one final LF.",
+  "handoff_path": "docs/reviews/moc-15-handoff.md",
+  "handoff_sha256": "8dd7f0be3f333eb4763de68ab1b27faf2828c83f08a79419c829872fc56fb666",
+  "input_files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "523aa1792ece390bf92adca124ec6b46179a4ffb68e5975f62f6503cd46863f6"
+    },
+    {
+      "path": "rag_study/chunking.py",
+      "sha256": "d2b36d52bc5bff575ae4f3d0ad112d19d208480be9beeab390bbaae3558304e5"
+    },
+    {
+      "path": "docs/hoc-cung-du-an/09-walkthrough-chunking.md",
+      "sha256": "399bf30a01690f7fc3e17dcc41b159ccc9c80800d51e1455d5f9f307f5414bba"
+    },
+    {
+      "path": "report/07-walkthrough-chunking-vi.md",
+      "sha256": "ade5e8cca181d7dc57df9c048165fb5f344428ad1464969a37e7378f118ae7ab"
+    },
+    {
+      "path": "TIEN_DO.md",
+      "sha256": "44816b5cd310e231a92d8c8a5983a61c38669f31a6ee1cb8e10fc313485770c5"
+    },
+    {
+      "path": "docs/RUI_RO.md",
+      "sha256": "11d878060ddf6f8afeb69bea7cf394602dc3eaa9c8a014c7c898e5c7d5b7b915"
+    },
+    {
+      "path": "docs/TIEU_CHI_NGHIEM_THU.md",
+      "sha256": "f14b04a7206783368f8350bd3fb497dd1af525ae4014b6c6e92274b1c7dc6bb9"
+    },
+    {
+      "path": "docs/hoc-cung-du-an/08-chunking.md",
+      "sha256": "209a4d4c8e9a4eaf265a2981bb6830136f61822d21af6ebd577de55d65c6df0f"
+    },
+    {
+      "path": "report/06-so-sanh-chunking-va-thiet-ke-danh-gia.md",
+      "sha256": "8a1bd88eb1f44dc9c654a88d2fd228aa048075a0725d2ecd59881d617b3a54b2"
+    },
+    {
+      "path": "docs/reviews/moc-14-review-round-2.md",
+      "sha256": "53ac27468628d76ee0461a198ba3d40451d2279344658fb371de49207f8b651b"
+    }
+  ]
+}

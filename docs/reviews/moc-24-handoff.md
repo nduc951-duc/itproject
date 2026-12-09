@@ -1,0 +1,3 @@
+# M24 reviewer handoff
+
+Read-only review of end-to-end RAG blueprint and status. Check no UI scope drift; stage contracts/provenance; experimental ordering/one-factor controls; run manifest/replay claims vs current implementation; metric/gate consistency, AC count and unresolved risk; ensure no benchmark/model/implementation claims beyond evidence. Verify all hashes and HEAD before/after. No edits, tests, benchmark, model/API/download or labels.

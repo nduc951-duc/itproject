@@ -1,0 +1,1 @@
+Read-only confirmation of M20 review-follow-up status only: verify TIEN_DO and RUI_RO now correctly say M19 confirmation PASS and M20 findings confirmed, with no benchmark/backend/AC acceptance claim. Check scoped hashes and HEAD before/after. Do not edit/run tests/benchmark/model/API/labels.

@@ -1,0 +1,17 @@
+{
+  "query": "Ổ điện bảo hành mấy năm?",
+  "model": "qwen2.5:3b",
+  "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "mode": "direct25",
+  "chunk_ids": [
+    "chk_ea11f47bdaee7c7f",
+    "chk_4cc1450543e277ed",
+    "chk_fa10f88fb79e6424",
+    "chk_b1b10e3fa2ce9853",
+    "chk_b562fd5a4833c256"
+  ],
+  "first_s": 0.11336299986578524,
+  "total_s": 0.5815977999009192,
+  "answer": "Tài liệu cung cấp thông tin về chính sách đổi trả và bảo hành cho các mặt hàng khác nhau, nhưng không có thông tin cụ thể về thời hạn bảo hành cho ổ điện. Do đó, không đủ thông tin để trả lời câu hỏi.",
+  "citation_status": "no_citations"
+}

@@ -1,0 +1,10 @@
+{
+  "milestone": "M21-confirmation",
+  "review_mode": "read-only",
+  "head": "b2dfde7405add01fdf92478facd2522a72bed6f0",
+  "created_utc": "2026-11-17",
+  "files_sha256": {
+    "report/13-bm25-hybrid-reranker.md": "58ee4716ba4dd2622e74d637e8e2bd20770c8959de5af632ef886a7e5c22eb0c",
+    "docs/hoc-cung-du-an/14-bm25-hybrid-reranker.md": "f0ee494d1f4341b52afb9ff99d5547609a979ce8615d34e8adc1e3fdb169fab5"
+  }
+}

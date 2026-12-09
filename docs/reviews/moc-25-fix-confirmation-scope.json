@@ -1,0 +1,13 @@
+{
+  "milestone": "M25-fix-confirmation",
+  "review_mode": "read-only",
+  "head": "b2dfde7405add01fdf92478facd2522a72bed6f0",
+  "created_utc": "2026-11-17",
+  "files_sha256": {
+    "docs/RUI_RO.md": "f1f189d668b5e1d9e1ec13a27cd5d6a4d74e12ce0012e60d0ace43a81838d127",
+    "TIEN_DO.md": "6117d49a52bdbccf3342417c043c1debcc0e11537e50c784feefdf4f89bf2c86",
+    "report/17-audit-code-artifact-va-tieu-chi.md": "b3c445dfb0108b36499823a01b64e408eda4138b936902a1225e017e7e4d74a6",
+    "docs/reviews/moc-25-review.md": "c6ffb2ca50869aa3e7e4a668e4a1d0eb7e1586843b5543679a9aa385923b42f6",
+    "docs/hoc-cung-du-an/18-audit-code-artifact-va-tieu-chi.md": "490557fb4f80b3168ff2be3a609a08edfcb55a7008aa4c2f16bd83ee6bc2ae67"
+  }
+}

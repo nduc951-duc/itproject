@@ -1,0 +1,15 @@
+{
+  "first_s": 0.443,
+  "total_s": 6.303,
+  "question": "tôi nên hỏi gì",
+  "answer": "Bạn nên hỏi về cách đổi mẫu trước khi giao, hoặc về quy trình xử lý hàng hư hỏng khi nhận, tùy theo nhu cầu cụ thể của bạn [S1], [S2]. Nếu bạn lo ngại về việc sản phẩm bị vỡ trong quá trình giao, hãy ghi số lượng bị vỡ trên phiếu giao hàng và chụp ảnh sản phẩm để cửa hàng xác nhận và bù phí giao cho số lượng đã xác nhận [S3]. Nếu bạn muốn đổi mẫu ổ điện hoặc màu ánh sáng bóng đèn, hãy yêu cầu trong trạng thái “Chờ soạn hàng” — sau đó, cửa hàng sẽ giao theo mẫu bạn đã đặt [S4]. Nếu chọn nhầm màu keo silicone hoặc khổ băng keo, bạn có thể đổi trong 7 ngày, nhưng phải đảm bảo tuýp keo nguyên niêm phong và cuộn băng keo chưa sử dụng, đồng thời chịu phí gửi lại hàng [S5].",
+  "citation_status": "valid",
+  "model_digest": "0533d74300e4f9bc367d675d4e64ffd073d50ff16a2b4096cc2e8a1cf8c96319",
+  "ids": [
+    "chk_4f10f6f1c63bdf4f",
+    "chk_fa10f88fb79e6424",
+    "chk_b562fd5a4833c256",
+    "chk_4cc1450543e277ed",
+    "chk_b1b10e3fa2ce9853"
+  ]
+}

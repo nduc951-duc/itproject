@@ -1,0 +1,52 @@
+{
+  "files": [
+    {
+      "path": "docs/hoc-cung-du-an/10-source-range-cho-chunk-retrieval.md",
+      "sha256": "91464065e1448a2b07f0ffd4ec57a27bea53ecee4a0455d824341e4d12f86137"
+    },
+    {
+      "path": "report/08-source-range-cho-chunk-retrieval.md",
+      "sha256": "81cca6856d86ce7b67f94045e3f4347a40fdee6fa1667f83843a714233f5405d"
+    },
+    {
+      "path": "TIEN_DO.md",
+      "sha256": "1976f8a2fd03360bafccb17f4d204bcccbc8197a8c034895dbf07ae70cc300f5"
+    },
+    {
+      "path": "docs/RUI_RO.md",
+      "sha256": "908d67f998a4b7c665f9bab63bf4fc38c77aa301314666dad4bce2e5d2848c5b"
+    },
+    {
+      "path": "docs/TIEU_CHI_NGHIEM_THU.md",
+      "sha256": "f14b04a7206783368f8350bd3fb497dd1af525ae4014b6c6e92274b1c7dc6bb9"
+    },
+    {
+      "path": "rag_study/models.py",
+      "sha256": "9122438fa4eec10ba4b132ae2891a0aaf6107424a424b256aed95cf08b751b66"
+    },
+    {
+      "path": "rag_study/ingest.py",
+      "sha256": "20f59fe689870f3c0ac85db6b02b4cb7dbb9b3c12d47fb7ae35f36c06bb8fabe"
+    },
+    {
+      "path": "rag_study/chunking.py",
+      "sha256": "d2b36d52bc5bff575ae4f3d0ad112d19d208480be9beeab390bbaae3558304e5"
+    },
+    {
+      "path": "rag_study/retrieval.py",
+      "sha256": "147c2fee8a969660cc6b82f8bbc4bc221da329c8d5e47e8c123dea1cf332545d"
+    },
+    {
+      "path": "rag_study/retrieval_experiments.py",
+      "sha256": "1fbd21fc9fc5b40d0d6e52515d9e090e8d7b2bb25f7629c49e32f0d986c80952"
+    },
+    {
+      "path": "docs/reviews/moc-16-handoff.md",
+      "sha256": "e04c68a9ac98fd303e5831897610e86a9b09b0453c73cd159b4f10f14b6b46dc"
+    }
+  ],
+  "milestone": "M16 source-range design review",
+  "head": "41befe172e618d9aa1be68d8d530905a05e07c96",
+  "frozen_at": "2026-11-17T04:52:34Z",
+  "scope": "Read-only review of listed artifacts and code contracts; unrelated pre-existing worktree changes excluded."
+}

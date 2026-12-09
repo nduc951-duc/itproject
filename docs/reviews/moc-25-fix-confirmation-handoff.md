@@ -1,0 +1,1 @@
+Read-only confirmation of M25 Minor attribution fix only: report attributes benchmark_ready/review/protocol gate fields to summary.json, not manifest; lesson/report agree. Confirm progress/risk status. Hash 5 scoped files and HEAD before/after. No edits/runtime/tests/benchmarks/models/API/labels.

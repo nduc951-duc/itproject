@@ -1,0 +1,17 @@
+{
+  "query": "tôi nên hỏi gì",
+  "model": "qwen2.5:3b",
+  "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "mode": "direct25",
+  "chunk_ids": [
+    "chk_4f10f6f1c63bdf4f",
+    "chk_fa10f88fb79e6424",
+    "chk_b562fd5a4833c256",
+    "chk_4cc1450543e277ed",
+    "chk_b1b10e3fa2ce9853"
+  ],
+  "first_s": 0.1454058000817895,
+  "total_s": 0.6754143999423832,
+  "answer": "Tôi nên hỏi về các chính sách đổi trả hàng của cửa hàng, vì tài liệu cung cấp thông tin về các trường hợp đổi mẫu trước khi giao, đổi màu ánh sáng của bóng đèn, đổi ổ điện, đổi keo silicone và băng keo khi chọn nhầm.",
+  "citation_status": "no_citations"
+}

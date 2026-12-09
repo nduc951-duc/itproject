@@ -1,0 +1,13 @@
+{
+  "milestone": "M24",
+  "review_mode": "read-only",
+  "head": "b2dfde7405add01fdf92478facd2522a72bed6f0",
+  "created_utc": "2026-11-17",
+  "files_sha256": {
+    "TIEN_DO.md": "2f20a926f5c6d4269706834cc5d4ed28186bdb2ae21bf7c9a6132b8e4cf881de",
+    "docs/RUI_RO.md": "cd22b8a7d38cabaf2b975e519802d712987973eeb265630cc870102311885874",
+    "docs/TIEU_CHI_NGHIEM_THU.md": "77ce69af7f654ea189117862844ccb343691b4b239b417e26b7dd5a4a8bc3339",
+    "docs/hoc-cung-du-an/17-end-to-end-rag-blueprint.md": "3828a3a437d619e230fe20793db26ea2ec1b11f3f0adf50df320c55e8fef5259",
+    "report/16-end-to-end-rag-blueprint.md": "5ffabd69fdd7f57e3523d2d94efcff35346e9dcbd67359f4b4b1f3461702ed1f"
+  }
+}

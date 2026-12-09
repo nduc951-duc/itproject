@@ -1,0 +1,13 @@
+{
+  "milestone": "M20-fix-confirmation",
+  "review_mode": "read-only",
+  "head": "b2dfde7405add01fdf92478facd2522a72bed6f0",
+  "created_utc": "2026-11-17",
+  "files_sha256": {
+    "reference/reading-matrix.csv": "7118cc00b7ab07158be07cf7e7051fc6d45243badc98100896809d0dd7087382",
+    "TIEN_DO.md": "6f2549df6302d9c72adee6d81db094b52d4c3ca3a079b0b387b4bba1525471c0",
+    "docs/hoc-cung-du-an/13-vector-index-store.md": "7cc0fdad0f11a2e14fea814f8aecc8d0777b05f4fd6b909cfc4483f4ac6bb07f",
+    "report/12-vector-index-store.md": "161c4596ecdc67b0f97461dbee00d026c55b9e529be17043e0ffea28c6952ae4",
+    "docs/RUI_RO.md": "85278d156a5aa5bbda57dadf10a2452602b8d7a422a9576b5d77508fc0f2aa85"
+  }
+}

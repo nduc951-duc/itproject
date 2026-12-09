@@ -1,0 +1,20 @@
+﻿Launcher: .\Chay-RAG.cmd
+Inputs in order:
+Tôi mua nhầm màu keo silicone, bao lâu còn đổi được?
+Cửa hàng bán ổ điện với giá bao nhiêu?
+/thoat
+Output:
+Tài liệu: chinh-sach-mua-hang.md
+Nhập câu hỏi. Gõ /thoat để kết thúc.
+
+Bạn hỏi: Bạn có thể đổi keo silicone trong 7 ngày kể từ khi nhận hàng [S1].
+[S1] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi keo silicone và băng keo khi chọn nhầm
+
+Bạn hỏi: Tài liệu được cung cấp không nêu chi tiết giá bán của ổ điện. Các đoạn trích chỉ liệt kê sản phẩm cửa hàng bán [S1] và mô tả chính sách đổi trả, hoàn hàng [S2], [S4], [S5] nhưng không có thông tin về giá cả sản phẩm nào trong đó. Do đó, không đủ bằng chứng để trả lời câu hỏi về giá bán ổ điện.
+[S1] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định
+[S2] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi mẫu trước khi giao
+[S4] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Hàng hư hỏng khi nhận
+[S5] chinh-sach-mua-hang.md — Chính sách mua hàng online của cửa hàng giả định > Đổi keo silicone và băng keo khi chọn nhầm
+
+Bạn hỏi: 
+Prompt SHA-256 4DB41BEB552CE643D7F0FD5AC21B1E4A75FE0CE20E27EDA56801BF2ACA2507D6 Console SHA-256 E6A036279C15566AF5EC2CA28501E6A601DE672042B191581E038EB135AD09AD
