@@ -58,3 +58,5 @@ Sau review 07/12: test dành riêng các nhóm hủy/hoàn tiền, giao thiếu/
 07/12/2026 — RV-01/RV-07: phí giao chính xác và bảo hành từng mã cần cửa hàng xác nhận. Chấm câu trả lời theo dữ kiện này; không gán một mức phí hoặc thời hạn cố định khi nguồn chưa quy định.
 
 07/12 — Hồ sơ bản Word và phép đo dev. RV-02: runner --current-dev chạy được, ghi 72 thời gian từng retriever, thời gian embedding, phiên bản metric/tokenizers, hash mã/config/dữ liệu. Kết quả xếp hạng và nội dung sinh trùng khi chạy lại trên cùng máy. Chưa kiểm tra tái lập trên máy độc lập. RV-01/RV-07/RV-09 còn mở vì một nguồn, nhãn draft, chấm generation do trợ lý thực hiện, top 2 lấy cả kho. Chờ người dùng duyệt nhãn/split và test trước khi nghiệm thu nghiên cứu.
+
+10/12 — Tác giả xác nhận đã đọc và đối chiếu đủ 18 phản hồi với chính sách, đồng ý toàn bộ kết quả sơ bộ của AI. RV-01/07/09 còn mở ở phạm vi nhãn, dữ liệu và tính độc lập của đánh giá; việc thống nhất sau khi xem kết quả sơ bộ không phải hai lần chấm mù.

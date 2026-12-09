@@ -25,5 +25,5 @@ Không thêm phép đo hoặc kết quả thực nghiệm mới. Các giá trị
 - `retrievers.*.predictions`, câu store-dev-09: BM25 10,144 / 3,714; cosine 0,596 / 0,557. RRF của đoạn đứng đầu ở cả hai danh sách là 1/61 + 1/61 ≈ 0,03279. Các điểm đã làm tròn như v2.
 - `generation` ghi 18 lượt thuộc 6 câu hỏi. Q10 trong bảng lỗi xuất phát từ bản ghi xếp hạng, không thuộc sáu câu sinh.
 
-Nhãn và phần chấm câu trả lời vẫn thuộc tập phát triển, chờ người duyệt độc lập (RV-01, RV-07, RV-09).
+Cập nhật trước khi nộp: tác giả xác nhận đã đối chiếu cả 18 phản hồi với chính sách và đồng ý với 18/18 kết quả chấm sơ bộ của trợ lý AI. Đây là đối chiếu sau lần chấm đầu. Việc duyệt nhãn căn cứ, chia tập và kiểm tra chính thức vẫn còn mở (RV-01, RV-07, RV-09). Mục 3.3 giải thích hòa điểm RRF ở Q10. Mục 3.5 và README ghi cách chọn đúng mô hình đã đo.
 

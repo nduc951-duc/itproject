@@ -8,20 +8,20 @@ Gõ `/nguon S1` để xem nguyên văn đoạn S1 của lượt hỏi gần nh�
 
 Trên máy mới đã có Python 3.11+ và Ollama, chạy từ thư mục gốc bằng PowerShell:
 
-Console ưu tiên `qwen3-vl:8b-instruct` khi model đó có sẵn. Với máy chỉ cài `qwen3:4b`, console tự dùng cấu hình cũ. Xem tên model lúc mở app. Để chọn rõ cấu hình cho một phiên, chạy `.\Chay-RAG.cmd --chat-model qwen3:4b`. Thời gian tải model lần đầu phụ thuộc RAM/VRAM và những model đang chạy.
+Để chạy console theo cấu hình đo ở mục 3.5, chọn rõ `qwen2.5:3b` bằng lệnh dưới đây. Khi bỏ cờ `--chat-model`, console ưu tiên `qwen3-vl:8b-instruct` nếu đã cài, nếu không sẽ chọn `qwen3:4b`. Tên mô hình thực tế xuất hiện lúc khởi động.
 
     python -m venv .venv
     .\.venv\Scripts\python.exe -m pip install -e ".[e5-tokenizer]"
     .\.venv\Scripts\python.exe -c "from pathlib import Path; from rag_study.e5_tokenizer import download_tokenizer_asset; download_tokenizer_asset(Path('data/processed/multilingual-e5-base-tokenizer.json'))"
     ollama pull bge-m3:latest
-    ollama pull qwen3:4b
-    .\Chay-RAG.cmd
+    ollama pull qwen2.5:3b
+    .\Chay-RAG.cmd --chat-model qwen2.5:3b
 
 Bắt đầu tại [TIEN_DO.md](TIEN_DO.md) để xem trạng thái, bài giải thích và lệnh tự chạy.
 
 Repo này là bộ thực nghiệm chạy bằng console để tìm hiểu sâu từng giai đoạn của RAG trên tài liệu tiếng Việt. Mỗi thử nghiệm cần lưu cấu hình, dữ liệu nguồn, kết quả đo và các trường hợp lỗi để có thể giải thích và tái lập.
 
-Console hiện dùng BGE-M3, SQLite exact cosine, BM25/hybrid và Qwen3 4B. Phần nghiên cứu tiếp tục so sánh các thành phần trên dữ liệu có nhãn.
+Để phát lại phép đo tập phát triển ở mục 3.2–3.4, chạy `.\.venv\Scripts\python.exe scripts/replay_store_retrieval.py --current-dev` từ thư mục gốc sau khi chuẩn bị mô hình và tokenizer. Runner so sánh các cấu hình chia đoạn, đo ba cách truy xuất và chạy ba chế độ ngữ cảnh với Qwen2.5 3B. Console ở mục 3.5 dùng chỉ mục riêng và truy xuất hybrid. Bản ghi đối chiếu nằm ở [report/06](report/06-so-sanh-chunking-va-thiet-ke-danh-gia.md) và [report/14](report/14-danh-gia-generation-faithfulness.md).
 
 ## Chạy nhanh
 
