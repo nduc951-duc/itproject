@@ -54,7 +54,7 @@ def main():
         print(f"Verified {len(run['results'])} ranked lists and coverage at k=1..5")
 
 
-def current_dev():
+def current_dev(retrieval_256_only=False):
     """Evaluate only the current draft dev partition and print a replayable JSON record."""
     from math import ceil
     from statistics import mean
@@ -145,7 +145,10 @@ def current_dev():
     for first in sorted(result["chunks"],key=ranking)[:2]:
         for cap,overlap in [(256,38),(512,0),(512,77)]:
             result["chunks"].append(run_chunks(first["strategy"],cap,overlap))
-    winner=min(result["chunks"],key=ranking)
+    if retrieval_256_only:
+        winner=next(c for c in result["chunks"] if c["strategy"]=="fixed_window" and c["cap"]==256 and c["overlap"]==0)
+    else:
+        winner=min(result["chunks"],key=ranking)
     args={k:winner[k] for k in ("strategy","cap","overlap")}
     result["selected"]=args
     passages=chunk_passages(doc,chunk_document_e5(doc,tok,args["cap"],args["overlap"],strategy=args["strategy"]))
@@ -181,6 +184,11 @@ def current_dev():
         result["single_warm_embed_ms"]=1000*(perf_counter()-start)
         retriever.vector_store.close()
     methods=result["retrievers"]
+    if retrieval_256_only:
+        result["mode"]="draft_dev_retrieval_256_only"
+        result["base_commit"]=subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip()
+        print(json.dumps(result,ensure_ascii=False))
+        return
     best=min(methods,key=lambda m:(-methods[m]["full"][1],-methods[m]["full"][0],methods[m]["p50_ms"]))
     result["generation_retrieval"]=best
     options=dict(temperature=0,seed=17,num_predict=180,num_ctx=4096)
@@ -207,5 +215,7 @@ def current_dev():
 if __name__ == "__main__":
     if sys.argv[1:] == ["--current-dev"]:
         current_dev()
+    elif sys.argv[1:] == ["--current-dev","--retrieval-256"]:
+        current_dev(retrieval_256_only=True)
     else:
         main()
